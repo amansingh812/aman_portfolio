@@ -47,8 +47,8 @@ export const SERVICE_PAGES = [
   {
     slug: 'web-development',
     title: 'Web Development',
-    metaTitle: 'Web Development Australia | Modern, Fast Websites',
-    metaDescription: 'Custom websites for Australian businesses that load fast, rank on Google and win enquiries. Free homepage design first, and you own the code.',
+    metaTitle: 'Website Development Company Australia | Custom Business Websites',
+    metaDescription: 'Custom website development for Australian businesses that load fast, rank on Google and win enquiries. Free homepage design first, written estimate, and you own the code.',
     eyebrow: 'Web development · Australia',
     h1: 'Web development for Australian businesses',
     h1Accent: 'that need more enquiries',

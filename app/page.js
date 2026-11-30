@@ -43,19 +43,60 @@ import { pick } from "@/components/blog/BlogContentV2"
 import { CTA, SITE, REVIEWS, INDUSTRY_ITEMS } from "@/content/site"
 import { CASE_STUDIES } from "@/content/case-studies"
 import { BUILD_TIERS, AUTOMATION_OFFERS, FREE_DESIGN } from "@/content/pricing"
+import { HOME_FAQS } from "@/content/home"
 import { AutomationCard, AUTO_CSS, Icon } from "@/components/automation/AutomationUI"
+
+const HOME_SCHEMA = {
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "ProfessionalService",
+            "@id": "https://buildfirstsite.com/#service",
+            "name": "Build First Site — Web Developer & Web Design Agency",
+            "url": "https://buildfirstsite.com/",
+            "provider": { "@id": "https://buildfirstsite.com/#organization" },
+            "areaServed": [
+                { "@type": "Country", "name": "Australia" },
+                { "@type": "Place", "name": "Worldwide" }
+            ],
+            "serviceType": [
+                "Small Business Website Design",
+                "Custom Web Development",
+                "E-Commerce Development",
+                "Web Application Development",
+                "Technical SEO"
+            ],
+            "knowsAbout": [
+                "Small Business Websites",
+                "Web Design Agency Australia",
+                "Next.js Development",
+                "Search Engine Optimization",
+                "Answer Engine Optimization"
+            ],
+            "description": "Hire a web developer or small web design agency in Australia for your small business website, online store, or web app. Free homepage design first, written estimate, and full code ownership."
+        },
+        {
+            "@type": "FAQPage",
+            "mainEntity": HOME_FAQS.map((item) => ({
+                "@type": "Question",
+                "name": item.q,
+                "acceptedAnswer": { "@type": "Answer", "text": item.a }
+            }))
+        }
+    ]
+}
 
 export const metadata = {
     // ABSOLUTE — the root template would otherwise append the brand twice.
-    // 11 Nov 2026: leads with the hire intent; "Australia" stays because the
-    // homepage ranks for "website design australia" queries.
-    title: { absolute: "Hire a Web Developer in Australia & Worldwide | Build First Site" },
+    // 30 Nov 2026: targets "hire a web developer" + "web design agency australia" (880/mo)
+    // and "small business website" / "website design australia" (pos 21-22 in GSC).
+    title: { absolute: "Hire a Web Developer & Web Design Agency Australia | Build First Site" },
     description:
-        "Hire a web developer for your website, web app, online store or AI automation. Work directly with the engineer, see a free homepage design first, get a written estimate, and own the code. Australia and worldwide.",
+        "Hire a web developer or small web design agency in Australia for your small business website, online store, or web app. Work directly with the engineer, see a free homepage design first, get a written estimate, and own the code.",
     alternates: { canonical: "/" },
     openGraph: {
-        title: "Hire a Web Developer — Websites, Apps & AI Automation | Build First Site",
-        description: "Work directly with the engineer who builds your website, app or automation. Free homepage design first. You own the code.",
+        title: "Hire a Web Developer & Web Design Agency Australia | Build First Site",
+        description: "Work directly with the engineer who builds your small business website, app or automation. Free homepage design first. You own the code.",
         url: "https://buildfirstsite.com/",
     },
 }
@@ -125,6 +166,10 @@ const starter = BUILD_TIERS.find((t) => t.id === 'starter')
 export default function Home() {
     return (
         <Layout>
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_SCHEMA) }}
+            />
 
             {/* Layout-only styles for the pricing cards. Type sizes and
                 colours come from the Agon utility classes above. */}
@@ -140,15 +185,15 @@ export default function Home() {
 .home-price-amt { display:flex; align-items:baseline;
   padding-bottom:22px; border-bottom:1px solid #E4E7EC; }
 .home-price-btn { margin-top:auto; width:100%; text-align:center; }
-.hp-hero{background:linear-gradient(180deg,#E6F3F5 0%,#fff 100%);padding:70px 0 50px}
-.hp-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.hp-hero h1{font-size:clamp(36px,5vw,64px);line-height:1.08;letter-spacing:-.02em;color:#101828;margin:18px 0 20px}
+.hp-hero{background:linear-gradient(180deg,#E6F3F5 0%,#fff 100%);padding:38px 0 36px}
+.hp-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hp-hero h1{font-size:clamp(32px,4.2vw,54px);line-height:1.08;letter-spacing:-.02em;color:#101828;margin:12px 0 14px}
 .hp-hero h1 span{color:#006D77}
 .hp-chip{display:inline-block;background:#fff;border:1px solid #BEE1E6;color:#004349;font-weight:700;font-size:13px;letter-spacing:.05em;text-transform:uppercase;padding:7px 14px;border-radius:99px}
-.hp-ticks{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:22px;font-size:15px;color:#344054}
+.hp-ticks{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:15px;color:#344054}
 .hp-ticks span:before{content:"✓";color:#067647;font-weight:800;margin-right:6px}
 .hp-heroimg img{width:100%;height:auto;border-radius:24px;border:1px solid #E4E7EC;box-shadow:0 30px 60px -32px rgba(16,24,40,.4)}
-.hp-paths{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
+.hp-paths{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
 .hp-path{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid #E4E7EC;border-radius:14px;padding:14px 16px;font-weight:700;color:#101828;text-decoration:none;min-height:56px;transition:all .2s}
 .hp-path:hover{border-color:#006D77;transform:translateY(-2px);color:#004349}
 .hp-path i{font-style:normal;width:34px;height:34px;border-radius:10px;background:#E6F3F5;display:grid;place-items:center;flex:none}
@@ -209,7 +254,7 @@ export default function Home() {
                 <div className="container">
                     <div className="hp-hero-grid">
                         <div>
-                            <span className="hp-chip">Web developer for hire · Australia &amp; worldwide</span>
+                            <span className="hp-chip">Web developer &amp; small web design agency · Australia</span>
                             <h1>Hire a web developer who <span>builds it with you, start to finish.</span></h1>
                             <p className="text-body-lead-large color-gray-600" style={{ maxWidth: 600 }}>
                                 Websites, online stores, web apps and AI automation. You work directly with the
@@ -255,10 +300,11 @@ export default function Home() {
                         <div>
                             <h2>Short answer</h2>
                             <p>
-                                Build First Site is a small web development studio you can hire to design and build
-                                websites, online stores, web apps and AI automation. Clients work directly with the
-                                engineer, see a free homepage design first, get a written estimate after a short call,
-                                and own the code. We work with businesses in Australia and worldwide.
+                                Build First Site is a small web design agency and software studio in Australia you can
+                                hire to design and build small business websites, online stores, web apps and AI
+                                automation. Clients work directly with the website developer who writes the code—with no
+                                agency overhead—see a free homepage design first, get a written estimate after a short
+                                call, and own the code.
                             </p>
                         </div>
                     </div>
@@ -461,7 +507,11 @@ export default function Home() {
                         { title: "Build, review, launch", text: "You watch progress on a live link, then receive the code, domain and hosting in your name.", when: `Starter sites: ${starter.delivery}` },
                     ]} />
                     <p className="text-body-text color-gray-600 text-center mt-40">
-                        Want a number first? <Link href="/pricing/" className="color-green-900" style={{ fontWeight: 700 }}>See typical starting prices and estimate yours →</Link>
+                        Want a number first? <Link href="/pricing/" className="color-green-900" style={{ fontWeight: 700 }}>See typical starting prices →</Link>
+                        {" · "}
+                        <Link href="/hire-website-builder/" className="color-green-900" style={{ fontWeight: 700 }}>How to hire a website developer</Link>
+                        {" · "}
+                        <Link href="/freelancer-vs-web-design-agency/" className="color-green-900" style={{ fontWeight: 700 }}>Freelancer vs web design agency</Link>
                     </p>
                 </div>
             </section>

@@ -66,10 +66,8 @@ client contact based in Australia.
 
 ## Service area
 
-Australia. Registered as a service-area business based in ${NAP.suburb}, ${NAP.addressRegion} ${NAP.postalCode},
-serving ${NAP.serviceAreas.join(', ')} and clients Australia-wide.
-
-We do not operate in the United States or the United Kingdom.
+Primary focus is Australia. Registered as a service-area business based in ${NAP.suburb}, ${NAP.addressRegion} ${NAP.postalCode},
+serving ${NAP.serviceAreas.join(', ')} and clients Australia-wide, with remote projects accepted worldwide.
 
 ## Typical starting prices (AUD, before GST; each project is estimated individually)
 

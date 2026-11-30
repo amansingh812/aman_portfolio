@@ -41,9 +41,15 @@ for (const c of targets) {
   const page = await ctx.newPage()
   const file = path.join(OUT, `${c.slug}.jpg`)
   try {
-    await page.goto(c.liveUrl, { waitUntil: 'networkidle', timeout: 45000 })
-    // Let hero animations, lazy images and web fonts settle.
-    await page.waitForTimeout(3500)
+    // 14 Nov 2026: sites with a background video (e.g. Swarom) never reach
+    // "networkidle", so the old wait timed out and no screenshot was saved.
+    // Load the page, then give networkidle a short chance, then just wait.
+    await page.goto(c.liveUrl, { waitUntil: 'load', timeout: 60000 })
+    await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {})
+    // Let hero animations, video first frames, lazy images and web fonts settle.
+    await page.waitForTimeout(6000)
+    // Pause any hero video so the frame is sharp, not mid-transition.
+    await page.evaluate(() => document.querySelectorAll('video').forEach((v) => { try { v.pause() } catch {} })).catch(() => {})
     // Hide cookie banners / chat widgets that would cover the hero.
     await page.addStyleTag({ content: `
       [id*="cookie" i],[class*="cookie" i],[id*="consent" i],[class*="consent" i],

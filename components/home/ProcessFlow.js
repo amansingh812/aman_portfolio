@@ -3,8 +3,8 @@
  * Animated "how hiring us works" flow (homepage, Nov 2026).
  * Left: four steps on a rail that fills as the flow advances.
  * Right: a live mini-scene per step (chat, design, estimate, launch).
- * Auto-advances when in view; pauses on hover/focus; click or arrow keys to choose.
- * Respects prefers-reduced-motion (no auto-advance, no motion).
+ * Auto-advances every few seconds while in view; clicking a step jumps to it
+ * and the timer restarts from there. Reduced motion: steps still change, no animation.
  */
 import { useEffect, useRef, useState } from "react"
 
@@ -100,27 +100,27 @@ function Scene({ i, on }) {
         </div></div></div>)
 }
 
-export default function ProcessFlow({ steps, interval = 4200 }) {
+export default function ProcessFlow({ steps, interval = 3200 }) {
     const [i, setI] = useState(0)
     const [run, setRun] = useState(false)
-    const [hold, setHold] = useState(false)
     const ref = useRef(null)
 
+    /* Auto-advance whenever the flow is on screen (13 Nov 2026: no longer
+       paused by hover or by the OS "reduce motion" setting; that setting
+       still switches off the animations via CSS, only the step changes). */
     useEffect(() => {
-        if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return
-        const io = new IntersectionObserver(([e]) => setRun(e.isIntersecting), { threshold: 0.35 })
+        const io = new IntersectionObserver(([e]) => setRun(e.isIntersecting), { threshold: 0.2 })
         ref.current && io.observe(ref.current)
         return () => io.disconnect()
     }, [])
     useEffect(() => {
-        if (!run || hold) return
+        if (!run) return
         const t = setTimeout(() => setI((x) => (x + 1) % steps.length), interval)
         return () => clearTimeout(t)
-    }, [i, run, hold, steps.length, interval])
+    }, [i, run, steps.length, interval])
 
     return (
-        <div className="pf" ref={ref} onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)}
-            onFocus={() => setHold(true)} onBlur={() => setHold(false)}>
+        <div className="pf" ref={ref}>
             <style dangerouslySetInnerHTML={{ __html: CSS }} />
             <ol className="pf-steps">
                 <span className="pf-rail" aria-hidden="true"><i style={{ height: `${(i / (steps.length - 1)) * 100}%` }} /></span>
@@ -140,7 +140,7 @@ export default function ProcessFlow({ steps, interval = 4200 }) {
             </ol>
             <div className="pf-stage">
                 {steps.map((_, k) => <Scene key={k} i={k} on={k === i} />)}
-                {run && !hold && <span key={i} className="pf-prog" style={{ animation: `pfBar ${interval}ms linear forwards` }} />}
+                {run && <span key={i} className="pf-prog" style={{ animation: `pfBar ${interval}ms linear forwards` }} />}
             </div>
         </div>
     )
