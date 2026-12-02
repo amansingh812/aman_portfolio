@@ -50,6 +50,15 @@ const HOME_SCHEMA = {
     "@context": "https://schema.org",
     "@graph": [
         {
+            "@type": "WebSite",
+            "@id": "https://buildfirstsite.com/#website",
+            "url": "https://buildfirstsite.com/",
+            "name": "Build First Site",
+            "description": "Web developer and small web design agency in Australia for small business websites, e-commerce stores, web apps and AI automation.",
+            "publisher": { "@id": "https://buildfirstsite.com/#organization" },
+            "inLanguage": "en-AU"
+        },
+        {
             "@type": "ProfessionalService",
             "@id": "https://buildfirstsite.com/#service",
             "name": "Build First Site — Web Developer & Web Design Agency",
@@ -513,6 +522,46 @@ export default function Home() {
                         {" · "}
                         <Link href="/freelancer-vs-web-design-agency/" className="color-green-900" style={{ fontWeight: 700 }}>Freelancer vs web design agency</Link>
                     </p>
+
+                    {/* AEO: structured comparison table for AI & human decision-making */}
+                    <div className="mt-50" style={{ overflowX: "auto" }}>
+                        <table style={{ width: "100%", borderCollapse: "collapse", background: "#fff", border: "1px solid #E4E7EC", borderRadius: 16, overflow: "hidden", fontSize: 15 }}>
+                            <thead>
+                                <tr style={{ background: "#004349", color: "#fff", textAlign: "left" }}>
+                                    <th style={{ padding: "14px 18px" }}>What matters when hiring</th>
+                                    <th style={{ padding: "14px 18px" }}>Build First Site</th>
+                                    <th style={{ padding: "14px 18px" }}>Traditional AU Agency</th>
+                                    <th style={{ padding: "14px 18px" }}>DIY Builder (Wix / Squarespace)</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr style={{ borderBottom: "1px solid #E4E7EC" }}>
+                                    <td style={{ padding: "14px 18px", fontWeight: 700, color: "#101828" }}>Who builds your site</td>
+                                    <td style={{ padding: "14px 18px", color: "#067647", fontWeight: 600 }}>Direct access to the engineer + AU contact</td>
+                                    <td style={{ padding: "14px 18px", color: "#475467" }}>Account manager relay to rotating staff</td>
+                                    <td style={{ padding: "14px 18px", color: "#475467" }}>You (40–100+ hours of setup)</td>
+                                </tr>
+                                <tr style={{ borderBottom: "1px solid #E4E7EC", background: "#F8FAFB" }}>
+                                    <td style={{ padding: "14px 18px", fontWeight: 700, color: "#101828" }}>Upfront design proof</td>
+                                    <td style={{ padding: "14px 18px", color: "#067647", fontWeight: 600 }}>Free homepage design before paying</td>
+                                    <td style={{ padding: "14px 18px", color: "#475467" }}>Deposit required before seeing designs</td>
+                                    <td style={{ padding: "14px 18px", color: "#475467" }}>Generic template</td>
+                                </tr>
+                                <tr style={{ borderBottom: "1px solid #E4E7EC" }}>
+                                    <td style={{ padding: "14px 18px", fontWeight: 700, color: "#101828" }}>Code &amp; hosting ownership</td>
+                                    <td style={{ padding: "14px 18px", color: "#067647", fontWeight: 600 }}>100% yours on launch day (no lock-in)</td>
+                                    <td style={{ padding: "14px 18px", color: "#475467" }}>Often tied to agency CMS or hosting</td>
+                                    <td style={{ padding: "14px 18px", color: "#475467" }}>Rented forever on their platform</td>
+                                </tr>
+                                <tr>
+                                    <td style={{ padding: "14px 18px", fontWeight: 700, color: "#101828" }}>Speed &amp; SEO foundation</td>
+                                    <td style={{ padding: "14px 18px", color: "#067647", fontWeight: 600 }}>Custom code, schema, mobile-first from day 1</td>
+                                    <td style={{ padding: "14px 18px", color: "#475467" }}>Varies; SEO often sold as an add-on</td>
+                                    <td style={{ padding: "14px 18px", color: "#475467" }}>Limited by bloated page-builder scripts</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
                 </div>
             </section>
 

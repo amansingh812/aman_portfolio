@@ -19,7 +19,7 @@ const AU_COMMON = [
 export const SERVICE_EXTRAS = {
   /* ───────────────────────── WEB DEVELOPMENT ───────────────────────── */
   'web-development': {
-    metaTitle: 'Website Design & Development Australia | Custom, Fast Websites',
+    metaTitle: 'Website Development Company Australia | Custom Business Websites',
     heroImage: IMG + 'web-hero.png',
     heroAlt: 'A studio desk with a business website on a large monitor, layout previews on a laptop and the mobile version on a phone',
     answer: 'Build First Site designs and builds custom websites for small and medium businesses in Australia and worldwide. Each site is designed for your business, loads fast on phones, includes SEO from day one and can be edited by you. You see your homepage designed free first, get a written estimate after a short call, and own the code.',

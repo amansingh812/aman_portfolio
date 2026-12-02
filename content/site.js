@@ -25,6 +25,7 @@ export const SITE = {
     linkedin: 'https://www.linkedin.com/in/aman-singh-b3a7251a2',
     github: 'https://github.com/amansingh812',
     x: 'https://x.com/buildfirstsite',
+    clutch: 'https://clutch.co/profile/build-first-site',
     /** Verified Google Business Profile (Maps CID, stable). Used in sameAs. */
     google: 'https://maps.google.com/?cid=4960891190149780761',
   },

@@ -2065,7 +2065,7 @@ export const LANDING_PAGES = [
     eyebrow: 'Website developers for small business · Australia',
     h1: 'Hire someone to build your website',
     lead: 'Work directly with the website developer who writes your code, with your day-to-day contact in Australia and no web design agency overhead. We design your homepage free before you commit.',
-    answer: 'To hire someone to build a website in Australia, send a two-line brief (what your business does and what visitors should do), see a homepage design, then get a written estimate listing pages, features and timeline. Before paying, check that the code, domain and hosting will be in your name and that someone is responsible after launch.',
+    answer: 'To hire a website developer in Australia without agency overhead, send a two-line brief (what your business does and what visitors should do), review a custom homepage design first (delivered free in about two business days), and confirm a written phase-by-phase estimate. Before paying a deposit to any developer or agency, verify in writing that you will own 100% of the source code, domain, and hosting on launch day.',
     takeaways: [
       'There are <b>four ways to hire</b>: freelance marketplaces, task platforms, platform partners (Wix, Squarespace) and a developer or small studio directly.',
       'A good quote is <b>written</b>, lists pages and features, and says who supports the site after launch.',
@@ -2724,7 +2724,7 @@ export const LANDING_PAGES = [
       { type: 'h2', text: 'Further reading' },
       {
         type: 'p',
-        html: 'Related reading for healthcare practices: <a href="/ndis-website-design/" class="color-green-900">NDIS website design</a>, <a href="/how-much-does-a-website-cost-australia/" class="color-green-900">what a website costs</a>, <a href="/pricing/" class="color-green-900">pricing</a>.',
+        html: 'Related reading for healthcare practices: <a href="/hire-website-builder/" class="color-green-900">hire a website developer in Australia</a>, <a href="/ndis-website-design/" class="color-green-900">NDIS website design</a>, <a href="/how-much-does-a-website-cost-australia/" class="color-green-900">what a website costs</a>, <a href="/pricing/" class="color-green-900">pricing</a>.',
       },
       { type: 'h2', text: 'Dental website design questions' },
       {
