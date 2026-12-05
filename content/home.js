@@ -303,9 +303,9 @@ export const PROJECTS = [
     "category": "Real Estate",
     "filter": "Full Stack",
     "country": "🌐",
-    "liveUrl": "https://aurelia-real-estate-silk.vercel.app",
+    "liveUrl": "https://aurelia-real-estate-mu.vercel.app",
     "isConcept": true,
-    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Faurelia-real-estate-silk.vercel.app?w=800",
+    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Faurelia-real-estate-mu.vercel.app?w=800",
     "cover": {
       "from": "#1e1e1e",
       "to": "#3a3a3a",
@@ -371,9 +371,29 @@ export const PROJECTS = [
     "category": "Hospitality",
     "filter": "Full Stack",
     "country": "🇦🇺",
-    "liveUrl": "https://marlow-vine-restaurant.vercel.app",
+    "liveUrl": "https://marlow-vine-restaurant-pearl.vercel.app",
     "isConcept": true,
-    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fmarlow-vine-restaurant.vercel.app?w=800"
+    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fmarlow-vine-restaurant-pearl.vercel.app?w=800"
+  },
+  {
+    "id": "10",
+    "title": "Brightside Dental",
+    "subtitle": "Dental Clinic Website + Online Booking",
+    "description": "Patient-first site for a Carlton dental clinic — online booking with treatment pre-selection, an AI symptom triage tool that suggests the right appointment, six treatment pages with indicative pricing, HICAPS and health-fund info, and an emergency line.",
+    "techStack": [
+      "Next.js",
+      "React",
+      "AI Triage",
+      "Online Booking",
+      "JSON-LD"
+    ],
+    "metrics": "Online Booking · AI Patient Triage",
+    "category": "Healthcare",
+    "filter": "Full Stack",
+    "country": "🇦🇺",
+    "liveUrl": "https://dental-neon-six.vercel.app",
+    "isConcept": true,
+    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fdental-neon-six.vercel.app?w=800"
   }
 ];
 
