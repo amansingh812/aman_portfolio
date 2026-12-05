@@ -468,6 +468,84 @@ export const CASE_STUDIES = [
     ]
   },
   {
+    "slug": "brightside-dental",
+    "projectId": "10",
+    "name": "Brightside Dental",
+    "tagline": "A dental clinic site that turns visitors into booked appointments",
+    "metaTitle": "Brightside Dental: Dental Clinic Website Concept Build",
+    "metaDescription": "A concept build: a website for a sample Carlton dental clinic with online booking, an AI symptom triage tool, treatment pages with indicative pricing, and HICAPS and health-fund information.",
+    "industry": "Healthcare",
+    "location": "Carlton, Australia",
+    "liveUrl": "https://dental-neon-six.vercel.app",
+    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fdental-neon-six.vercel.app?w=1200",
+    "cover": {
+      "from": "#0b3a40",
+      "to": "#1f6f78",
+      "mark": "BD"
+    },
+    "timeline": "1.5 weeks",
+    "services": [
+      "Dental Clinic Website",
+      "Online Booking",
+      "AI Patient Triage",
+      "Schema"
+    ],
+    "techStack": [
+      "Next.js",
+      "React",
+      "AI Triage",
+      "Online Booking",
+      "JSON-LD"
+    ],
+    "challenge": [
+      "Brightside Dental is a concept build: a sample dental clinic in Carlton, Melbourne. The brief we set ourselves was a site that gets a nervous or in-pain patient from search result to booked appointment with as few steps as possible.",
+      "Most clinic sites bury prices, push every enquiry to the phone during business hours, and leave patients guessing which appointment type they need."
+    ],
+    "approach": [
+      {
+        "title": "Online booking from every page",
+        "body": "\"Book Online\" is always one tap away, and each treatment page links to the booking page with that treatment already selected, so patients don't have to start over."
+      },
+      {
+        "title": "AI symptom triage",
+        "body": "Patients describe what's wrong in their own words and the tool suggests the right appointment type, including when to call the emergency line instead."
+      },
+      {
+        "title": "Treatment pages with indicative prices",
+        "body": "Six treatment pages, from check-ups to clear aligners, each with an indicative price range, so patients know roughly what to expect before they book."
+      },
+      {
+        "title": "The practical details patients look for",
+        "body": "Opening hours, tram and parking directions, HICAPS and health-fund claiming, dentist profiles and an FAQ, all answered on the site instead of over the phone."
+      }
+    ],
+    "results": [
+      {
+        "label": "Booking",
+        "value": "Online, treatment pre-selected"
+      },
+      {
+        "label": "Triage",
+        "value": "AI appointment suggestion"
+      },
+      {
+        "label": "Pricing",
+        "value": "Indicative, per treatment"
+      },
+      {
+        "label": "Claims",
+        "value": "HICAPS info"
+      }
+    ],
+    "outcome": "The concept shows a clinic site that answers patients' real questions up front and turns more visits into booked appointments, including outside business hours.",
+    "keywords": [
+      "dental website design",
+      "dental clinic website",
+      "online booking for dentists",
+      "dental practice website australia"
+    ]
+  },
+  {
     "slug": "banish-shoes",
     "projectId": "07",
     "name": "Banish Shoes",

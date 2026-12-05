@@ -132,6 +132,19 @@ export const CASE_STUDY_EXTRAS = {
     ],
   },
 
+  'brightside-dental': {
+    concept: true,
+    summary: 'A concept build for a dental clinic: online booking from every page, AI symptom triage and clear treatment pricing.',
+    useCases: [
+      { who: 'The patient in pain', title: '“Do I need an emergency appointment?”', body: 'Patients often can\'t tell which appointment to book.', fix: 'An AI triage tool that suggests the right appointment type, or the emergency line.' },
+      { who: 'The price-checker', title: '“How much will this cost me?”', body: 'Most clinic sites hide prices until you call.', fix: 'Indicative prices on every treatment page, plus HICAPS info.' },
+    ],
+    relatedServices: [
+      { href: '/dental-website-design/', label: 'Dental website design' },
+      { href: '/industries/healthcare/', label: 'Healthcare websites' },
+    ],
+  },
+
   'banish-shoes': {
     summary: 'A WordPress store for made-to-order leather footwear, with ongoing maintenance since launch.',
     contextImage: U('photo-1614252235316-8c857d38b5f4', 'Brown leather lace-up shoes'),
