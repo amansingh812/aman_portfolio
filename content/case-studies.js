@@ -320,8 +320,8 @@ export const CASE_STUDIES = [
     "metaDescription": "A concept build showing how we design a conversion-first website for a 24/7 emergency plumber: trust-badge hero, quote-request form, click-to-call, and LocalBusiness + FAQ schema. Not client work.",
     "industry": "Trades / Home Services",
     "location": "Sydney, Australia",
-    "liveUrl": "https://harbour-plumbing-website.vercel.app",
-    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fharbour-plumbing-website.vercel.app?w=1200",
+    "liveUrl": "https://harbour-plumbing-website-tau.vercel.app",
+    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fharbour-plumbing-website-tau.vercel.app?w=1200",
     "cover": {
       "from": "#0f2233",
       "to": "#1d4e6b",
