@@ -243,8 +243,8 @@ export const CASE_STUDIES = [
     "metaDescription": "A concept build: AURELIA Estates & Prestige, a premium real-estate platform with high-end listings, advanced property search, and fast, polished UI that matches the properties it showcases.",
     "industry": "Real Estate",
     "location": "Global",
-    "liveUrl": "https://aurelia-real-estate-silk.vercel.app",
-    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Faurelia-real-estate-silk.vercel.app?w=1200",
+    "liveUrl": "https://aurelia-real-estate-mu.vercel.app",
+    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Faurelia-real-estate-mu.vercel.app?w=1200",
     "cover": {
       "from": "#1e1e1e",
       "to": "#3a3a3a",
@@ -398,8 +398,8 @@ export const CASE_STUDIES = [
     "metaDescription": "A concept build: an editorial website for a sample Fitzroy café and wine bar with a tabbed menu (no PDFs), provider-agnostic direct table bookings, and Restaurant + Menu schema for local discovery.",
     "industry": "Hospitality",
     "location": "Fitzroy, Australia",
-    "liveUrl": "https://marlow-vine-restaurant.vercel.app",
-    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fmarlow-vine-restaurant.vercel.app?w=1200",
+    "liveUrl": "https://marlow-vine-restaurant-pearl.vercel.app",
+    "image": "https://s0.wp.com/mshots/v1/https%3A%2F%2Fmarlow-vine-restaurant-pearl.vercel.app?w=1200",
     "cover": {
       "from": "#2a2016",
       "to": "#4d3a24",
