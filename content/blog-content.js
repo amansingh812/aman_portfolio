@@ -3,13 +3,13 @@ export const BLOG_CONTENT = {
     format: "v2",
     heroImage: "/assets/imgs/page/blog/best-web-design-agencies-australia-hero.png",
     heroAlt: "Illustration of an Australia map with website cards pinned across it, a balance scale of price tags and a key",
-    answer: "The best web design agency in Australia depends on budget, platform and whether you want to own your site. Published entry prices range from about $800 to $1,000 for small studios, with agencies higher. Compare on published price, technology and code ownership, and ask who you will actually deal with.",
-    takeaways: ["We compare six Australian agencies on <b>published price, technology and code ownership</b>.", "Entry prices start around <b>$800 to $1,000</b>; agency builds commonly run several thousand.", "The question few ask: <b>do you own the website</b> when the work ends?", "We are one of the six, so our weakness is stated up front."],
-    "lead": "Six Australian web design agencies, compared on published prices, technology and code ownership. We're one of the four — so here's our weakness up front, and every figure linked to its source.",
+    answer: "The best web design agency in Australia depends on budget, platform and whether you want to own your site. Published entry prices range from about $499 to $1,000 for small studios, with agencies higher. Compare on published price, technology and code ownership, and ask who you will actually deal with.",
+    takeaways: ["We compare six Australian agencies on <b>published price, technology and code ownership</b>.", "Entry prices start around <b>$499 to $1,000</b>; agency builds commonly run several thousand.", "The question few ask: <b>do you own the website</b> when the work ends?", "We are one of the six, so our weakness is stated up front."],
+    "lead": "Six Australian web design agencies, compared on published prices, technology and code ownership. We're one of the six — so here's our weakness up front, and every figure linked to its source.",
     "content": [
       {
         "type": "p",
-        "html": "Comparison · Australia · Updated October 2026"
+        "html": "Comparison · Australia · Updated December 2026"
       },
       {
         "type": "p",
@@ -40,9 +40,9 @@ export const BLOG_CONTENT = {
         "rows": [
           [
             "Build First Site",
-            "$800",
-            "$1,900",
-            "$4,500",
+            "$499",
+            "$1,500",
+            "$3,600",
             "Next.js / React"
           ],
           [
@@ -278,27 +278,27 @@ export const BLOG_CONTENT = {
         "rows": [
           [
             "Starter (3–5 pages)",
-            "$800",
+            "$499",
             "5–7 days"
           ],
           [
             "Business (up to 10 pages)",
-            "$1,900",
+            "$1,500",
             "2–3 weeks"
           ],
           [
             "E-commerce store",
-            "$4,500",
+            "$3,600",
             "4–6 weeks"
           ],
           [
             "Custom software",
-            "from $5,000",
+            "from $4,000",
             "6–12 weeks"
           ],
           [
             "Maintenance",
-            "$250/month",
+            "from $79/month",
             "Ongoing, cancel anytime"
           ]
         ]
@@ -370,7 +370,7 @@ export const BLOG_CONTENT = {
       {
         "type": "faq",
         "q": "Which Australian web design agencies publish their prices?",
-        "a": "Of the six compared here, five publish prices on their own websites: Build First Site, Aussify Web Design, Havealook, Alta Image and Let's Build A Website. Growth Digital publishes pricing models but no figures. Published entry prices ranged from $800 to $1,295 when checked on 12 October 2026."
+        "a": "Of the six compared here, five publish prices on their own websites: Build First Site, Aussify Web Design, Havealook, Alta Image and Let's Build A Website. Growth Digital publishes pricing models but no figures. Published entry prices ranged from $499 (ours, updated December 2026) to $1,295; competitor figures were checked on 12 October 2026."
       },
       {
         "type": "faq",
@@ -390,7 +390,7 @@ export const BLOG_CONTENT = {
       {
         "type": "faq",
         "q": "Should I pick the cheapest web design quote?",
-        "a": "Not on price alone. Compare what is included — hosting, GST, revisions, ongoing maintenance fees, and full code ownership. A $995 site on a proprietary CMS can cost far more over three years than a $1,900 site you own outright."
+        "a": "Not on price alone. Compare what is included — hosting, GST, revisions, ongoing maintenance fees, and full code ownership. A $995 site on a proprietary CMS can cost far more over three years than a $1,500 site you own outright."
       },
       {
         "type": "h2",
@@ -1222,6 +1222,7 @@ export const BLOG_CONTENT = {
     ]
   },
   "tradie-website-cost": {
+    answer: "A tradie website in Australia costs AU$499 to AU$3,600. A three to five page site is $499, up to ten pages with service-area pages and a quote form is $1,500, ten pages or more is $3,500, and online booking or job management is $3,600. Prices exclude GST and are confirmed in a written estimate.",
     lead:
       "A tradie website in Australia costs between AU$499 and AU$3,600. This guide breaks down what you get at each price, the ongoing costs most quotes leave out, and how to work out whether it pays for itself using your own job values.",
     content: [
@@ -1267,6 +1268,7 @@ export const BLOG_CONTENT = {
     ],
   },
   "wordpress-vs-custom-website": {
+    answer: "WordPress is cheaper only on the first invoice. A WordPress build runs AU$1,500 to $5,000, then adds hosting, premium plugins and maintenance, typically $8,000 to $20,000 over five years. A comparable custom site starts at $1,500 with free hosting available. Choose WordPress if you want plugins and editing freedom; choose custom for speed and ownership.",
     lead:
       "WordPress runs about 43% of the web, so it is rarely a wrong choice — but it is often a default one. This compares real five-year AUD costs, where each genuinely wins, and the one question that settles it for most Australian businesses.",
     content: [
@@ -1275,8 +1277,8 @@ export const BLOG_CONTENT = {
       {"type": "p", "html": "Roughly 43% of the web runs on WordPress, so this is not a fringe choice. It is the default for good reasons. It is also the default for bad ones — plenty of businesses are on it because an agency only builds WordPress, not because it was the right fit."},
       {"type": "h2", "text": "Five-year cost, honestly"},
       {"type": "p", "html": "Most comparisons stop at the build price, which hides where WordPress actually costs money."},
-      {"type": "table", "headers": ["", "WordPress", "Custom (Next.js)"], "rows": [["Build", "$1,500–5,000", "$1,900"], ["Hosting", "$15–50/mo (managed)", "$0–20/mo"], ["Premium plugins", "$200–600/yr", "$0"], ["Maintenance", "$80–250/mo", "$0, or $250 with Care + SEO"], ["Security incidents", "Occasional, sometimes expensive", "Rare — no plugin attack surface"], ["Five-year total", "~$8,000–20,000", "~$1,900–17,000"]]},
-      {"type": "p", "html": "The custom range looks wide because it depends entirely on whether you take a monthly plan. Custom with no retainer is a one-off $1,900. WordPress cannot be left alone — unpatched plugins are the single most common way small business sites get compromised."},
+      {"type": "table", "headers": ["", "WordPress", "Custom (Next.js)"], "rows": [["Build", "$1,500–5,000", "$1,500"], ["Hosting", "$15–50/mo (managed)", "$0–20/mo"], ["Premium plugins", "$200–600/yr", "$0"], ["Maintenance", "$80–250/mo", "$0, or $250 with Care + SEO"], ["Security incidents", "Occasional, sometimes expensive", "Rare — no plugin attack surface"], ["Five-year total", "~$8,000–20,000", "~$1,500–16,500"]]},
+      {"type": "p", "html": "The custom range looks wide because it depends entirely on whether you take a monthly plan. Custom with no retainer is a one-off $1,500. WordPress cannot be left alone — unpatched plugins are the single most common way small business sites get compromised."},
       {"type": "h2", "text": "Speed, and why it matters commercially"},
       {"type": "p", "html": "This is where the gap is widest and where it shows up in revenue rather than invoices."},
       {"type": "p", "html": "A typical WordPress business site with a page builder and a dozen plugins loads a large amount of CSS and JavaScript before anything appears. A Next.js site sends mostly pre-rendered HTML from an edge network. On a mid-range Android over 4G, that is often the difference between a page appearing in around two seconds and around five."},
@@ -1302,7 +1304,7 @@ export const BLOG_CONTENT = {
       {"type": "p", "html": "Practically: budget for a rebuild of the presentation layer, keep the content, keep the URLs, and redirect anything that changes. We do this regularly and it is a normal project rather than a rescue."},
       {"type": "h2", "text": "Common questions"},
       {"type": "faq", "q": "Is WordPress or a custom website better for SEO?", "a": "Closer than either side claims. WordPress with Yoast or Rank Math handles titles, meta descriptions, sitemaps and schema competently, and many WordPress sites rank at the top of competitive terms. Custom builds have an edge on Core Web Vitals, because they start fast rather than being optimised into it, and on precise structural control. Content quality and backlinks decide rankings far more than the platform does."},
-      {"type": "faq", "q": "Is WordPress cheaper than a custom website?", "a": "Cheaper to build, often more expensive to own. A WordPress build runs AU$1,500 to $5,000 against $1,900 for a comparable custom site, but add managed hosting at $15 to $50 a month, premium plugin licences at $200 to $600 a year, and maintenance at $80 to $250 a month. Over five years WordPress typically totals $8,000 to $20,000. A custom site with no retainer stays at its build price."},
+      {"type": "faq", "q": "Is WordPress cheaper than a custom website?", "a": "Usually not, once you count the running costs. A WordPress build runs AU$1,500 to $5,000 against $1,500 for a comparable custom site, then you add managed hosting at $15 to $50 a month, premium plugin licences at $200 to $600 a year, and maintenance at $80 to $250 a month. Over five years WordPress typically totals $8,000 to $20,000. A custom site with no retainer stays at its build price."},
       {"type": "faq", "q": "When should I choose WordPress over a custom build?", "a": "Choose WordPress if you publish heavily with multiple authors, if a mature plugin already solves your exact problem, if you need any developer to be able to maintain it, or if your budget is under $1,500 and you need a lot of pages. Choose custom if the site needs to do something specific, if speed matters commercially, or if you want to stop paying maintenance indefinitely."},
       {"type": "faq", "q": "Is WordPress secure?", "a": "WordPress core is well maintained and rarely the problem. The vulnerabilities are overwhelmingly in third-party plugins and themes, and they get exploited at scale precisely because the platform is so widely used. A WordPress site with twelve plugins has twelve update streams to keep patched. Keeping plugin count low and updates current handles most of the risk, but it is ongoing work that never ends."},
       {"type": "faq", "q": "Can I move my WordPress site to a custom website later?", "a": "Yes, and more easily than from Wix or Squarespace. Your content lives in a database you control and exports cleanly. The design and any page-builder layouts do not transfer, so budget for rebuilding the presentation layer while keeping content and URLs, with redirects for anything that changes. It is a normal project, not a rescue."},
@@ -1349,6 +1351,7 @@ export const BLOG_CONTENT = {
     ],
   },
   "ndis-website-cost": {
+    answer: "An NDIS provider website costs AU$499 to AU$3,600 for a standard build. A three to five page site is $499, up to ten pages with referral forms is $1,500, and portals or intake systems start at $3,600. Specialist NDIS agencies commonly quote $3,000 to $8,000 for similar scope. WCAG 2.1 AA accessibility should be included, not extra.",
     lead:
       "An NDIS provider website in Australia costs between AU$499 and AU$3,600 for a standard build, with specialist NDIS agencies typically quoting $3,000 to $8,000. This guide breaks down what changes the price, what accessibility compliance actually costs, and the ongoing fees most quotes leave out.",
     content: [
@@ -1507,7 +1510,7 @@ export const BLOG_CONTENT = {
       {"type": "p", "html": "Two audiences, different needs, one site. Support coordinators are assessing your credibility and service fit before they refer. Participants and families are working out whether you can help and how to reach you."},
       {"type": "ul", "items": ["<strong>Accessible to WCAG 2.1 AA</strong> — not as a badge, but because your users are more likely than most to rely on screen readers, keyboard navigation and high contrast", "<strong>A page per service</strong> rather than one combined services page — that is how you rank for what people actually search", "<strong>Plain English at Year 7 to 9</strong> — write \"we help you live independently\", not \"capacity building supports aligned to participant goals\"", "<strong>Obvious next step</strong> — a referral form or phone number that does not require scrolling to find", "<strong>Fast on a phone</strong> — most first visits are mobile, and speed is both an accessibility and a ranking factor"]},
       {"type": "h2", "text": "Being straight about where we sit", "oneline": "no NDIS clients yet; accessibility capability we can evidence."},
-      {"type": "p", "html": "<strong>Build First Site has not yet built a website for an NDIS provider.</strong> If deep sector experience is what you need most, one of the specialists above will serve you better and we would rather say so than win the job dishonestly."},
+      {"type": "p", "html": "<strong>Build First Site has not yet built a website for an NDIS provider.</strong> If deep sector experience is what you need most, one of the specialists above will serve you better and we would rather say so than win the job dishonestly. If accessibility and engineering matter more, our <a href=\"/ndis-website-design/\">NDIS website design</a> page explains how we build and what it costs."},
       {"type": "p", "html": "What we can evidence is the capability that decides whether an NDIS site is any good: we build accessible, fast, semantic websites, and WCAG 2.1 AA is included in every build rather than priced as an extra. Our client work is at <a href=\"https://www.hsracegear.com\" target=\"_blank\" rel=\"noopener\">hsracegear.com</a> and <a href=\"https://mobilearmour.com.au\" target=\"_blank\" rel=\"noopener\">mobilearmour.com.au</a> — none of it NDIS. Open them, run Lighthouse, and judge the build quality directly."},
       {"type": "p", "html": "Our prices are published: $499 for three to five pages, $1,500 for up to ten, $3,500 unlimited. Details on the <a href=\"/pricing/\">pricing page</a>, see how to <a href=\"/hire-website-builder/\">hire a website developer in Australia</a>, and read our <a href=\"/blog/ndis-website-cost/\">NDIS website cost guide</a> for what specialists charge."},
       {"type": "h2", "text": "Common questions"},
@@ -1737,7 +1740,7 @@ export const BLOG_CONTENT = {
         "<strong>What happens when I run out of minutes?</strong> Get the overage rate in writing.",
         "<strong>Is the price ex-GST?</strong>",
         "<strong>Is there a setup or training fee, and is there a lock-in contract?</strong>",
-        "<strong>Where are call recordings stored, and who can access them?</strong> Recordings contain personal information, so the Privacy Act 1988 applies. Ask where the data is processed.",
+        "<strong>Where are call recordings stored, and who can access them?</strong> Recordings contain personal information, and if your business is covered by the Privacy Act 1988 you are responsible for how they are handled. Ask where the data is processed.",
         "<strong>Does it connect to what I already use</strong> (Google Calendar, ServiceM8, Simpro, a CRM), or do I re-enter bookings by hand?",
         "<strong>Can I hear a recorded call from a business like mine?</strong> Every provider has a demo; ask for one in your trade."
       ]},

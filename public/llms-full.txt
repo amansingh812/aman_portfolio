@@ -79,7 +79,7 @@ estimate before work begins. A free homepage design is offered before any commit
 - [WordPress vs Custom Website Australia | 5-Year Cost](https://buildfirstsite.com/wordpress-vs-custom-website/)
 - [Webflow vs Custom Website Australia | 5-Year Cost](https://buildfirstsite.com/webflow-vs-custom-website/)
 - [Freelancer vs Web Design Agency Australia 2026](https://buildfirstsite.com/freelancer-vs-web-design-agency/)
-- [Affordable Website Design for Small Business | From $800](https://buildfirstsite.com/affordable-website-design-small-business/)
+- [Affordable Website Design for Small Business | From $499](https://buildfirstsite.com/affordable-website-design-small-business/)
 - [Small Business Website Redesign Australia](https://buildfirstsite.com/small-business-website-redesign/)
 - [Website Design Quote Australia | Written Estimate](https://buildfirstsite.com/website-design-quote/)
 - [Web Design Canberra 2026](https://buildfirstsite.com/web-design-canberra/)
@@ -408,7 +408,7 @@ https://buildfirstsite.com/wix-vs-custom-website/
 A: For a new business testing an idea? Possibly. For an established business that wants Google traffic and customers from their website? No — Wix's slow speed and limited SEO control will hold you back. A custom website built with Next.js will outrank a Wix site on the same keywords almost every time.
 
 **Q: Is Wix cheaper than a custom website?**
-A: Short term, yes. Wix starts at around $20–30 AUD/month. But over 5 years, that is $1,200–$1,800 — plus the cost of any apps or upgrades. A custom website from Build First Site starts at $800 AUD (landing page) or $1,900 AUD (business site) with zero ongoing monthly fees. After 2–3 years, a custom site is typically cheaper.
+A: Short term, yes. Wix starts at around $20–30 AUD/month. But over 5 years, that is $1,200–$1,800 — plus the cost of any apps or upgrades. A custom website from Build First Site starts at $499 AUD (a 3–5 page Starter site) or $1,500 AUD (a Business site of up to 10 pages) with zero ongoing monthly fees. After 2–3 years, a custom site is typically cheaper.
 
 **Q: Does Wix rank on Google as well as a custom website?**
 A: No. Wix sites typically score 40–65 on Google's mobile speed test (PageSpeed Insights). A custom-built Next.js website typically scores 90–100. Page speed is a confirmed Google ranking factor. Wix has also historically had issues with JavaScript rendering that makes pages harder for Google to index fully.
@@ -423,6 +423,9 @@ A: Yes, but you can't export your Wix content easily — Wix locks your content 
 
 ### Small Business Website Checklist (Australia 2026)
 https://buildfirstsite.com/small-business-website-checklist/
+
+**Q: What makes a good small business website in Australia?**
+A: A good small business website loads fast on a phone, shows up in Google for the services and suburbs you cover, and makes the next step obvious: a click-to-call button, a quote form or online booking. It also explains, in a privacy policy, how you handle the details people send through your forms. The 27 checks on this page cover each of these.
 
 **Q: What does a small business website need?**
 A: A small business website needs: a custom domain name, reliable hosting, a mobile-responsive design, a clear homepage with your value proposition, an About page, a Services or Products page, a Contact page, an SSL certificate (HTTPS), Google Analytics, Google Search Console, basic SEO (title tags, meta descriptions, sitemap), fast page load speed, and a privacy policy.
@@ -494,7 +497,7 @@ A: The fastest we can deliver is around 1 week for a simple landing page, assumi
 https://buildfirstsite.com/squarespace-vs-custom-website/
 
 **Q: Is Squarespace cheaper than a custom website?**
-A: For roughly the first three years, yes. Squarespace Business is around AU$49 a month with no upfront cost, so year one is about $588 against $1,900 for a custom build. By year three the totals are close to level, and after that the custom site is cheaper because a subscription never stops. If the website matters to your business beyond three years, building is the cheaper option.
+A: For roughly the first three years, yes. Squarespace Business is around AU$49 a month with no upfront cost, so year one is about $588 against $1,500 for a custom Business site. By year three the subscription has cost about $1,764, so the custom site is already cheaper, and the gap keeps growing because a subscription never stops. If the website matters to your business beyond three years, building is the cheaper option.
 
 **Q: Can I move my Squarespace site to a custom website later?**
 A: You can move the content, but not the site. Squarespace lets you export pages and blog posts in a limited format. The design, layout and any functionality stay behind, so a move is effectively a rebuild. That is worth knowing before you invest years of content into it, not after.
@@ -503,10 +506,10 @@ A: You can move the content, but not the site. Squarespace lets you export pages
 A: No, but it has a ceiling. The fundamentals are handled — titles, meta descriptions, sitemaps, clean URLs. What you cannot control is page structure, arbitrary schema markup, or performance problems originating in Squarespace's own code. For most small brochure sites that ceiling is high enough. For a business competing on organic search it becomes the limiting factor.
 
 **Q: When should I choose Squarespace over a custom build?**
-A: Choose Squarespace if you need something live this week on a near-zero budget, if it is a portfolio or simple brochure site that will not grow much, if you want to make design changes yourself constantly without a developer, or if you are still testing whether the business idea works. Do not spend $1,900 validating an idea — spend $49 a month, find out, then build properly.
+A: Choose Squarespace if you need something live this week on a near-zero budget, if it is a portfolio or simple brochure site that will not grow much, if you want to make design changes yourself constantly without a developer, or if you are still testing whether the business idea works. Do not spend $1,500 validating an idea — spend $49 a month, find out, then build properly.
 
 **Q: What about WordPress — where does that fit?**
-A: WordPress sits between Squarespace and a fully custom build. It is free and flexible, but you manage hosting, security updates and plugin compatibility yourself — or pay someone to. A WordPress build typically costs AU $3,000–$8,500 with ongoing hosting and maintenance on top. A custom Next.js build from us costs from $800, includes hosting setup, and has no platform dependency to maintain. For most Australian small businesses, the choice is Squarespace (quick and cheap) or custom (own it and rank with it) — WordPress makes the most sense when you need a specific plugin ecosystem.
+A: WordPress sits between Squarespace and a fully custom build. It is free and flexible, but you manage hosting, security updates and plugin compatibility yourself — or pay someone to. A WordPress build typically costs AU $3,000–$8,500 with ongoing hosting and maintenance on top. A custom Next.js build from us costs from $499, includes hosting setup, and has no platform dependency to maintain. For most Australian small businesses, the choice is Squarespace (quick and cheap) or custom (own it and rank with it) — WordPress makes the most sense when you need a specific plugin ecosystem.
 
 ---
 
@@ -540,7 +543,7 @@ A: Dental marketing agencies typically charge $3,000–$8,000 plus a monthly ret
 A: Yes. We integrate with HotDoc, Cliniko, Dental4Windows, and any booking system that provides an embed code or API. Online booking is the single biggest conversion improvement for most dental websites — patients who cannot book immediately often do not call back.
 
 **Q: Are patient testimonials allowed on dental websites under AHPRA guidelines?**
-A: AHPRA guidelines prohibit the use of patient testimonials in advertising. Displaying individual patient reviews on your practice website falls within advertising and needs to be handled carefully. Aggregate star ratings (e.g. "4.9 stars on Google") are generally acceptable. We build dental websites with AHPRA compliance in mind and can advise on what is and is not permissible.
+A: Only if they are not about clinical care. Ahpra prohibits testimonials in advertising, and a testimonial means a positive statement about the clinical aspects of a service, such as symptoms, treatment, outcome or the dentist's skill. Reviews about non-clinical things like friendly staff or easy booking are allowed. Your website counts as advertising, so every review shown on it needs checking. Ahpra's testimonial tool explains the rules; for a specific case, check with your professional indemnity insurer or Ahpra.
 
 **Q: How long does it take to build a dental website?**
 A: Typically two to four weeks for a Business package site. We start with a private staging link so you can review, request edits, and sign off before going live. The most common delay is waiting for professional team photos — we recommend organising these early in the project.
@@ -566,7 +569,7 @@ A: Yes. We keep your URLs so existing search rankings carry over, set up redirec
 A: Nothing. You have full source code and repository access in your name, deployed to your own Vercel account where possible. Any developer can pick it up. There is no proprietary platform to be locked into.
 
 **Q: How much does a WordPress website cost in Australia?**
-A: A typical small business WordPress build runs $2,000 to $4,000 up front, plus $15 to $60 a month hosting, $500 to $1,500 in premium plugins over five years, and $50 to $150 a month maintenance if you want it kept patched. That lands between $6,700 and $18,100 across five years. A custom build from us starts at $1,900 for the same page count with free hosting available (for example Cloudflare Pages) and no plugin fees.
+A: A typical small business WordPress build runs $2,000 to $4,000 up front, plus $15 to $60 a month hosting, $500 to $1,500 in premium plugins over five years, and $50 to $150 a month maintenance if you want it kept patched. That lands between $6,700 and $18,100 across five years. A custom build from us starts at $1,500 for the same page count with free hosting available (for example Cloudflare Pages) and no plugin fees.
 
 **Q: Is WordPress cheaper than a custom website?**
 A: Cheaper up front sometimes, more expensive over five years almost always. Hosting, premium plugins and mandatory maintenance add up, while a static custom build has no plugin fees and can host free on a plan that allows business use. The five-year table above shows the difference.
@@ -607,7 +610,7 @@ A: It is a fair question. A smaller studio carries some of the same continuity r
 
 ---
 
-### Affordable Website Design for Small Business | From $800
+### Affordable Website Design for Small Business | From $499
 https://buildfirstsite.com/affordable-website-design-small-business/
 
 **Q: How much is a landing page?**
@@ -766,4 +769,4 @@ A: Yes. Many Lovable projects already use Supabase for the database and sign-in.
 - Real client projects: hsracegear.com, mobilearmour.com.au, autozenlyai.com,
   planet.ltfinance.com
 
-_Generated from the site's own content files on 2026-12-05._
+_Generated from the site's own content files on 2026-12-07._

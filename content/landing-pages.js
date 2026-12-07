@@ -1625,6 +1625,7 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'wix-vs-custom-website',
+    answer: "Use Wix if you are testing an idea on a small budget and do not need Google traffic yet. Choose a custom website if your business depends on ranking and enquiries. Wix costs about $20–30 AUD a month, or $1,200–$1,800 over five years; a custom Business site is a one-off from $1,500, and you own the code.",
     image: '/assets/imgs/page/landing/wix-vs-custom-website.webp',
     imageAlt: 'Wix locked template compared with an open custom website build',
     metaTitle: 'Wix vs Custom Website Australia | 5-Year Cost',
@@ -1633,7 +1634,7 @@ export const LANDING_PAGES = [
     h1: 'Wix vs Custom Website Australia (2026) — The Honest Comparison',
     lead: 'The honest answer is: it depends on your stage. This guide breaks down the real AUD cost over five years, SEO performance, and long-term trade-offs of Wix vs a custom-built website — so you can decide without a sales pitch.',
     priceTiers: [],
-    lastUpdated: '2026-09-21',
+    lastUpdated: '2026-12-08',
     schemaType: 'Article',
     breadcrumb: 'Wix vs Custom Website',
     related: [
@@ -1645,7 +1646,7 @@ export const LANDING_PAGES = [
       { type: 'h2', text: 'The short answer' },
       {
         type: 'p',
-        html: '<strong>Use Wix if:</strong> you are testing an idea with no confirmed customers yet, your site is purely informational with no SEO goals, you genuinely enjoy building and maintaining it yourself, or you have under $800 to spend on anything digital right now.',
+        html: '<strong>Use Wix if:</strong> you are testing an idea with no confirmed customers yet, your site is purely informational with no SEO goals, you genuinely enjoy building and maintaining it yourself, or you have under $499 to spend on anything digital right now.',
       },
       {
         type: 'p',
@@ -1666,7 +1667,7 @@ export const LANDING_PAGES = [
             'Upfront cost',
             '$0',
             '$0',
-            '$1,900 AUD',
+            '$1,500 AUD',
           ],
           [
             'Monthly fee',
@@ -1678,19 +1679,19 @@ export const LANDING_PAGES = [
             'Cost at 1 year',
             '$336',
             '$420',
-            '$1,900',
+            '$1,500',
           ],
           [
             'Cost at 3 years',
             '$1,008',
             '$1,260',
-            '$1,900',
+            '$1,500',
           ],
           [
             'Cost at 5 years',
             '$1,680',
             '$2,100',
-            '$1,900 ← cheaper than Squarespace',
+            '$1,500 ← cheaper than both',
           ],
           [
             'E-commerce transaction fee',
@@ -1708,7 +1709,7 @@ export const LANDING_PAGES = [
       },
       {
         type: 'p',
-        html: '<strong>The bottom line:</strong> a custom website from $1,900 AUD breaks even with <a href="/squarespace-vs-custom-website/" class="color-green-900">Squarespace</a> by year 5. But a landing page from $800 AUD is cheaper than Wix within 2 years — and you own the code. If you are on Wix right now and you have been paying for 18+ months, you have probably already spent enough to have a better custom site.',
+        html: '<strong>The bottom line:</strong> a custom business website from $1,500 AUD breaks even with <a href="/squarespace-vs-custom-website/" class="color-green-900">Squarespace</a> in year 4 and with Wix in year 5. A smaller Starter site from $499 AUD is cheaper than Wix within 2 years — and you own the code. If you are on Wix right now and you have been paying for 18+ months, you have probably already spent enough to have a better custom site.',
       },
       { type: 'h2', text: 'SEO: where Wix really falls behind' },
       { type: 'p', html: 'Page speed is a confirmed Google ranking factor. Here is how the platforms compare on real speed tests.' },
@@ -1811,7 +1812,7 @@ export const LANDING_PAGES = [
       },
       {
         type: 'p',
-        html: 'Most businesses that have been on Wix for 12+ months have a website that ranks for nothing, converts few visitors, and costs them more per year than a Build First Site landing page. The honest move is to switch — and we can do it from $800 AUD.',
+        html: 'Most businesses that have been on Wix for 12+ months have a website that ranks for nothing, converts few visitors, and costs them more per year than a Build First Site landing page. The honest move is to switch — and we can do it from $499 AUD.',
       },
       { type: 'h2', text: 'Further reading' },
       {
@@ -1827,7 +1828,7 @@ export const LANDING_PAGES = [
       {
         type: 'faq',
         q: 'Is Wix cheaper than a custom website?',
-        a: 'Short term, yes. Wix starts at around $20–30 AUD/month. But over 5 years, that is $1,200–$1,800 — plus the cost of any apps or upgrades. A custom website from Build First Site starts at $800 AUD (landing page) or $1,900 AUD (business site) with zero ongoing monthly fees. After 2–3 years, a custom site is typically cheaper.',
+        a: 'Short term, yes. Wix starts at around $20–30 AUD/month. But over 5 years, that is $1,200–$1,800 — plus the cost of any apps or upgrades. A custom website from Build First Site starts at $499 AUD (a 3–5 page Starter site) or $1,500 AUD (a Business site of up to 10 pages) with zero ongoing monthly fees. After 2–3 years, a custom site is typically cheaper.',
       },
       {
         type: 'faq',
@@ -1861,7 +1862,7 @@ export const LANDING_PAGES = [
     h1: 'Small business website checklist (27 things)',
     lead: 'Everything your small business website needs before it goes live — from domain and hosting through to SEO, speed, legal pages, and analytics. Work through each section and you will have a site that actually works for your business.',
     priceTiers: [],
-    lastUpdated: '2026-11-04',
+    lastUpdated: '2026-12-08',
     schemaType: 'Article',
     breadcrumb: 'Small Business Website Checklist',
     related: [
@@ -1870,6 +1871,8 @@ export const LANDING_PAGES = [
       { href: '/pricing/', label: 'All pricing' },
     ],
     body: [
+      { type: 'h2', text: 'What a small business website needs to do', oneline: "get found on Google, answer buyers' questions, and turn visits into calls or enquiries." },
+      { type: 'p', html: 'A small business website has three jobs: show up when local customers search for what you do, answer the questions they have before they buy, and make it easy to call, book or send an enquiry. Everything on the checklist below supports one of those jobs. If you are still deciding what to spend, start with our <a href="/how-much-does-a-website-cost-australia/" class="color-green-900">website cost guide</a>; if you already have a site that is not working, see <a href="/small-business-website-redesign/" class="color-green-900">small business website redesign</a>.' },
       { type: 'h2', text: '1. Domain & hosting', oneline: "own your domain, use HTTPS, and pick hosting that allows business use." },
       { type: 'p', html: 'Your foundation. Get these right before anything else.' },
       { type: 'h3', text: 'Custom domain name registered' },
@@ -1995,12 +1998,12 @@ export const LANDING_PAGES = [
         type: 'p',
         html: 'WebP images are 25–35% smaller than JPEGs at the same quality. Setting explicit width/height on images prevents layout shifts (improves CLS score).',
       },
-      { type: 'h2', text: '6. Legal pages', oneline: "privacy policy and terms, required if you collect any personal data." },
-      { type: 'p', html: 'Required under Australian law for any business collecting personal data (contact forms, email sign-ups, purchases).' },
+      { type: 'h2', text: '6. Legal pages', oneline: "a privacy policy and terms, so customers know how you handle their details." },
+      { type: 'p', html: 'Whether the law requires them depends on your business, but every site that collects enquiries, sign-ups or orders should have them.' },
       { type: 'h3', text: 'Privacy Policy page' },
       {
         type: 'p',
-        html: 'Required under the Australian Privacy Act 1988 if you collect personal information (contact forms, emails, analytics). Link it in your footer.',
+        html: 'The Privacy Act 1988 applies to businesses with annual turnover over $3 million, and to some smaller ones regardless of size, including health service providers and businesses that trade in personal information. Most small businesses are exempt, but a clear privacy policy still builds trust with anyone filling in your forms. Check the OAIC small business privacy checklist if you are unsure, and link the policy in your footer.',
       },
       { type: 'h3', text: 'Terms & Conditions (if selling products or services)' },
       {
@@ -2035,6 +2038,11 @@ export const LANDING_PAGES = [
         html: 'Build First Site builds small business websites with every item on this checklist handled — domain setup, SEO, speed optimisation, legal pages, Google Analytics, and Google Search Console. <a href="/hire-website-builder/" class="color-green-900">See how we build websites →</a>',
       },
       { type: 'h2', text: 'Common questions' },
+      {
+        type: 'faq',
+        q: 'What makes a good small business website in Australia?',
+        a: 'A good small business website loads fast on a phone, shows up in Google for the services and suburbs you cover, and makes the next step obvious: a click-to-call button, a quote form or online booking. It also explains, in a privacy policy, how you handle the details people send through your forms. The 27 checks on this page cover each of these.',
+      },
       {
         type: 'faq',
         q: 'What does a small business website need?',
@@ -2156,6 +2164,7 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'how-long-does-it-take-to-build-a-website',
+    answer: "Most small business websites take two to three weeks. A three to five page site takes five to seven business days, an e-commerce store four to six weeks, and a custom web app six to twelve weeks or more. Projects that run long are usually waiting on copy or images, not code.",
     image: '/assets/imgs/page/landing/how-long-does-it-take-to-build-a-website.webp',
     imageAlt: 'Website build timeline from initial brief through to launch',
     metaTitle: 'How Long Does It Take to Build a Website? (2026)',
@@ -2164,7 +2173,7 @@ export const LANDING_PAGES = [
     h1: 'How long does it take to build a website?',
     lead: 'The honest answer: 2–3 weeks for most business websites, 4–6 weeks for e-commerce, and longer for complex web apps. Here is what those timelines actually look like — and what makes projects run long.',
     priceTiers: [],
-    lastUpdated: '2026-09-21',
+    lastUpdated: '2026-12-08',
     schemaType: 'Article',
     breadcrumb: 'How Long Does It Take to Build a Website?',
     related: [
@@ -2307,6 +2316,7 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'squarespace-vs-custom-website',
+    lastUpdated: '2026-12-08',
     image: '/assets/imgs/page/landing/squarespace-vs-custom-website.webp',
     imageAlt: 'Squarespace fixed template compared with a flexible custom build',
     metaTitle: 'Squarespace vs Custom Website Australia (2026)',
@@ -2343,7 +2353,7 @@ export const LANDING_PAGES = [
           [
             'Upfront',
             '$0',
-            '$1,900',
+            '$1,500',
           ],
           [
             'Monthly',
@@ -2353,17 +2363,17 @@ export const LANDING_PAGES = [
           [
             'Year 1',
             '~$588',
-            '$1,900',
+            '$1,500',
           ],
           [
             'Year 3',
             '~$1,764',
-            '$1,900',
+            '$1,500',
           ],
           [
             'Year 5',
             '~$2,940',
-            '$1,900',
+            '$1,500',
           ],
           [
             'Transaction fee (commerce)',
@@ -2393,7 +2403,7 @@ export const LANDING_PAGES = [
           '<strong>You need it live this week and the budget is near zero.</strong> A weekend of your own time and $49 a month beats waiting for anyone.',
           '<strong>It is a portfolio, a personal brand, or a simple brochure site</strong> that will not grow much. Squarespace\'s templates are genuinely well designed and you will get a better-looking result than a cheap custom job.',
           '<strong>You want to change things yourself, constantly, with no developer involved.</strong> Their editor is the best in the category. Nothing we build makes design changes as easy as dragging a block.',
-          '<strong>You are testing an idea.</strong> Do not spend $1,900 validating whether a business works. Spend $49 a month, find out, then build properly.',
+          '<strong>You are testing an idea.</strong> Do not spend $1,500 validating whether a business works. Spend $49 a month, find out, then build properly.',
         ],
       },
       { type: 'p', html: 'If two or more of those describe you, use Squarespace. We would rather tell you that than take a project you will regret.' },
@@ -2451,7 +2461,7 @@ export const LANDING_PAGES = [
           [
             'Upfront cost (AUD)',
             '$0',
-            'From $800',
+            'From $499',
           ],
           [
             'Ongoing cost (AUD)',
@@ -2461,7 +2471,7 @@ export const LANDING_PAGES = [
           [
             '5-year total (AUD)',
             '~$2,940+',
-            'From $800 (one-off)',
+            'From $499 (one-off)',
           ],
           [
             'SEO control',
@@ -2514,7 +2524,7 @@ export const LANDING_PAGES = [
       {
         type: 'faq',
         q: 'Is Squarespace cheaper than a custom website?',
-        a: 'For roughly the first three years, yes. Squarespace Business is around AU$49 a month with no upfront cost, so year one is about $588 against $1,900 for a custom build. By year three the totals are close to level, and after that the custom site is cheaper because a subscription never stops. If the website matters to your business beyond three years, building is the cheaper option.',
+        a: 'For roughly the first three years, yes. Squarespace Business is around AU$49 a month with no upfront cost, so year one is about $588 against $1,500 for a custom Business site. By year three the subscription has cost about $1,764, so the custom site is already cheaper, and the gap keeps growing because a subscription never stops. If the website matters to your business beyond three years, building is the cheaper option.',
       },
       {
         type: 'faq',
@@ -2529,12 +2539,12 @@ export const LANDING_PAGES = [
       {
         type: 'faq',
         q: 'When should I choose Squarespace over a custom build?',
-        a: 'Choose Squarespace if you need something live this week on a near-zero budget, if it is a portfolio or simple brochure site that will not grow much, if you want to make design changes yourself constantly without a developer, or if you are still testing whether the business idea works. Do not spend $1,900 validating an idea — spend $49 a month, find out, then build properly.',
+        a: 'Choose Squarespace if you need something live this week on a near-zero budget, if it is a portfolio or simple brochure site that will not grow much, if you want to make design changes yourself constantly without a developer, or if you are still testing whether the business idea works. Do not spend $1,500 validating an idea — spend $49 a month, find out, then build properly.',
       },
       {
         type: 'faq',
         q: 'What about WordPress — where does that fit?',
-        a: 'WordPress sits between Squarespace and a fully custom build. It is free and flexible, but you manage hosting, security updates and plugin compatibility yourself — or pay someone to. A WordPress build typically costs AU $3,000–$8,500 with ongoing hosting and maintenance on top. A custom Next.js build from us costs from $800, includes hosting setup, and has no platform dependency to maintain. For most Australian small businesses, the choice is Squarespace (quick and cheap) or custom (own it and rank with it) — WordPress makes the most sense when you need a specific plugin ecosystem.',
+        a: 'WordPress sits between Squarespace and a fully custom build. It is free and flexible, but you manage hosting, security updates and plugin compatibility yourself — or pay someone to. A WordPress build typically costs AU $3,000–$8,500 with ongoing hosting and maintenance on top. A custom Next.js build from us costs from $499, includes hosting setup, and has no platform dependency to maintain. For most Australian small businesses, the choice is Squarespace (quick and cheap) or custom (own it and rank with it) — WordPress makes the most sense when you need a specific plugin ecosystem.',
       },
     ],
     showPrices: true,
@@ -2652,17 +2662,18 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'dental-website-design',
+    lastUpdated: '2026-12-08',
     format: 'v2',
     heroImage: '/assets/imgs/page/landing/dental-website-design-hero.png',
-    answer: "A dental practice website should turn local searches into booked appointments: online booking, clear treatment pages, fast mobile loading, local SEO and copy that follows AHPRA advertising rules (no testimonials, no guaranteed outcomes). We build these without a template or a monthly platform fee, and you own the code.",
-    takeaways: ["The job of a dental site is <b>booked appointments</b>, mostly from phones.", "<b>AHPRA rules</b> apply to dental advertising: no testimonials, no misleading claims, no guaranteed results.", "A page per treatment and a complete Google Business Profile drive <b>local search</b>.", "We have no dental clients yet; we describe our approach and show a labelled concept build."],
+    answer: "A dental practice website should turn local searches into booked appointments: online booking, clear treatment pages, fast mobile loading, local SEO and copy that follows Ahpra advertising rules (no testimonials about clinical care, no guaranteed outcomes). We build these without a template or a monthly platform fee, and you own the code.",
+    takeaways: ["The job of a dental site is <b>booked appointments</b>, mostly from phones.", "<b>Ahpra rules</b> apply to dental advertising: no testimonials about clinical care, no misleading claims, no guaranteed results.", "A page per treatment and a complete Google Business Profile drive <b>local search</b>.", "We have no dental clients yet; we describe our approach and show a labelled concept build."],
     image: '/assets/imgs/page/landing/dental-website-design.webp',
     imageAlt: "Illustration of a dental clinic website on a phone and laptop with an online booking calendar and a map pin",
     metaTitle: 'Dental Website Design Australia 2026',
-    metaDescription: 'Dental practice website design Australia — appointment booking integrations, AHPRA-compliant copy, fast mobile pages.',
+    metaDescription: 'Dental practice website design Australia — appointment booking integrations, copy written to Ahpra advertising rules, fast mobile pages.',
     eyebrow: 'Healthcare · Dental',
     h1: 'Dental Website Design Australia — Built to Book More Patients',
-    lead: 'A dental practice website has one job: convert searchers into booked appointments. We build fast, AHPRA-compliant dental websites with appointment booking integrations, local SEO, and a Lighthouse score above 90 — so your practice appears in local search and converts when it does.',
+    lead: 'A dental practice website has one job: convert searchers into booked appointments. We build fast dental websites with appointment booking integrations, local SEO, copy written to Ahpra advertising rules, and a Lighthouse score above 90 — so your practice appears in local search and converts when it does.',
     priceTiers: [
       'business',
       'unlimited',
@@ -2693,7 +2704,7 @@ export const LANDING_PAGES = [
       { type: 'h2', text: 'AHPRA compliance on dental websites', oneline: "what the advertising rules mean for your copy, images and reviews." },
       {
         type: 'p',
-        html: 'AHPRA guidelines restrict health practitioners from using patient testimonials in marketing materials — a blanket "we have 200 five-star reviews" widget is a compliance issue if it displays individual patient testimonials on the page. We build dental websites with this in mind: aggregate review stars from Google Business Profile are fine, individual testimonials require care.',
+        html: 'Ahpra prohibits testimonials in health advertising, and it defines a testimonial as a positive statement about the <em>clinical</em> aspects of a service: symptoms, treatment, outcome or the practitioner\'s skill. Reviews about non-clinical things, such as friendly staff, easy parking or short waiting times, are allowed. A reviews widget that pulls in every Google review can show clinical comments on your own site, so we only display reviews you have checked. Ahpra\'s <a href="https://www.ahpra.gov.au/Resources/Advertising-hub/Resources-for-advertisers/Testimonial-tool.aspx" rel="noopener" class="color-green-900">testimonial tool</a> is the reference we work from.',
       },
       {
         type: 'p',
@@ -2705,7 +2716,7 @@ export const LANDING_PAGES = [
         items: [
           '<strong>Online appointment booking.</strong> HotDoc, Cliniko, or any booking system you already use. We integrate it so patients can book without calling — the single biggest conversion improvement for most dental sites.',
           '<strong>Individual treatment pages.</strong> One page per treatment — general dentistry, cosmetic, orthodontics, implants, emergency. Each page targets the specific search term patients use and provides the depth Google rewards.',
-          '<strong>Google Business Profile integration.</strong> Your star rating and review count displayed correctly — aggregate stars are AHPRA-compliant; individual testimonials require more care.',
+          '<strong>Google Business Profile integration.</strong> A link to your Google profile, and on-site reviews only where you have checked they do not mention clinical care.',
           '<strong>DentalMark or practice accreditation badges.</strong> Third-party trust signals that patients recognise.',
           '<strong>Team pages with photos and qualifications.</strong> Patients choose dentists based on who they will be treated by. A real photo and a list of qualifications converts better than a stock photo.',
           '<strong>Clear fee guides.</strong> Dental pricing anxiety is real. Practices that publish fee guides or Medicare/Child Dental Benefits Schedule information on the page reduce enquiry friction.',
@@ -2740,7 +2751,7 @@ export const LANDING_PAGES = [
       {
         type: 'faq',
         q: 'Are patient testimonials allowed on dental websites under AHPRA guidelines?',
-        a: 'AHPRA guidelines prohibit the use of patient testimonials in advertising. Displaying individual patient reviews on your practice website falls within advertising and needs to be handled carefully. Aggregate star ratings (e.g. "4.9 stars on Google") are generally acceptable. We build dental websites with AHPRA compliance in mind and can advise on what is and is not permissible.',
+        a: 'Only if they are not about clinical care. Ahpra prohibits testimonials in advertising, and a testimonial means a positive statement about the clinical aspects of a service, such as symptoms, treatment, outcome or the dentist\'s skill. Reviews about non-clinical things like friendly staff or easy booking are allowed. Your website counts as advertising, so every review shown on it needs checking. Ahpra\'s testimonial tool explains the rules; for a specific case, check with your professional indemnity insurer or Ahpra.',
       },
       {
         type: 'faq',
@@ -2756,6 +2767,7 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'wordpress-vs-custom-website',
+    lastUpdated: '2026-12-08',
     image: '/assets/imgs/page/landing/wordpress-vs-custom-website.webp',
     imageAlt: 'WordPress plugin overhead compared with a fast custom Next.js build',
     metaTitle: 'WordPress vs Custom Website Australia | 5-Year Cost',
@@ -2851,7 +2863,7 @@ export const LANDING_PAGES = [
           [
             'Initial build',
             '$2,000–4,000',
-            '$1,900',
+            '$1,500',
           ],
           [
             'Hosting (5 yrs)',
@@ -2866,12 +2878,12 @@ export const LANDING_PAGES = [
           [
             'Maintenance (5 yrs)',
             '$3,000–9,000',
-            '$0–9,000 (optional retainer)',
+            '$0–4,740 (optional Care plan)',
           ],
           [
             'Five-year total',
             '$6,700–18,100',
-            '$1,900–10,900',
+            '$1,500–6,240',
           ],
         ],
       },
@@ -2941,7 +2953,7 @@ export const LANDING_PAGES = [
       {
         type: 'faq',
         q: 'How much does a WordPress website cost in Australia?',
-        a: 'A typical small business WordPress build runs $2,000 to $4,000 up front, plus $15 to $60 a month hosting, $500 to $1,500 in premium plugins over five years, and $50 to $150 a month maintenance if you want it kept patched. That lands between $6,700 and $18,100 across five years. A custom build from us starts at $1,900 for the same page count with free hosting available (for example Cloudflare Pages) and no plugin fees.',
+        a: 'A typical small business WordPress build runs $2,000 to $4,000 up front, plus $15 to $60 a month hosting, $500 to $1,500 in premium plugins over five years, and $50 to $150 a month maintenance if you want it kept patched. That lands between $6,700 and $18,100 across five years. A custom build from us starts at $1,500 for the same page count with free hosting available (for example Cloudflare Pages) and no plugin fees.',
       },
       {
         type: 'faq',
@@ -2953,6 +2965,7 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'webflow-vs-custom-website',
+    lastUpdated: '2026-12-08',
     image: '/assets/imgs/page/landing/webflow-vs-custom-website.webp',
     imageAlt: 'Webflow visual builder compared with a hand-built custom codebase',
     metaTitle: 'Webflow vs Custom Website Australia | 5-Year Cost',
@@ -3047,7 +3060,7 @@ export const LANDING_PAGES = [
           [
             'Initial build',
             '$2,000–5,000',
-            '$1,900',
+            '$1,500',
           ],
           [
             'Platform fees (5 yrs)',
@@ -3062,7 +3075,7 @@ export const LANDING_PAGES = [
           [
             'Five-year total',
             '$3,380–7,940',
-            '$1,900',
+            '$1,500',
           ],
         ],
       },
@@ -3297,17 +3310,18 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'affordable-website-design-small-business',
+    lastUpdated: '2026-12-08',
     format: 'v2',
     image: '/assets/imgs/page/landing/how-much-does-a-website-cost-australia.webp',
     imageAlt: "Illustration of a small shopfront beside a laptop showing a website, a piggy bank and a key for ownership",
     heroImage: '/assets/imgs/page/landing/affordable-website-design-hero.png',
-    answer: "Affordable website design for a small business means a fair five-year cost, not just a low starting price. Our packages start at $800 for 3 to 5 pages, with no monthly platform fee and the code in your name, and we design your homepage free before you pay anything.",
-    takeaways: ["Judge \"cheap\" over <b>five years</b>: platform fees add up faster than build prices.", "Our packages start at <b>$800</b>; see your homepage designed free first.", "Low cost comes from <b>no agency overhead</b>, not from cutting SEO, design or ownership.", "A cheap site is a false economy if you cannot own it, edit it or get found on Google."],
-    metaTitle: 'Affordable Website Design for Small Business | From $800',
-    metaDescription: 'Affordable website design for Australian small business from $800 AUD. Clear starting prices, no monthly fee, and you own the code. Free homepage design first.',
+    answer: "Affordable website design for a small business means a fair five-year cost, not just a low starting price. Our packages start at $499 for 3 to 5 pages, with no monthly platform fee and the code in your name, and we design your homepage free before you pay anything.",
+    takeaways: ["Judge \"cheap\" over <b>five years</b>: platform fees add up faster than build prices.", "Our packages start at <b>$499</b>; see your homepage designed free first.", "Low cost comes from <b>no agency overhead</b>, not from cutting SEO, design or ownership.", "A cheap site is a false economy if you cannot own it, edit it or get found on Google."],
+    metaTitle: 'Affordable Website Design for Small Business | From $499',
+    metaDescription: 'Affordable website design for Australian small business from $499 AUD. Clear starting prices, no monthly fee, and you own the code. Free homepage design first.',
     eyebrow: 'Affordable',
     h1: 'Affordable Website Design for Small Business',
-    lead: 'Most Australian agencies will not tell you a price until you have sat through a discovery call. Ours start at $800, every figure is published on this page, and there is no monthly fee afterwards because you own the code. You also get a free homepage design before you spend anything.',
+    lead: 'Most Australian agencies will not tell you a price until you have sat through a discovery call. Ours start at $499, every figure is published on this page, and there is no monthly fee afterwards because you own the code. You also get a free homepage design before you spend anything.',
     priceTiers: [
       'starter',
       'business',
@@ -3344,7 +3358,7 @@ export const LANDING_PAGES = [
       { type: 'p', html: '<strong>Five-year cost = build price + (monthly fee &times; 60) + the cost of rebuilding if you ever need to leave.</strong>' },
       {
         type: 'p',
-        html: 'Our column of that sum is short: $800 to build, no monthly fee because you host it yourself, and nothing to pay if you leave because the repository is already yours. The other column depends on who you are comparing us with — so do the multiplication on whatever quote you are holding. If a provider will not tell you the monthly fee, or cannot say what happens to your site if you stop paying it, that is your answer.',
+        html: 'Our column of that sum is short: $499 to build, no monthly fee because you host it yourself, and nothing to pay if you leave because the repository is already yours. The other column depends on who you are comparing us with — so do the multiplication on whatever quote you are holding. If a provider will not tell you the monthly fee, or cannot say what happens to your site if you stop paying it, that is your answer.',
       },
       {
         type: 'p',
@@ -3369,7 +3383,7 @@ export const LANDING_PAGES = [
         ],
       },
       { type: 'p', html: 'Ask for one from the <a href="/contact/" class="color-green-900">contact page</a> and tell us what the business does.' },
-      { type: 'h2', text: 'Why we can charge $800 when agencies charge $5,000', oneline: "no sales team, no office overhead, and a modern stack." },
+      { type: 'h2', text: 'Why we can charge $499 when agencies charge $5,000', oneline: "no sales team, no office overhead, and a modern stack." },
       { type: 'p', html: 'Not because the work is worse. Because the overhead is smaller and we do not have to recover it from you.' },
       {
         type: 'table',
@@ -3404,7 +3418,7 @@ export const LANDING_PAGES = [
         type: 'p',
         html: 'A $5,000 quote for a five page site is not five thousand dollars of building. It is roughly a thousand dollars of building and four thousand of everything else. We stripped out the everything else.',
       },
-      { type: 'h2', text: 'What you still get at $800', oneline: "custom design, SEO foundations, a CMS and full code ownership." },
+      { type: 'h2', text: 'What you still get at $499', oneline: "custom design, SEO foundations, a CMS and full code ownership." },
       {
         type: 'ul',
         items: [
@@ -3913,13 +3927,14 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'website-hosting-cost-australia',
+    answer: "Hosting a small business website in Australia costs $0 to about $65 AUD a month. A static or Next.js site hosts free on Cloudflare Pages at normal small business traffic. WordPress needs paid hosting, typically $9 to $65 a month, and Vercel needs its US$20 Pro plan for business use.",
     metaTitle: 'How Much Does Website Hosting Cost? (Australia, 2026)',
     metaDescription: 'What website hosting actually costs in Australia: per month, per year, free options, and every platform compared in AUD. Checked September 2026.',
     eyebrow: 'Australia · 2026',
     h1: 'How much does website hosting cost?',
     lead: 'Short answer: $0 to about $65 AUD a month for a small business website, and a large share of Australian businesses are paying at the top of that range for something they could get free. Here is every number, checked in September 2026.',
     schemaType: 'Article',
-    lastUpdated: '2026-09-24',
+    lastUpdated: '2026-12-08',
     breadcrumb: 'Website Hosting Cost',
     priceTiers: [
       'starter',
@@ -4230,7 +4245,7 @@ export const LANDING_PAGES = [
           [
             'Build',
             '$0 (your time)',
-            '$800 - $1,900',
+            '$499 - $1,500',
           ],
           [
             'Hosting / subscription',
@@ -4250,7 +4265,7 @@ export const LANDING_PAGES = [
           [
             '<strong>Year one total</strong>',
             '<strong>$214 - $680</strong>',
-            '<strong>$810 - $1,920</strong>',
+            '<strong>$509 - $1,520</strong>',
           ],
         ],
       },
@@ -4271,7 +4286,7 @@ export const LANDING_PAGES = [
           [
             'Build',
             '$0',
-            '$800 - $1,900',
+            '$499 - $1,500',
           ],
           [
             'Hosting / subscription × 5 years',
@@ -4286,7 +4301,7 @@ export const LANDING_PAGES = [
           [
             '<strong>Five-year total</strong>',
             '<strong>$1,070 - $3,400</strong>',
-            '<strong>$850 - $2,000</strong>',
+            '<strong>$549 - $1,600</strong>',
           ],
           [
             'If you want to leave',

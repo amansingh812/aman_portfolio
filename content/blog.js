@@ -38,6 +38,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "wordpress-vs-custom-website",
+    updated: "2026-12-08",
     metaDescription: "WordPress or custom-coded in 2026? Real cost, speed, SEO, security and maintenance differences for Australian businesses, compared honestly.",
     metaTitle: "WordPress vs Custom Website: Which Is Right for You?",
     title: "WordPress vs Custom Website: Which Is Right for Your Business? (2026)",
@@ -82,8 +83,9 @@ export const BLOG_POSTS = [
   },
   {
     slug: "tradie-website-cost",
+    updated: "2026-12-08",
     metaDescription: "What a tradie website costs in Australia in 2026 — plumbers, electricians and builders. Real AUD prices and how to tell if it pays for itself.",
-    metaTitle: "Tradie Website Cost Australia 2026: $499–$4,500",
+    metaTitle: "Tradie Website Cost Australia 2026: $499–$3,600",
     title: "How Much Does a Tradie Website Cost in Australia? (2026)",
     excerpt: "What a tradie website costs in Australia in 2026 — for plumbers, electricians, builders and trades. Real AUD prices and how to tell if it pays for itself.",
     category: "Pricing Guide",
@@ -101,7 +103,7 @@ export const BLOG_POSTS = [
     excerpt: "We compared six Australian web design agencies side by side — including our own. Real AUD figures, what each includes, and the code ownership question.",
     category: "Comparison",
     date: "2026-08-07",
-    updated: "2026-11-04",
+    updated: "2026-12-08",
     readingTime: "9 min read",
     href: "/blog/best-web-design-agencies-australia/",
     thumb: "/assets/imgs/page/blog/best-web-design-agencies-australia-hero.png",
@@ -122,8 +124,9 @@ export const BLOG_POSTS = [
   },
   {
     slug: "ndis-website-cost",
+    updated: "2026-12-08",
     metaDescription: "What an NDIS provider website costs in Australia — real AUD figures, why specialists charge a premium, and what accessibility actually costs.",
-    metaTitle: "NDIS Website Cost Australia 2026: $499–$4,500",
+    metaTitle: "NDIS Website Cost Australia 2026: $499–$3,600",
     title: "How Much Does an NDIS Website Cost in Australia? (2026)",
     excerpt: "What an NDIS provider website costs in Australia — real AUD figures, why specialists charge a premium, and what accessibility compliance actually costs.",
     category: "Pricing Guide",
@@ -202,6 +205,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "ai-receptionist-australia-cost",
+    updated: "2026-12-08",
     metaDescription: "AI receptionist prices in Australia: published plans from $95 to $600 a month, setup fees and minute limits, and when a missed-call text-back is enough.",
     metaTitle: "AI Receptionist Australia: Real Costs Compared (2026)",
     title: "AI Receptionist Australia: What It Costs, and When a Missed-Call Text-Back Is Enough",

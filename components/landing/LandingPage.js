@@ -357,6 +357,12 @@ export default function LandingPage({ page }) {
                                     </time>
                                 </p>
                             )}
+                            {page.answer && (
+                                <div className="mb-30" style={{ background: "#E6F3F5", borderLeft: "4px solid #006D77", borderRadius: 12, padding: "20px 24px" }}>
+                                    <h2 className="text-body-lead color-gray-900 mb-5" style={{ fontSize: 15, textTransform: "uppercase", letterSpacing: ".06em" }}>Short answer</h2>
+                                    <p className="text-body-text color-gray-900 mb-0">{page.answer}</p>
+                                </div>
+                            )}
                             {/* Pages with an inline form scroll to it; others go to /contact/. */}
                             <Link href={page.inlineForm ? "#quote" : "/contact/"} className="btn btn-black icon-arrow-right-white mr-15">
                                 Get an estimate

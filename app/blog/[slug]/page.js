@@ -254,6 +254,12 @@ export default async function BlogPost({ params }) {
                                 <div className="text-summary">
                                     {article.lead || post.excerpt}
                                 </div>
+                                {article.answer && (
+                                <div className="mt-25 mb-0" style={{ background: "#E6F3F5", borderLeft: "4px solid #006D77", borderRadius: 12, padding: "20px 24px" }}>
+                                    <h2 className="text-body-lead color-gray-900 mb-5" style={{ fontSize: 15, textTransform: "uppercase", letterSpacing: ".06em" }}>Short answer</h2>
+                                    <p className="text-body-text color-gray-900 mb-0">{article.answer}</p>
+                                </div>
+                            )}
                             </div>
                         </div>
 

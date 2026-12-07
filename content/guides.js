@@ -254,6 +254,7 @@ export const GUIDES = [
     "excerpt": "Hourly rates, fixed-price ranges, and the questions that tell you whether a quote is fair — written by someone who publishes their prices.",
     "readingTime": "8 min read",
     "datePublished": "2026-08-01",
+    "dateModified": "2026-12-08",
     "intro": [
       "Almost nobody in Australian web development publishes their rates. You get \"contact us for a quote\", then three wildly different numbers with no way to tell which one is reasonable. That opacity is not an accident — it makes comparison hard, and hard comparison protects margins.",
       "This guide lays out what freelance and small-studio web developers actually charge in Australia, why the ranges are so wide, and how to work out whether a quote in front of you is fair. We publish our own prices, so we have no particular reason to keep this vague."
@@ -280,7 +281,7 @@ export const GUIDES = [
         "body": [
           "A single landing page — one page, a form, conversion-focused — generally runs from around $600 to $2,500 depending on design complexity and whether the copy is written for you. A standard small-business website of five to ten pages typically lands between $2,000 and $8,000. A custom e-commerce store usually starts around $4,000 and rises quickly with catalogue size and integrations. Web applications and SaaS products start around $6,500 for a genuine MVP and go up from there.",
           "Australian agencies quote considerably higher for comparable scope — commonly $10,000 and up for a business website, and $50,000-plus for app work. Some of that premium buys real things: account management, larger teams, redundancy if someone leaves. Some of it buys the overhead of those same things. Whether it is worth it depends on the size and risk of your project.",
-          "For reference, our published starting points are $800 for a three to five page site, $1,900 for up to ten pages, $3,500 for ten pages or more, $4,500 for e-commerce or an application, and $5,000 for custom software."
+          "For reference, our published starting points are $499 for a three to five page site, $1,500 for up to ten pages, $3,500 for ten pages or more, $3,600 for e-commerce or an application, and from $4,000 for custom software."
         ]
       },
       {

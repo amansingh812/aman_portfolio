@@ -62,7 +62,7 @@ export default async function GuidePage({ params }) {
             headline: g.title,
             description: g.metaDescription || g.excerpt,
             datePublished: g.datePublished,
-            dateModified: g.datePublished,
+            dateModified: g.dateModified || g.datePublished,
             inLanguage: "en-AU",
             mainEntityOfPage: url,
             author: { "@type": "Organization", name: SITE.name, url: SITE.url },
@@ -97,7 +97,7 @@ export default async function GuidePage({ params }) {
                             <h1 className="text-heading-1 color-gray-900 mt-25 mb-20">{g.title}</h1>
                             <p className="text-body-text color-gray-500 mb-30">
                                 {g.readingTime}
-                                {g.datePublished && ` · Updated ${g.datePublished}`}
+                                {(g.dateModified || g.datePublished) && ` · Updated ${g.dateModified || g.datePublished}`}
                             </p>
                             {/* Rendered as HTML so guide copy can carry inline
                                 internal links. Content is authored by us in

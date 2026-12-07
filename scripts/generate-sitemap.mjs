@@ -53,6 +53,8 @@ const SITE = 'https://buildfirstsite.com'
 const TODAY = new Date().toISOString().slice(0, 10)
 
 const warnings = []
+/** `${file}#${slug}` → per-entry date from the data file, when it has one */
+const entryDates = new Map()
 
 /** Slug list from a content file, tolerant of 'single' and "double" quotes. */
 function slugsFrom(relPath) {
@@ -64,9 +66,18 @@ function slugsFrom(relPath) {
     const src = fs.readFileSync(abs, 'utf8')
     const out = new Set()
     // Top-level entries only: `slug:` / `"slug":` at the start of a line.
-    for (const m of src.matchAll(/^\s*["']?slug["']?\s*:\s*["']([a-z0-9-]+)["']/gm)) {
+    const matches = [...src.matchAll(/^\s*["']?slug["']?\s*:\s*["']([a-z0-9-]+)["']/gm)]
+    matches.forEach((m, i) => {
+        // An entry with `canonicalTo` declares another URL as canonical, so it
+        // must not be listed: a sitemap should only contain canonical URLs.
+        const body = src.slice(m.index, matches[i + 1]?.index ?? src.length)
+        if (/^\s*["']?canonicalTo["']?\s*:/m.test(body)) return
         out.add(m[1])
-    }
+        // A per-entry date wins over the file's commit date, so editing one
+        // entry in a shared data file does not mark every page as changed.
+        const d = body.match(/^\s*["']?(?:lastUpdated|updated|dateModified)["']?\s*:\s*["'](\d{4}-\d{2}-\d{2})["']/m)
+        if (d) entryDates.set(`${relPath}#${m[1]}`, d[1])
+    })
     return [...out]
 }
 
@@ -113,9 +124,9 @@ function lastmodFor(relPath) {
 
 /** url → source file (decides lastmod) */
 const pages = new Map()
-const add = (url, file, priority) => {
+const add = (url, file, priority, slug) => {
     if (pages.has(url)) return
-    pages.set(url, { file, priority })
+    pages.set(url, { file, priority, date: slug ? entryDates.get(`${file}#${slug}`) : undefined })
 }
 
 const DATA = [
@@ -129,7 +140,7 @@ const DATA = [
     ['content/case-studies.js', '/work/', 0.6],
 ]
 for (const [file, prefix, priority] of DATA) {
-    for (const slug of slugsFrom(file)) add(`${prefix}${slug}/`, file, priority)
+    for (const slug of slugsFrom(file)) add(`${prefix}${slug}/`, file, priority, slug)
 }
 
 // Static routes from the app tree — excluding dynamic segments and noindex pages.
@@ -174,12 +185,38 @@ const urls = [...pages.keys()].sort((a, b) => {
     return a.localeCompare(b)
 })
 
+/*
+ * lastmod per URL:
+ *  1. The entry's own date (lastUpdated / updated / dateModified), when the
+ *     data file has one. That date also drives the visible "Updated" line and
+ *     schema dateModified, so all three agree.
+ *  2. For entries in a shared data file with no date of their own, keep the
+ *     lastmod already published. Otherwise one edit anywhere in
+ *     landing-pages.js re-dates ~40 untouched pages, which tells Google they
+ *     changed when they did not. New URLs get today.
+ *  3. Pages defined by their own file (app/<route>/page.js): the file's last
+ *     commit date, as before.
+ */
+const previousLastmod = new Map()
+try {
+    const prev = fs.readFileSync(path.join(ROOT, 'public/sitemap.xml'), 'utf8')
+    for (const m of prev.matchAll(/<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g)) {
+        previousLastmod.set(m[1].replace(SITE, ''), m[2])
+    }
+} catch { /* first run */ }
+const SHARED = new Set(DATA.map(([f]) => f))
+function lastmodOf(url, file, date) {
+    if (date) return date
+    if (SHARED.has(file)) return previousLastmod.get(url) || TODAY
+    return lastmodFor(file)
+}
+
 const body = urls
     .map((url) => {
-        const { file, priority } = pages.get(url)
+        const { file, priority, date } = pages.get(url)
         return `  <url>
     <loc>${SITE}${url}</loc>
-    <lastmod>${lastmodFor(file)}</lastmod>
+    <lastmod>${lastmodOf(url, file, date)}</lastmod>
     <changefreq>${url === '/' ? 'weekly' : 'monthly'}</changefreq>
     <priority>${priority.toFixed(1)}</priority>
   </url>`
