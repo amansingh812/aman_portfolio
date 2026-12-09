@@ -291,13 +291,13 @@ export default function FreeHomepageDesignPage() {
                 <div className="container">
                     <div className="row"><div className="col-lg-10 mx-auto">
                         <div className="fd-ceo">
-                            <span className="fd-av" aria-hidden="true">AS</span>
+                            <span className="fd-av" aria-hidden="true">BFS</span>
                             <div>
                                 <p className="text-body-lead color-gray-700 mb-10">
-                                    “I offer the homepage design free because I’d rather earn your trust with work than with a pitch.
-                                    If the design isn’t right for you, you’ve lost nothing, and I’ve learned what you need.”
+                                    “We offer the homepage design free because we’d rather earn your trust with real work than with a pitch.
+                                    If the design isn’t right for you, you’ve lost nothing, and we’ve learned what you need.”
                                 </p>
-                                <p className="text-heading-6 color-gray-900 mb-0">Aman Singh <span className="color-gray-500" style={{ fontWeight: 400 }}>· Founder and engineer, Build First Site</span></p>
+                                <p className="text-heading-6 color-gray-900 mb-0">Build First Site <span className="color-gray-500" style={{ fontWeight: 400 }}>· Engineering &amp; Client Team</span></p>
                             </div>
                         </div>
                     </div></div>

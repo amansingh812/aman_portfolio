@@ -64,7 +64,7 @@ export const SERVICE_EXTRAS = {
       ],
       points: AU_COMMON,
     },
-    founder: '“I started Build First Site because too many small businesses were paying every month for websites they didn’t own and couldn’t change. Every site we build is one I’d be happy to hand to another developer tomorrow: fast, clean, and fully yours. When you hire us, you talk to the person writing the code.”',
+    founder: '“We started Build First Site because too many small businesses were paying every month for websites they didn’t own and couldn’t change. Every site we build is one we’d be happy to hand to another developer tomorrow: fast, clean, and fully yours. When you hire us, you talk directly to the team writing the code.”',
   },
 
   /* ───────────────────────── MOBILE APPS ───────────────────────── */
@@ -117,7 +117,7 @@ export const SERVICE_EXTRAS = {
         AU_COMMON[1],
       ],
     },
-    founder: '“Before I start any app, I ask whether it needs to be an app at all. Half the time a fast web app does the job for far less. When an app is the right answer, I build the whole thing, backend included, and publish it under your name.”',
+    founder: '“Before we start any app, we ask whether it needs to be an app at all. Half the time a fast web app does the job for far less. When an app is the right answer, we build the whole thing, backend included, and publish it under your name.”',
   },
 
   /* ───────────────────────── CUSTOM SOFTWARE ───────────────────────── */
@@ -170,7 +170,7 @@ export const SERVICE_EXTRAS = {
         AU_COMMON[1],
       ],
     },
-    founder: '“My background is enterprise software, including fintech, where getting data and permissions right isn’t optional. I bring the same care to small-business systems, without the enterprise price tag or the lock-in.”',
+    founder: '“Our engineering background includes enterprise software and fintech, where getting data and permissions right isn’t optional. We bring the same care to small-business systems, without the enterprise price tag or the lock-in.”',
   },
 
   /* ───────────────────────── MARKETING & SEO ───────────────────────── */
@@ -223,7 +223,7 @@ export const SERVICE_EXTRAS = {
         { b: 'Month to month', t: 'No lock-in contract; cancel with 30 days’ notice.' },
       ],
     },
-    founder: '“I won’t promise you position one. Nobody can. What I can promise is that the technical side will be right, the reports will be honest, and every month we’ll do the work that actually moves small-business rankings.”',
+    founder: '“We won’t promise you position one. Nobody can. What we can promise is that the technical side will be right, the reports will be honest, and every month we’ll do the work that actually moves small-business rankings.”',
   },
 
   /* ───────────────────────── CARE & MAINTENANCE ───────────────────────── */
@@ -277,6 +277,6 @@ export const SERVICE_EXTRAS = {
         { b: 'You stay the owner', t: 'Hosting, domain and code remain in your name.' },
       ],
     },
-    founder: '“Launch day is the start, not the finish. I’d rather keep a site healthy for years than build it and disappear, and I keep the plans month to month so you stay because it’s worth it, not because you’re locked in.”',
+    founder: '“Launch day is the start, not the finish. We’d rather keep a site healthy for years than build it and disappear, and we keep our plans month to month so you stay because it’s worth it, not because you’re locked in.”',
   },
 }

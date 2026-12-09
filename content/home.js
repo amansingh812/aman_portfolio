@@ -173,13 +173,13 @@ export const PROCESS = {
 export const TEAM = {
   "eyebrow": "Who you are working with",
   "heading": "You will know who is building your site.",
-  "intro": "Build First Site is not an agency with account managers. The person who writes every line of your code is the person you talk to about it, and your point of contact is in Australia. That is why the pricing works.",
+  "intro": "Build First Site is not an agency with account managers. You talk directly to the engineering team building your site, and your point of contact is in Australia. That is why the pricing works.",
   "members": [
     {
-      "name": "Aman",
-      "role": "Engineer — builds everything",
+      "name": "Engineering Team",
+      "role": "Full-stack web, mobile & AI",
       "location": "India",
-      "body": "Seven years in software, including enterprise fintech at L&T Finance. Full-stack web, mobile, and AI integration. The person who writes your code is the person you talk to about it — there is nobody in between."
+      "body": "Full-stack web, mobile, and AI engineering with enterprise fintech experience. You talk directly to the engineers writing your code — there is no sales layer in between."
     },
     {
       "name": "Your local contact",

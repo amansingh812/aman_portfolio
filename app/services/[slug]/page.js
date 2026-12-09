@@ -332,10 +332,10 @@ export default async function ServiceDetailPage({ params }) {
                     <section className="svc-sec">
                         <div className="container">
                             <div className="svx-ceo">
-                                <span className="svx-av" aria-hidden="true">AS</span>
+                                <span className="svx-av" aria-hidden="true">BFS</span>
                                 <div>
                                     <blockquote>{s.founder}</blockquote>
-                                    <cite>Aman Singh <span>· Founder and engineer, Build First Site</span></cite>
+                                    <cite>Build First Site <span>· Engineering &amp; Client Team</span></cite>
                                 </div>
                             </div>
                         </div>

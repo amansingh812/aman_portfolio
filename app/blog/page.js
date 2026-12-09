@@ -40,6 +40,7 @@ export default function BlogPage() {
         excerpt: g.excerpt,
         category: "Guide",
         date: g.datePublished,
+        updated: g.dateModified,
         readingTime: g.readingTime,
         href: `/guides/${g.slug}/`,
         image: g.image,
@@ -47,7 +48,7 @@ export default function BlogPage() {
     }))
 
     const allPosts = [...BLOG_POSTS, ...guidePosts].sort(
-        (a, b) => new Date(b.date) - new Date(a.date)
+        (a, b) => new Date(b.updated || b.date) - new Date(a.updated || a.date)
     )
 
     /* Featured section = the 2 most recent posts as large cards
@@ -142,7 +143,7 @@ export default function BlogPage() {
                                     <p className="text-body-text color-gray-500">{post.excerpt}</p>
                                     <div className="blog-img-user">
                                         <h4 className="text-heading-6 color-gray-900">Build First Site</h4>
-                                        <p className="text-body-small color-gray-500">{fmtDate(post.date)}</p>
+                                        <p className="text-body-small color-gray-500">{post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)}</p>
                                     </div>
                                 </div>
                             </div>
@@ -155,7 +156,7 @@ export default function BlogPage() {
                                     <Link href={post.href} className="text-heading-6">{post.title}</Link>
                                     <div className="blog-img-user">
                                         <h4 className="text-body-lead color-gray-500">Build First Site</h4>
-                                        <p className="text-body-small color-gray-500">{fmtDate(post.date)}</p>
+                                        <p className="text-body-small color-gray-500">{post.updated ? `Updated ${fmtDate(post.updated)}` : fmtDate(post.date)}</p>
                                     </div>
                                     <div className={`style-1-img ${COLOR_BG[i % COLOR_BG.length]}`}>
                                         <Link href={post.href}>

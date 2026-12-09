@@ -57,9 +57,48 @@ const REACH = [
     },
 ]
 
+const CONTACT_SCHEMA = {
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "ContactPage",
+            "@id": "https://buildfirstsite.com/contact/#webpage",
+            "url": "https://buildfirstsite.com/contact/",
+            "name": "Contact Us — Tell Us About Your Project | Build First Site",
+            "description": "Tell us what you're building. We reply within one business day to talk it through, design a free homepage concept, and send a written estimate.",
+            "isPartOf": { "@id": "https://buildfirstsite.com/#website" },
+            "about": { "@id": "https://buildfirstsite.com/#organization" },
+            "inLanguage": "en-AU",
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://buildfirstsite.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://buildfirstsite.com/contact/" },
+            ],
+        },
+    ],
+}
+
 export default function ContactPage() {
     return (
         <Layout>
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(CONTACT_SCHEMA) }}
+            />
+
+            <style dangerouslySetInnerHTML={{ __html: `
+.ct-step{background:#F8FAFB;border:1px solid #E4E7EC;border-radius:18px;padding:28px 24px;height:100%;text-align:left}
+.ct-num{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;background:#006D77;color:#fff;font-weight:800;font-size:15px;margin-bottom:16px}
+.ct-step h3{font-size:19px;color:#101828;margin:0 0 8px}
+.ct-step p{font-size:15px;color:#475467;line-height:1.6;margin:0}
+.ct-band{background:#004349;border-radius:20px;padding:36px 40px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.ct-band h3{color:#fff;font-size:24px;margin:0 0 8px}
+.ct-band p{color:#E6F3F5;font-size:15px;line-height:1.6;margin:0;max-width:580px}
+.ct-links{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:767px){.ct-band{padding:26px 20px}}
+` }} />
 
             {/* ── HERO ── */}
             <section className="section-box">
@@ -147,7 +186,7 @@ export default function ContactPage() {
                         </div>
                     </div>
                 </div>
-                <div className="container mt-100">
+                <div className="container mt-70">
                     <div className="row">
                         {REACH.map((r) => (
                             <div className="col-lg-4 col-md-12 col-sm-12 mb-30" key={r.title}>
@@ -198,20 +237,43 @@ export default function ContactPage() {
                             </h2>
                         </div>
                     </div>
-                    <div className="row mt-60">
+                    <div className="row mt-50">
                         {[
-                            { n: "01", h: "We read your message", b: "Usually within a few hours, always within one business day." },
-                            { n: "02", h: "We reply and talk it through", b: "A short call, then a written estimate with scope and timeline, phase by phase. No hourly rates, no surprises." },
-                            { n: "03", h: "You decide", b: "No pressure, no follow-up calls. Say yes and we start — say no and that's fine too." },
+                            { n: "01", h: "We read your brief", b: "Usually within a few hours, always within one business day." },
+                            { n: "02", h: "Free homepage concept & written estimate", b: "After a short call, we design your homepage free and send a clear written scope and timeline—no hourly surprises." },
+                            { n: "03", h: "You decide, zero pressure", b: "Review the design and estimate at your own pace. Say yes and we build; say no and you owe nothing." },
                         ].map((s) => (
                             <div className="col-lg-4 col-md-6 mb-30" key={s.n}>
-                                <div className="text-center p-30">
-                                    <span className="text-display-3 color-green-900">{s.n}</span>
-                                    <h4 className="text-heading-4 mt-15">{s.h}</h4>
-                                    <p className="text-body-text color-gray-600 mt-10">{s.b}</p>
+                                <div className="ct-step">
+                                    <span className="ct-num">{s.n}</span>
+                                    <h3>{s.h}</h3>
+                                    <p>{s.b}</p>
                                 </div>
                             </div>
                         ))}
+                    </div>
+
+                    <div className="ct-band mt-50">
+                        <div>
+                            <h3>Want to see our work or starting prices first?</h3>
+                            <p>
+                                Every project comes with direct access to our builders, an Australian contact,
+                                and 100% ownership of your code, domain, and hosting.
+                            </p>
+                            <div className="mt-15">
+                                <Link href="/hire-website-builder/" style={{ color: "#83C5BE", fontWeight: 700, fontSize: 15, textDecoration: "none" }}>
+                                    How hiring us works →
+                                </Link>
+                            </div>
+                        </div>
+                        <div className="ct-links">
+                            <Link href="/work/" className="btn btn-default">
+                                See our work
+                            </Link>
+                            <Link href="/pricing/" className="btn btn-black">
+                                Starting prices
+                            </Link>
+                        </div>
                     </div>
                 </div>
             </section>

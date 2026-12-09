@@ -3,8 +3,8 @@ export const BLOG_CONTENT = {
     format: "v2",
     heroImage: "/assets/imgs/page/blog/best-web-design-agencies-australia-hero.png",
     heroAlt: "Illustration of an Australia map with website cards pinned across it, a balance scale of price tags and a key",
-    answer: "The best web design agency in Australia depends on budget, platform and whether you want to own your site. Published entry prices range from about $499 to $1,000 for small studios, with agencies higher. Compare on published price, technology and code ownership, and ask who you will actually deal with.",
-    takeaways: ["We compare six Australian agencies on <b>published price, technology and code ownership</b>.", "Entry prices start around <b>$499 to $1,000</b>; agency builds commonly run several thousand.", "The question few ask: <b>do you own the website</b> when the work ends?", "We are one of the six, so our weakness is stated up front."],
+    answer: "The best web design agency in Australia depends on budget, platform and whether you want to own your site. Published entry prices range from about $499 to $1,295 for small studios, with agencies higher. Compare on published price, technology, code ownership, and Google/AI search readiness, and ask who you will actually deal with.",
+    takeaways: ["We compare six Australian agencies on <b>published price, technology and code ownership</b>.", "Entry prices start around <b>$499 to $1,295</b>; agency builds commonly run several thousand.", "The question few ask: <b>do you own the website</b> when the work ends?", "We are one of the six, so our weakness is stated up front."],
     "lead": "Six Australian web design agencies, compared on published prices, technology and code ownership. We're one of the six — so here's our weakness up front, and every figure linked to its source.",
     "content": [
       {
@@ -17,7 +17,7 @@ export const BLOG_CONTENT = {
       },
       {
         "type": "p",
-        "html": "We compared six Australian agencies on the things that actually decide the outcome: what they charge, what technology they build on, whether you end up owning the site, and how much verifiable proof exists that they do good work. Prices were re-checked on <strong>12 October 2026</strong> and agencies change them, so verify before you commit."
+        "html": "We compared six Australian agencies on the things that actually decide the outcome: what they charge, what technology they build on, whether you end up owning the site, and how much verifiable proof exists that they do good work. Prices were re-checked on <strong>9 December 2026</strong> and agencies change them, so verify before you commit."
       },
       {
         "type": "h2",
@@ -287,6 +287,11 @@ export const BLOG_CONTENT = {
             "2–3 weeks"
           ],
           [
+            "Growth (10+ pages)",
+            "$3,500",
+            "3–4 weeks"
+          ],
+          [
             "E-commerce store",
             "$3,600",
             "4–6 weeks"
@@ -297,15 +302,15 @@ export const BLOG_CONTENT = {
             "6–12 weeks"
           ],
           [
-            "Maintenance",
-            "from $79/month",
-            "Ongoing, cancel anytime"
+            "Care / Care + SEO",
+            "$79–$250/month",
+            "Optional, cancel anytime"
           ]
         ]
       },
       {
         "type": "p",
-        "html": "We're also a small team — the person who writes the code is the person you talk to, not an account manager relaying messages. That's a genuine advantage on responsiveness and a genuine limitation on capacity. Both are true."
+        "html": "We're also a small studio — you work directly with our engineering team, not an account manager relaying messages, with a local Australian contact for calls and quotes. See how to <a href=\"/hire-website-builder/\">hire a website developer in Australia</a> directly without agency overhead. That is a genuine advantage on responsiveness and a genuine limitation on capacity; both are true."
       },
       {
         "type": "h2",
@@ -334,7 +339,7 @@ export const BLOG_CONTENT = {
       },
       {
         "type": "p",
-        "html": "Of the four agencies here, Aussify state that source files are included in most packages, Build First Site hands over the full repository plus every account, Growth Digital's work lives on Shopify's platform, and Havealook build on their own CMS. None of that is hidden information — but you have to ask."
+        "html": "Across the six agencies compared here, Aussify state that source files are included in most packages, Build First Site hands over the full repository plus every account, Growth Digital's work lives on Shopify's platform, and Havealook build on their own CMS. None of that is hidden information — but you have to ask."
       },
       {
         "type": "h2",
@@ -351,7 +356,7 @@ export const BLOG_CONTENT = {
           "<strong>Choose Havealook</strong> if track record and Australian phone support matter more to you than the underlying technology, and you want a simple brochure site from a business that has been around for twenty years.",
           "<strong>Choose Aussify</strong> if you want one supplier handling website, logo, copywriting and monthly SEO together, and WordPress suits how you want to manage content.",
           "<strong>Choose Growth Digital</strong> if you're committed to Shopify and want a specialist rather than a generalist.",
-          "<strong>Choose Build First Site</strong> if performance matters, you want to own the code outright, and you expect the site to grow into something more than pages — bookings, dashboards, automation, AI."
+          "<strong>Choose Build First Site</strong> if performance matters, you want to own the code outright, you want Google SEO and AI search (ChatGPT, Claude &amp; Gemini) readiness built in from launch, or you expect the site to grow into bookings, dashboards, or AI workflows—see our guide to <a href=\"/hire-website-builder/\">hiring a website developer directly</a>."
         ]
       },
       {
@@ -365,12 +370,12 @@ export const BLOG_CONTENT = {
       {
         "type": "faq",
         "q": "How much should a small business website cost in Australia in 2026?",
-        "a": "Based on published prices from the agencies compared here, a standard small business website costs between $995 and $2,300. E-commerce sites run from roughly $4,000. Quotes of $10,000 or more are common from larger agencies but are not the market rate for a straightforward business site."
+        "a": "Based on published prices from the agencies compared here, a standard small business website costs between $499 and $2,300. E-commerce sites run from roughly $3,600. Quotes of $10,000 or more are common from larger agencies but are not the market rate for a straightforward business site."
       },
       {
         "type": "faq",
         "q": "Which Australian web design agencies publish their prices?",
-        "a": "Of the six compared here, five publish prices on their own websites: Build First Site, Aussify Web Design, Havealook, Alta Image and Let's Build A Website. Growth Digital publishes pricing models but no figures. Published entry prices ranged from $499 (ours, updated December 2026) to $1,295; competitor figures were checked on 12 October 2026."
+        "a": "Of the six compared here, five publish prices on their own websites: Build First Site, Aussify Web Design, Havealook, Alta Image and Let's Build A Website. Growth Digital publishes pricing models but no figures. Published entry prices ranged from $499 to $1,295 when checked on 9 December 2026."
       },
       {
         "type": "faq",
@@ -622,6 +627,10 @@ export const BLOG_CONTENT = {
         "html": "Set up GSC at search.google.com/search-console. Verify your property via your domain registrar (easiest) or by adding an HTML tag. Then submit your sitemap (Settings → Sitemaps → enter your sitemap URL). Once it's collecting data (takes 2–4 weeks for meaningful data), check it monthly. Look at: which queries bring impressions, which pages are indexed, and whether there are any coverage errors."
       },
       {
+        "type": "p",
+        "html": "In late 2026, search visibility isn't just traditional blue links. Clean JSON-LD structured data, plain-English answers about your services and pricing, and an accurate <code>llms.txt</code> file also help AI answer engines like ChatGPT, Claude, and Gemini understand and cite your business when Australians look for a provider."
+      },
+      {
         "type": "h2",
         "text": "Quick reference — all 7 mistakes"
       },
@@ -701,6 +710,10 @@ export const BLOG_CONTENT = {
       {
         "type": "p",
         "html": "Check your mobile speed score first. It's the highest-impact issue and the quickest to diagnose. If you're below 70, everything else is secondary — a slow site undermines every other improvement you make. Use our <a href=\"/website-speed-checker/\">speed checker tool</a> to analyze your site."
+      },
+      {
+        "type": "p",
+        "html": "Need a team to fix these properly? See how to <a href=\"/hire-website-builder/\">hire a website developer in Australia</a> or request a <a href=\"/free-homepage-design/\">free homepage design</a>."
       },
       {
         "type": "p",
@@ -1139,6 +1152,11 @@ export const BLOG_CONTENT = {
         "type": "faq",
         "q": "How does website load speed affect lead conversions?",
         "a": "Every additional second of load time reduces conversions by roughly 7% to 10%. Over half of mobile visitors abandon a website if it takes longer than 3 seconds to load. You can test your site's speed score free using our <a href=\"/website-speed-checker/\">website speed checker</a>."
+      },
+      {
+        "type": "faq",
+        "q": "Why doesn't my business show up in ChatGPT or Google AI answers?",
+        "a": "AI answer engines look for clear entity details, structured JSON-LD schema, plain-English answers about what you do and where you operate, and fast, readable HTML rather than vague marketing slogans. Building with clean semantic structure from day one helps both Google and AI search recommend your business—see how to <a href=\"/hire-website-builder/\">hire a website developer in Australia</a> with AEO built in."
       }
     ]
   },
@@ -1265,6 +1283,7 @@ export const BLOG_CONTENT = {
       {"type": "faq", "q": "Will a website get me on the first page of Google?", "a": "A website alone will not. Ranking depends on your Google Business Profile, reviews, and links from other sites, and it takes months. Anyone guaranteeing first-page rankings is guessing. What a well-built site does is remove the technical reasons Google might ignore you — speed, structure, schema and mobile usability are all included in our builds rather than sold separately."},
       {"type": "faq", "q": "Do I own the website?", "a": "With BuildFirstSite, completely. You get the source code, the repository and the hosting account in your name, and you can move to another developer at any time. This is worth checking with any agency you approach, because several Australian agencies build on proprietary systems you cannot leave without a full rebuild."},
       {"type": "faq", "q": "What is the cheapest way to get a tradie website?", "a": "Set up a free Google Business Profile first — it costs nothing and for many trades generates more calls than a website in the early months. If you then need a site, a three to five page build at $499 covers what most sole traders actually need. Be careful with quotes under $500: they usually mean a template with your logo dropped in, hosting you do not control, or a monthly fee that runs forever."},
+      {"type": "p", "html": "Ready to get a tradie website without agency lock-in? See how to <a href=\"/hire-website-builder/\">hire a website developer in Australia</a> or request a <a href=\"/free-homepage-design/\">free homepage design</a> before spending a cent."},
     ],
   },
   "wordpress-vs-custom-website": {
@@ -1277,13 +1296,14 @@ export const BLOG_CONTENT = {
       {"type": "p", "html": "Roughly 43% of the web runs on WordPress, so this is not a fringe choice. It is the default for good reasons. It is also the default for bad ones — plenty of businesses are on it because an agency only builds WordPress, not because it was the right fit."},
       {"type": "h2", "text": "Five-year cost, honestly"},
       {"type": "p", "html": "Most comparisons stop at the build price, which hides where WordPress actually costs money."},
-      {"type": "table", "headers": ["", "WordPress", "Custom (Next.js)"], "rows": [["Build", "$1,500–5,000", "$1,500"], ["Hosting", "$15–50/mo (managed)", "$0–20/mo"], ["Premium plugins", "$200–600/yr", "$0"], ["Maintenance", "$80–250/mo", "$0, or $250 with Care + SEO"], ["Security incidents", "Occasional, sometimes expensive", "Rare — no plugin attack surface"], ["Five-year total", "~$8,000–20,000", "~$1,500–16,500"]]},
+      {"type": "table", "headers": ["", "WordPress", "Custom (Next.js)"], "rows": [["Build", "$1,500–5,000", "$1,500"], ["Hosting", "$15–50/mo (managed)", "$0–20/mo"], ["Premium plugins", "$200–600/yr", "$0"], ["Maintenance", "$80–250/mo", "$0, or $79–$250/mo optional Care"], ["Security incidents", "Occasional, sometimes expensive", "Rare — no plugin attack surface"], ["Five-year total", "~$8,000–20,000", "~$1,500–16,500"]]},
       {"type": "p", "html": "The custom range looks wide because it depends entirely on whether you take a monthly plan. Custom with no retainer is a one-off $1,500. WordPress cannot be left alone — unpatched plugins are the single most common way small business sites get compromised."},
       {"type": "h2", "text": "Speed, and why it matters commercially"},
       {"type": "p", "html": "This is where the gap is widest and where it shows up in revenue rather than invoices."},
       {"type": "p", "html": "A typical WordPress business site with a page builder and a dozen plugins loads a large amount of CSS and JavaScript before anything appears. A Next.js site sends mostly pre-rendered HTML from an edge network. On a mid-range Android over 4G, that is often the difference between a page appearing in around two seconds and around five."},
       {"type": "p", "html": "About two thirds of Australian traffic is mobile, and Core Web Vitals is a confirmed ranking factor. So a slow site is not only a worse experience — it also ranks lower, which means fewer people see it in the first place. You can test your mobile speed score anytime using our <a href=\"/website-speed-checker/\">free website speed checker</a>."},
       {"type": "p", "html": "WordPress <em>can</em> be fast. It requires disciplined plugin choice, good hosting, caching and someone who knows what they are doing. Most WordPress sites are not fast because most are not built that way. View our custom Next.js builds and <a href=\"/pricing/\">transparent AUD pricing tiers</a> to see how we deliver 90+ mobile PageSpeed scores out of the box."},
+      {"type": "p", "html": "Clean server-rendered HTML, structured JSON-LD schema, and an explicit <code>llms.txt</code> summary also make it much easier for AI answer engines like ChatGPT, Claude, and Gemini to read and recommend your business accurately. If you are weighing up a rebuild, see how to <a href=\"/hire-website-builder/\">hire a website developer in Australia</a> with both Google SEO and AI search built in."},
       {"type": "h2", "text": "Where WordPress genuinely wins"},
       {"type": "p", "html": "We build custom sites, so treat this as the section arguing against ourselves."},
       {"type": "ul", "items": ["<strong>Heavy publishing.</strong> Multiple authors, editorial workflow, hundreds of posts. WordPress was built for this and does it better than anything we would write from scratch.", "<strong>A plugin already solves your exact problem.</strong> Membership sites, complex event booking, LMS platforms. Buying a mature $200 plugin beats paying us to rebuild it.", "<strong>You need any developer to be able to pick it up.</strong> The WordPress talent pool is enormous. That is real risk reduction if you are worried about being tied to one developer.", "<strong>Budget under $1,500 with a lot of pages.</strong> A well-chosen theme gets you further than a small custom budget will."]},
@@ -1382,8 +1402,7 @@ export const BLOG_CONTENT = {
       {"type": "faq", "q": "Does accessibility compliance cost extra?", "a": "It should not. Built in from the start, WCAG 2.1 AA compliance adds close to nothing because semantic HTML, colour contrast and keyboard support are how a site should be built anyway. BuildFirstSite includes it in every package. Retrofitting accessibility onto an existing inaccessible site is where the real cost appears — an audit runs $500 to $1,500 and remediation can be several thousand."},
       {"type": "faq", "q": "Should I use an NDIS-specialist web agency?", "a": "Only if they can prove the specialisation. Several Australian agencies market exclusively to NDIS providers and charge a premium of $1,000 to $3,000 for that focus. Some genuinely understand accessibility; others are marketers who outsource development. Ask for a WCAG 2.1 AA audit of a site they built. The ones who do the work will have it."},
       {"type": "faq", "q": "How long does an NDIS website take to build?", "a": "Five to seven business days for a three to five page site, two to three weeks for up to ten pages, and three to four weeks for larger builds. The most common delay is content — service descriptions written in plain English take longer to produce than providers expect, particularly when existing material was written for auditors rather than participants."},
-    ,
-      {"type": "p", "html": "Planning a full NDIS provider website? Our <a href=\"/ndis-website-design/\">NDIS website design service</a> covers WCAG 2.1 AA compliance and local SEO built in from day one."}
+      {"type": "p", "html": "Planning a full NDIS provider website? Our <a href=\"/ndis-website-design/\">NDIS website design service</a> covers WCAG 2.1 AA compliance and local SEO built in from day one, or see how to <a href=\"/hire-website-builder/\">hire a website developer in Australia</a> directly."}
     ],
   },
   "seo-for-ndis-providers": {
@@ -1676,7 +1695,7 @@ export const BLOG_CONTENT = {
     lead:
       "An AI receptionist in Australia costs about $95 to $600 a month on published plans, plus setup fees of up to $3,500 on some. A full-time human receptionist costs over $5,000 a month in salary alone. But if your real problem is missed calls rather than call volume, a missed-call text-back can cover it for around $20 a month in running costs.",
     content: [
-      {"type": "p", "html": "AI &amp; Automation · Australia · Prices checked 8 October 2026 · By Aman Singh"},
+      {"type": "p", "html": "AI &amp; Automation · Australia · Prices checked 8 October 2026 · By Build First Site Team"},
       {"type": "p", "html": "<strong>Disclosure up front:</strong> we don't sell an AI receptionist subscription. We build websites and small automations, including missed-call text-back. That means we have no plan to push in the comparison below, but we do have a bias towards the simpler option. Every price links to the provider's own page so you can check it."},
 
       {"type": "h2", "text": "Key takeaways"},

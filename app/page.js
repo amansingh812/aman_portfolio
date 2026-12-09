@@ -222,9 +222,8 @@ export default function Home() {
 .hp-card h3{font-size:19px;color:#101828;margin:0 0 8px}
 .hp-card p{font-size:15px;color:#475467;margin:0 0 12px}
 .hp-card a{font-weight:700;color:#005F68}
-.hp-eng{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center;background:#F8FAFB;border:1px solid #E4E7EC;border-radius:24px;padding:44px}
-.hp-eng img{width:100%;height:auto;border-radius:18px}
-.hp-avatar{width:64px;height:64px;border-radius:50%;background:#006D77;color:#fff;display:grid;place-items:center;font-weight:800;font-size:22px}
+.hp-eng{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;background:linear-gradient(135deg,#F4FAF9 0%,#FFFFFF 100%);border:1px solid rgba(0,109,119,.16);border-radius:24px;padding:44px;box-shadow:0 12px 32px rgba(16,24,40,.05)}
+.hp-eng img{width:100%;height:auto;border-radius:18px;display:block;box-shadow:0 14px 36px rgba(10,46,54,.16)}
 .hp-prom{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;list-style:none;padding:0;margin:20px 0}
 .hp-prom li{padding-left:26px;position:relative;font-size:16px;color:#344054}
 .hp-prom li:before{content:"✓";position:absolute;left:0;color:#067647;font-weight:800}
@@ -612,18 +611,20 @@ export default function Home() {
                 <div className="container">
                     <div className="hp-eng">
                         <div>
-                            <div className="d-flex align-items-center" style={{ gap: 14 }}>
-                                <span className="hp-avatar" aria-hidden="true">AS</span>
-                                <div><div className="text-heading-5 color-gray-900">Aman Singh</div><div className="text-body-small color-gray-500">Engineer, Build First Site</div></div>
-                            </div>
-                            <h2 className="text-heading-2 mt-25">You hire the person who writes your code</h2>
+                            <img
+                                src="/assets/imgs/page/homepage/direct-team-studio.png"
+                                alt="Custom web engineering, fast performance, and Google & AI search architecture by Build First Site"
+                                width="800"
+                                height="600"
+                                loading="lazy"
+                            />
                         </div>
                         <div>
-                            <p className="text-body-lead color-gray-700">
-                                Hi, I'm Aman. I've spent seven years building web, mobile and AI software, including
-                                enterprise fintech. When you hire Build First Site there is no sales team and no
-                                hand-off: you talk to me about the build, and a local contact in Australia looks
-                                after calls and paperwork.
+                            <span className="tag-1 bg-6 color-green-900">Direct to the builders</span>
+                            <h2 className="text-heading-2 mt-20">No sales layer. No agency hand-off.</h2>
+                            <p className="text-body-lead color-gray-700 mt-15">
+                                Work directly with the engineering team building your website, web app, or AI workflow—backed by a local
+                                contact in Australia for calls, quotes, and paperwork.
                             </p>
                             <ul className="hp-prom">
                                 <li>Custom built, never a template</li>

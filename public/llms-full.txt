@@ -769,4 +769,4 @@ A: Yes. Many Lovable projects already use Supabase for the database and sign-in.
 - Real client projects: hsracegear.com, mobilearmour.com.au, autozenlyai.com,
   planet.ltfinance.com
 
-_Generated from the site's own content files on 2026-12-07._
+_Generated from the site's own content files on 2026-12-10._

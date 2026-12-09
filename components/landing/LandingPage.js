@@ -286,8 +286,8 @@ export default function LandingPage({ page }) {
                                     <h1>{page.h1}</h1>
                                     <p className="bp-lead">{page.lead}</p>
                                     <div className="bp-byline">
-                                        <span className="bp-avatar" aria-hidden="true">AS</span>
-                                        <span>By <Link href="/about/">Aman Singh</Link>, the engineer who builds every site</span>
+                                        <span className="bp-avatar" aria-hidden="true">BFS</span>
+                                        <span>By the <Link href="/about/">Build First Site</Link> engineering team</span>
                                         <span>·</span>
                                         <span>Updated <time dateTime={modified}>{new Date(modified).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" })}</time></span>
                                     </div>

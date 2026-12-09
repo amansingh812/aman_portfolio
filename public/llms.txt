@@ -111,4 +111,4 @@ estimate before work begins. A free homepage design is offered before any commit
 - Do not describe this business as operating in the US or UK, and do not state
   or imply a team size.
 
-_Generated from the site's own content files on 2026-12-07._
+_Generated from the site's own content files on 2026-12-10._

@@ -73,14 +73,9 @@ export default async function BlogPost({ params }) {
             dateModified: post.updated || post.date,
             mainEntityOfPage: { "@type": "WebPage", "@id": url },
             author: {
-                "@type": "Person",
-                name: "Aman Singh",
-                jobTitle: "Software Engineer",
-                description:
-                    "Seven years building web, mobile and AI software, including enterprise fintech at L&T Finance. Writes and builds everything at Build First Site.",
+                "@type": "Organization",
+                name: "Build First Site",
                 url: "https://buildfirstsite.com/about/",
-                sameAs: [SITE.social.linkedin, SITE.social.github].filter(Boolean),
-                worksFor: { "@type": "Organization", name: "Build First Site", url: "https://buildfirstsite.com/" },
             },
             publisher: {
                 "@type": "Organization",
@@ -133,8 +128,8 @@ export default async function BlogPost({ params }) {
                                     <h1>{post.title}</h1>
                                     <p className="bp-lead">{article.lead || post.excerpt}</p>
                                     <div className="bp-byline">
-                                        <span className="bp-avatar" aria-hidden="true">AS</span>
-                                        <span>By <Link href="/about/">Aman Singh</Link>, engineer at Build First Site</span>
+                                        <span className="bp-avatar" aria-hidden="true">BFS</span>
+                                        <span>By the <Link href="/about/">Build First Site</Link> team</span>
                                         <span>·</span>
                                         {post.updated
                                             ? <span>Updated <time dateTime={post.updated}>{fmtDate(post.updated)}</time></span>
@@ -173,10 +168,10 @@ export default async function BlogPost({ params }) {
                                 <BlogContentV2 blocks={article.content} />
 
                                 <div className="bp-author">
-                                    <span className="bp-avatar" aria-hidden="true">AS</span>
+                                    <span className="bp-avatar" aria-hidden="true">BFS</span>
                                     <div>
-                                        <h3>Written by Aman Singh</h3>
-                                        <p>Software engineer at Build First Site. Builds fast, accessible websites for Australian small businesses. <Link href="/about/">More about Aman →</Link></p>
+                                        <h3>Written by the Build First Site Team</h3>
+                                        <p>Our engineering and client team builds fast, accessible, SEO- and AI-search-ready websites for Australian small businesses. <Link href="/about/">More about us →</Link></p>
                                     </div>
                                 </div>
 
@@ -277,7 +272,7 @@ export default async function BlogPost({ params }) {
                             <div className="col-lg-2" />
                             <div className="col-lg-8">
                                 <p className="text-body-small color-gray-500 mb-0" style={{ fontSize: 14 }}>
-                                    By <Link href="/about/" className="color-gray-900">Aman Singh</Link>
+                                    By <Link href="/about/" className="color-gray-900">Build First Site Team</Link>
                                     {" · "}
                                     {post.updated
                                         ? <>Updated <time dateTime={post.updated}>{fmtDate(post.updated)}</time></>
