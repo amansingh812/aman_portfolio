@@ -28,7 +28,7 @@ export const AUTOMATION_PAGES = [
     offerId: 'lead-reply',
     metaTitle: 'Lead Follow-Up Automation | Instant Replies to Every Enquiry',
     metaDescription:
-      'Automated lead follow-up for Australian small businesses: every enquiry gets an instant reply, you get an alert on your phone, and the lead is saved. Missed call text-back included. Free audit.',
+      'Every enquiry gets an instant reply, you get a phone alert, and the lead is saved. Missed-call text-back included. Free automation audit.',
     keywords: ['lead follow up automation', 'automated lead follow up', 'speed to lead', 'missed call text back', 'crm automation'],
     eyebrow: 'Lead follow-up automation',
     h1: 'Lead follow-up automation',
@@ -87,7 +87,7 @@ export const AUTOMATION_PAGES = [
     offerId: 'report',
     metaTitle: 'Automated Business Reports | Daily Numbers in Your Inbox',
     metaDescription:
-      'Automated reporting for Australian small businesses: yesterday\'s sales, leads and ad spend summarised and sent to your inbox or phone each morning. No more pulling numbers by hand. Free audit.',
+      'Automated reports for Australian small businesses: yesterday\'s sales, leads and ad spend sent to your inbox each morning. Free audit.',
     keywords: ['automated reporting', 'automated sales report', 'google sheets automation', 'daily sales report', 'automated business reports'],
     eyebrow: 'Automated reporting',
     h1: 'Automated business reports',
@@ -145,7 +145,7 @@ export const AUTOMATION_PAGES = [
     offerId: 'win-back',
     metaTitle: 'Customer Reactivation & Win-Back Automation | Australia',
     metaDescription:
-      'Win back customers who have gone quiet with well-timed, personal email or SMS messages, sent automatically with consent and an unsubscribe as the Spam Act requires. For Australian small businesses. Free audit.',
+      'Win back quiet customers with timely email or SMS, sent automatically with consent and an unsubscribe, as the Spam Act requires. Free audit.',
     keywords: ['customer reactivation', 'win back campaign', 'customer win back', 'sms marketing automation', 'email automation small business'],
     eyebrow: 'Customer reactivation',
     h1: 'Customer reactivation automation',
@@ -201,9 +201,9 @@ export const AUTOMATION_PAGES = [
   {
     slug: 'crm-integration-data-sync',
     offerId: 'data-sync',
-    metaTitle: 'CRM Integration & Data Sync for Small Business | Australia',
+    metaTitle: 'CRM Integration & Data Sync | Small Business AU',
     metaDescription:
-      'Connect your forms, spreadsheet, CRM and accounting so they stay in sync automatically. Stop typing the same details twice. CRM integration and data entry automation for Australian small businesses. Free audit.',
+      'Connect your forms, spreadsheets, CRM and accounting so they stay in sync. Stop typing the same details twice. Free automation audit.',
     keywords: ['crm integration', 'data entry automation', 'crm automation', 'data sync', 'integrate crm with website'],
     eyebrow: 'CRM integration & data sync',
     h1: 'CRM integration and data sync',
@@ -261,7 +261,7 @@ export const AUTOMATION_PAGES = [
     offerId: 'ai-replies',
     metaTitle: 'AI Chatbot for Business | Website Chatbot, Australia',
     metaDescription:
-      'An AI chatbot for your business website, trained on your own services and FAQs. Answers common questions 24/7, captures enquiries and hands over to a person when needed. Plus AI-drafted email replies. Free audit.',
+      'An AI chatbot trained on your services and FAQs. Answers common questions 24/7, captures enquiries and hands over to a person. Free audit.',
     keywords: ['ai chatbot for business', 'ai chatbot for website', 'website chatbot australia', 'ai customer service small business', 'ai receptionist'],
     eyebrow: 'AI chatbot for business',
     h1: 'AI chatbot for business',

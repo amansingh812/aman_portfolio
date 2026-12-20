@@ -2067,8 +2067,8 @@ export const LANDING_PAGES = [
     image: '/assets/imgs/page/landing/hire-website-builder.webp',
     heroImage: '/assets/imgs/page/landing/hire-website-builder-hero.png',
     imageAlt: 'Illustration of a small-business homepage on a laptop and phone, beside a written estimate and a key for code ownership',
-    metaTitle: 'Hire a Website Developer in Australia | Small Business Websites',
-    metaDescription: 'Need someone to build a website for you? Hire a website developer for your small business website in Australia—without agency overhead. Free homepage design first, written estimate after a short call, and you own the code.',
+    metaTitle: 'Hire a Website Developer in Australia | Small Business',
+    metaDescription: 'Need someone to build your website? Hire a website developer in Australia without agency overhead. Free homepage design first, and you own the code.',
     lastUpdated: '2026-11-30',
     eyebrow: 'Website developers for small business · Australia',
     h1: 'Hire someone to build your website',
@@ -3180,7 +3180,7 @@ export const LANDING_PAGES = [
             'Typical 10-page site',
             '$1,500–4,000',
             '$5,000–15,000',
-            '$1,900–3,500',
+            '$1,500–3,500',
           ],
           [
             'Who you talk to',
@@ -4367,7 +4367,7 @@ export const LANDING_PAGES = [
   {
     slug: 'lovable-prototype-to-production',
     metaTitle: 'Lovable Prototype to Production App | Australia',
-    metaDescription: 'Built a prototype in Lovable, Bolt or Replit? We keep your screens and build the real product: logins, database, security, emails and admin. Free review, then an estimate. You own the code.',
+    metaDescription: 'Built a prototype in Lovable, Bolt or Replit? We keep your screens and add logins, database, security and admin. Free review, then an estimate.',
     eyebrow: 'Web Applications',
     h1: 'Turn your Lovable prototype into a real product',
     lead: 'Lovable, Bolt and Replit are a fast way to get an idea onto screens. Turning that prototype into something real customers can sign up to and pay for needs accounts, a proper database, security, emails and a way to run it. We keep the screens you have designed, build what the prototype is missing, and hand you code you own.',

@@ -41,9 +41,9 @@ import {
 } from "@/content/pricing"
 
 export const metadata = {
-    title: "Small Business Website Design Packages | From $499",
+    title: "Website Packages Australia | From $499",
     description:
-        `Website pricing without the guesswork: most projects ${TYPICAL_RANGE.label} AUD. Starter $499, Business $1,500, Growth $3,500, a written estimate after a short call, free homepage design first, and you own the code.`,
+        `Website pricing in AUD: most projects ${TYPICAL_RANGE.label}. Free homepage design first, a written estimate after a short call, and you own the code.`,
     keywords: [
         "website design packages australia",
         "website pricing australia",

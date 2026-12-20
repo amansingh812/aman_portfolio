@@ -330,7 +330,7 @@ export const INDUSTRY_PAGES = [
   {
     slug: 'finance-legal',
     title: 'Finance & Legal',
-    metaTitle: 'Finance & Legal Websites Australia | Secure & Compliant',
+    metaTitle: 'Finance & Legal Website Design Australia',
     metaDescription: 'Websites for Australian financial advisers, accountants and law firms: secure intake forms, client portals, practitioner profiles.',
     eyebrow: 'Finance and legal · Australia',
     h1: 'Websites for finance and legal firms',

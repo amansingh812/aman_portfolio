@@ -13,14 +13,14 @@ import { ABOUT_FAQS } from "@/content/pricing"
 import { HOME_FAQS } from "@/content/home"
 
 export const metadata = {
-    title: { absolute: "About Build First Site — Web Development, SEO & AEO Team in Australia" },
+    title: { absolute: "About Build First Site | Web Development, SEO & AEO" },
     description:
-        "Meet the engineering and client team behind Build First Site. From scratch to customer engagement: custom websites, technical SEO, Answer Engine Optimization (AEO) for ChatGPT, Claude & Gemini, free homepage design first, and 100% code ownership.",
+        "Build First Site: custom websites, technical SEO and AEO. Work directly with the engineer who writes your code, with a contact in Australia.",
     alternates: { canonical: "/about/" },
     openGraph: {
         title: "About Build First Site — From Scratch to Customer Engagement",
         description:
-            "Custom websites, web apps, technical SEO, and AEO built by our engineering and client team in Australia. Free homepage design first and full code ownership.",
+            "Custom websites, web apps, technical SEO, and AEO built by the engineer who writes your code, with a contact in Australia. Free homepage design first and full code ownership.",
         url: "https://buildfirstsite.com/about/",
     },
 }
@@ -41,7 +41,7 @@ const SEO_AEO_POINTS = [
     {
         tag: "AI Search (AEO)",
         title: "Found on ChatGPT, Claude & Gemini",
-        body: "Structured answers, JSON-LD schema, and llms.txt so AI search engines cite your business.",
+        body: "Structured answers, JSON-LD schema, and clean answers that AI search tools can read and quote.",
     },
     {
         tag: "Speed & Mobile",
@@ -62,9 +62,9 @@ const ABOUT_SCHEMA = {
             "@type": "AboutPage",
             "@id": "https://buildfirstsite.com/about/#webpage",
             "url": "https://buildfirstsite.com/about/",
-            "name": "About Build First Site — Web Development, SEO & AEO Team in Australia",
+            "name": "About Build First Site | Web Development, SEO & AEO",
             "description":
-                "How our engineering and client team takes Australian businesses from scratch to customer engagement with custom websites, technical SEO, and AEO for ChatGPT, Claude, and Gemini.",
+                "How Build First Site takes Australian businesses from scratch to customer engagement with custom websites, technical SEO, and AEO for ChatGPT, Claude, and Gemini.",
             "isPartOf": { "@id": "https://buildfirstsite.com/#website" },
             "about": { "@id": "https://buildfirstsite.com/#organization" },
             "inLanguage": "en-AU",

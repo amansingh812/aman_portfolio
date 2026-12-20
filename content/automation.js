@@ -21,9 +21,9 @@
 
 export const AUTOMATION_HUB = {
   path: '/services/ai-automation/',
-  metaTitle: 'AI Automation Agency Australia for Small Business | Free Audit',
+  metaTitle: 'AI Automation for Small Business Australia | Free Audit',
   metaDescription:
-    'AI and business automation for Australian small businesses: instant lead replies, morning reports, win-back messages, data sync and AI chatbots on the tools you already use. Free automation audit, then an estimate.',
+    'AI automation for Australian small businesses: instant lead replies, morning reports, data sync and chatbots on your existing tools. Free audit.',
   eyebrow: 'AI & business automation · Australia',
   h1: 'Every enquiry answered. Every report sent.',
   h1Accent: 'Without you.',

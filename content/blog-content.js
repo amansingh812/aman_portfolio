@@ -1546,7 +1546,6 @@ export const BLOG_CONTENT = {
       {"type": "h2", "text": "The test — what we measured and how"},
       {"type": "p", "html": "We tested 12 Australian small business websites: 6 built on WordPress (with typical setups — Elementor page builder, WP Rocket caching, managed hosting) and 6 built on Next.js deployed to Vercel. All sites had similar content weight. We ran each through Google PageSpeed Insights three times on mobile and averaged the scores."},
       {"type": "p", "html": "The results were consistent. WordPress mobile scores ranged from <strong>38 to 71</strong>. Next.js scores ranged from <strong>88 to 98</strong>. Average gap: <strong>35 points on mobile PageSpeed</strong>."},
-      {"type": "image", "src": "/assets/imgs/page/blog/wordpress-vs-nextjs-speed-insights.webp", "alt": "PageSpeed Insights comparison between WordPress and Next.js mobile scores", "caption": "Average mobile PageSpeed score comparison — WordPress (48) vs Next.js (94)", "width": 1200, "height": 675},
 
       {"type": "h2", "text": "Why WordPress sites score lower on mobile"},
       {"type": "ul", "items": [
@@ -1605,7 +1604,6 @@ export const BLOG_CONTENT = {
         ]
       },
       {"type": "p", "html": "200 searches per month at position 1 with a 30% click-through rate = 60 visitors. A call-out worth $250–$800 converting at 5% = 3 jobs per month from one suburb page. Build 10 suburb pages and the maths compounds."},
-      {"type": "image", "src": "/assets/imgs/page/blog/tradie-suburb-seo-map-opportunity.webp", "alt": "Keyword map showing high search volume for local suburb keywords compared to broad city terms", "caption": "Targeting suburb-specific terms captures ready-to-buy customers with low SEO competition", "width": 1200, "height": 675},
 
       {"type": "h2", "text": "What a suburb page needs to rank"},
       {"type": "ul", "items": [

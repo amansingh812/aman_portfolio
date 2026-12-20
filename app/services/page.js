@@ -8,7 +8,7 @@ import { SITE } from "@/content/site"
 export const metadata = {
     title: "Services — Web, Apps, AI & Software",
     description:
-        "Everything we build for Australian businesses — websites, mobile apps, custom software, marketing, AI automation and ongoing support. Written estimate after a short call.",
+        "Everything we build for Australian businesses: websites, apps, custom software, SEO, AI automation and support. Written estimate after a call.",
     alternates: { canonical: "/services/" },
     openGraph: {
         title: "Our Services | Build First Site",

@@ -73,7 +73,7 @@ function Visual({ it }) {
         <span className="bs-toast">{a}</span><span className="bs-toast b">{b}</span>
     </>)
     if (it.photo) return (<>
-        <div className="bs-shot"><img src={it.photo} alt="" loading="lazy" /></div>
+        <div className="bs-shot"><img src={it.photo} alt={`${it.tab}: ${it.title}`} loading="lazy" /></div>
         <span className="bs-toast">{a}</span><span className="bs-toast b">{b}</span>
     </>)
     return <Scene kind={it.id} />

@@ -99,7 +99,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "best-web-design-agencies-australia",
-    metaDescription: "Six Australian web design agencies compared on published price, including our own. Real AUD figures checked December 2026, plus code ownership and AI-search readiness.",
+    metaDescription: "Six Australian web design agencies compared on published price, including ours. AUD figures checked December 2026, plus code ownership.",
     metaTitle: "Best Web Design Agencies Australia 2026: Prices Compared",
     title: "Best Web Design Agencies in Australia (2026): Honest Pricing Compared",
     excerpt: "We compared six Australian web design agencies side by side — including our own. Real AUD figures, what each includes, and the code ownership question.",
@@ -168,7 +168,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "wordpress-vs-nextjs-speed-australia",
-    metaDescription: "WordPress vs Next.js performance compared for Australian small business sites — real PageSpeed scores, Core Web Vitals, and what the gap means for your Google rankings.",
+    metaDescription: "WordPress vs Next.js speed for Australian small business sites: PageSpeed, Core Web Vitals, and what the gap means for your rankings.",
     metaTitle: "WordPress vs Next.js Speed: Real AU PageSpeed Data",
     title: "WordPress vs Next.js: Which is Faster for Australian Small Business Sites? (2026)",
     excerpt: "We ran PageSpeed tests on real Australian WordPress and Next.js sites. The average gap is 35 points on mobile. Here is what that means for your Google rankings.",
@@ -181,7 +181,7 @@ export const BLOG_POSTS = [
   },
   {
     slug: "tradie-suburb-pages-seo",
-    metaDescription: "Why suburb pages beat broad city terms for tradie SEO in Australia — with real keyword data, page structure, and examples for plumbers, electricians and builders.",
+    metaDescription: "Why suburb pages beat broad city terms for tradie SEO in Australia, with page structure and examples for plumbers, electricians and builders.",
     metaTitle: "Why Tradie Websites Need Suburb Pages for SEO",
     title: "Why Tradie Websites Need Suburb Pages (Not Just a Service Area)",
     excerpt: "Broad terms like 'plumber Melbourne' are owned by directories. The keyword 'plumber Moonee Ponds' is not. Here is why suburb pages are the fastest SEO win for Australian tradies.",

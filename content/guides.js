@@ -111,7 +111,7 @@ export const GUIDES = [
     "slug": "how-to-choose-a-web-developer",
     "title": "How to Choose a Web Developer for Your Small Business",
     "metaTitle": "How to Choose a Web Developer (2026 AU Guide)",
-    "metaDescription": "A practical guide to hiring the right web developer for your small business — what to look for, the questions to ask, red flags to avoid, and how to compare quotes fairly.",
+    "metaDescription": "How to hire the right web developer for your small business: what to look for, questions to ask, red flags, and how to compare quotes.",
     "keywords": [
       "how to choose a web developer",
       "hire a web developer",
@@ -180,7 +180,7 @@ export const GUIDES = [
     "slug": "website-builder-vs-web-developer",
     "title": "Website Builder vs Web Developer: Which Do You Actually Need?",
     "metaTitle": "DIY Website Builder vs Web Developer: Which to Pick",
-    "metaDescription": "DIY website builder or hire a web developer? An honest guide to the trade-offs in cost, time, performance, SEO and ownership — so you make the right call for your business.",
+    "metaDescription": "DIY website builder or a web developer? An honest look at cost, time, speed, SEO and ownership, so you make the right call.",
     "keywords": [
       "website builder vs web developer",
       "diy website vs hire developer",
@@ -243,7 +243,7 @@ export const GUIDES = [
     "slug": "freelance-web-developer-rates-australia",
     "title": "Freelance Web Developer Rates in Australia: What You Should Expect to Pay",
     "metaTitle": "Freelance Web Developer Rates Australia 2026",
-    "metaDescription": "What freelance web developers actually charge in Australia — hourly rates by experience level, fixed-price ranges by project type, and how to tell a fair quote from a bad one.",
+    "metaDescription": "What freelance web developers charge in Australia: hourly rates by experience, project price ranges, and how to spot a fair quote.",
     "keywords": [
       "freelance web developer rates",
       "freelance web developer rates Australia",
@@ -320,7 +320,7 @@ export const GUIDES = [
     "slug": "seo-for-small-business-australia",
     "title": "SEO for Small Businesses in Australia: A Practical Starting Guide",
     "metaTitle": "SEO for Small Businesses Australia | Practical 2026 Guide",
-    "metaDescription": "A no-jargon SEO guide for Australian small businesses — local search, Google Business Profile, the pages worth building, and what actually moves rankings in 2026.",
+    "metaDescription": "A no-jargon SEO guide for Australian small businesses: local search, Google Business Profile, and the pages worth building in 2026.",
     "keywords": [
       "SEO for small businesses Australia",
       "small business SEO Australia",

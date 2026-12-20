@@ -28,7 +28,7 @@ const URL = "https://buildfirstsite.com/free-homepage-design/"
 export const metadata = {
     title: { absolute: "Free Homepage Design Before You Pay | Build First Site" },
     description:
-        `See your homepage designed free, with your real business name and services, usually within ${FREE_DESIGN.turnaround}. Pay only if you go ahead. A written estimate, and you own the code.`,
+        `See your homepage designed free with your real business name and services, usually within ${FREE_DESIGN.turnaround}. Pay only if you go ahead.`,
     alternates: { canonical: "/free-homepage-design/" },
     openGraph: {
         title: "See your homepage designed free, before you pay",

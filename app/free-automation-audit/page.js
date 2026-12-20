@@ -18,7 +18,7 @@ import { AUTOMATION_OFFERS } from "@/content/pricing"
 
 const URL = `https://buildfirstsite.com${A.path}`
 const TITLE = "Free Automation Audit for Small Business | Build First Site"
-const DESC = `Answer four questions and get a written map of the three automations that would save your business the most time, with an estimate for each. Free, within ${A.turnaround}.`
+const DESC = `Answer four questions and get a written map of the three automations that would save you the most time, with an estimate. Free.`
 
 export const metadata = {
     title: { absolute: TITLE },

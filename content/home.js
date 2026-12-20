@@ -99,7 +99,7 @@ export const SERVICE_CARDS = [
     "title": "Business Websites",
     "body": "Multi-page sites for trades, professional services, clinics and retail — built to turn visitors into enquiries, with local SEO from day one.",
     "href": "/hire-website-builder/",
-    "price": "from $1,900"
+    "price": "from $1,500"
   },
   {
     "title": "E-Commerce Stores",
@@ -194,7 +194,7 @@ export const TEAM = {
 export const OBJECTIONS = [
   {
     "q": "You are based in India — how does that work for me?",
-    "a": "Your contact is in Australia and works in your timezone for calls and quotes. The engineering happens in India, which is exactly why a business website costs $1,900 here rather than $10,000 at a Sydney agency. You get a live staging link from week one, so you can see progress at any time rather than taking anyone on trust."
+    "a": "Your contact is in Australia and works in your timezone for calls and quotes. The engineering happens in India, which is exactly why a business website costs $1,500 here rather than $10,000 at a Sydney agency. You get a live staging link from week one, so you can see progress at any time rather than taking anyone on trust."
   },
   {
     "q": "What if I need changes after launch?",

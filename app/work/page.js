@@ -7,7 +7,7 @@ import { CASE_STUDIES } from "@/content/case-studies"
 import { SITE } from "@/content/site"
 
 export const metadata = {
-    title: "Portfolio — Our Work",
+    title: "Web Design Portfolio Australia",
     description:
         "Live client sites and concept builds: e-commerce, AI SaaS, real estate, hospitality and tradie websites, built for Australian businesses.",
     alternates: { canonical: "/work/" },
@@ -31,7 +31,7 @@ export default function WorkPage() {
                             Portfolio
                         </span>
                         <h1 className="text-display-2 mt-15" style={{ color: '#0F5E4E' }}>
-                            Creative Projects
+                            Web Design Portfolio: Client Sites &amp; Concept Builds
                         </h1>
                         <p className="text-body-lead-large color-gray-600 mt-30"
                             style={{ maxWidth: 720, margin: '30px auto 0' }}>

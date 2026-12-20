@@ -19,7 +19,7 @@ const AU_COMMON = [
 export const SERVICE_EXTRAS = {
   /* ───────────────────────── WEB DEVELOPMENT ───────────────────────── */
   'web-development': {
-    metaTitle: 'Website Development Company Australia | Custom Business Websites',
+    metaTitle: 'Website Development Company Australia | Custom Sites',
     heroImage: IMG + 'web-hero.png',
     heroAlt: 'A studio desk with a business website on a large monitor, layout previews on a laptop and the mobile version on a phone',
     answer: 'Build First Site designs and builds custom websites for small and medium businesses in Australia and worldwide. Each site is designed for your business, loads fast on phones, includes SEO from day one and can be edited by you. You see your homepage designed free first, get a written estimate after a short call, and own the code.',
@@ -228,7 +228,7 @@ export const SERVICE_EXTRAS = {
 
   /* ───────────────────────── CARE & MAINTENANCE ───────────────────────── */
   'maintenance-support': {
-    metaTitle: 'Website Care & Maintenance Australia | Hosting, Security, Updates',
+    metaTitle: 'Website Care & Maintenance Australia | Hosting & Updates',
     heroImage: IMG + 'care-hero.png',
     heroAlt: 'A laptop showing a website uptime monitor with green status checks and a backup completed message',
     answer: 'Build First Site’s care plans keep your website fast, secure and up to date: hosting, SSL, security and software updates, weekly backups, uptime monitoring and small content edits each month, with an SEO option that adds a new page or post monthly. Plans are month to month, cancel with 30 days’ notice, and you keep full ownership of your site.',

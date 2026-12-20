@@ -99,12 +99,12 @@ export const metadata = {
     // ABSOLUTE — the root template would otherwise append the brand twice.
     // 30 Nov 2026: targets "hire a web developer" + "web design agency australia" (880/mo)
     // and "small business website" / "website design australia" (pos 21-22 in GSC).
-    title: { absolute: "Hire a Web Developer & Web Design Agency Australia | Build First Site" },
+    title: { absolute: "Hire a Web Developer & Web Design Agency Australia" },
     description:
-        "Hire a web developer or small web design agency in Australia for your small business website, online store, or web app. Work directly with the engineer, see a free homepage design first, get a written estimate, and own the code.",
+        "Hire a web developer in Australia for your business website, online store or web app. Free homepage design first, a written estimate, and you own the code.",
     alternates: { canonical: "/" },
     openGraph: {
-        title: "Hire a Web Developer & Web Design Agency Australia | Build First Site",
+        title: "Hire a Web Developer & Web Design Agency Australia",
         description: "Work directly with the engineer who builds your small business website, app or automation. Free homepage design first. You own the code.",
         url: "https://buildfirstsite.com/",
     },
@@ -612,7 +612,7 @@ export default function Home() {
                     <div className="hp-eng">
                         <div>
                             <img
-                                src="/assets/imgs/page/homepage/direct-team-studio.png"
+                                src="/assets/imgs/page/homepage/direct-team-studio.webp"
                                 alt="Custom web engineering, fast performance, and Google & AI search architecture by Build First Site"
                                 width="800"
                                 height="600"
