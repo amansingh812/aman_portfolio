@@ -623,7 +623,7 @@ export default function Home() {
                             <span className="tag-1 bg-6 color-green-900">Direct to the builders</span>
                             <h2 className="text-heading-2 mt-20">No sales layer. No agency hand-off.</h2>
                             <p className="text-body-lead color-gray-700 mt-15">
-                                Work directly with the engineering team building your website, web app, or AI workflow—backed by a local
+                                Work directly with the engineer building your website, web app, or AI workflow—backed by a local
                                 contact in Australia for calls, quotes, and paperwork.
                             </p>
                             <ul className="hp-prom">

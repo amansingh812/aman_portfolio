@@ -1,5 +1,6 @@
 /* eslint-disable react/no-unescaped-entities */
 import Layout from "@/components/layout/Layout"
+import HubSchema from "@/components/elements/HubSchema"
 import PortfolioGallery from "@/components/portfolio/PortfolioGallery"
 import Link from "next/link"
 import Image from "next/image"
@@ -21,6 +22,7 @@ export const metadata = {
 export default function WorkPage() {
     return (
         <Layout>
+            <HubSchema name="Portfolio" path="/work/" items={CASE_STUDIES.map((c) => ({ name: c.title || c.name, href: `/work/${c.slug}/` }))} />
 
             {/* ── HERO — ThemeForest-style eyebrow + big headline ── */}
             <section className="section-box">

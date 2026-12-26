@@ -70,6 +70,7 @@ export const AUTOMATION_PAGES = [
     },
     tools: ['Your website form', 'Facebook lead forms', 'Your phone line', 'SMS', 'Gmail or Outlook', 'Google Sheets', 'Your CRM'],
     faqs: [
+      { q: 'We get a lot of enquiries and reply by hand. Can this route them to the right person?', a: 'Yes. Each enquiry gets an instant reply, a couple of questions sort it by type, location or urgency, and it goes to the right person with the details attached. It can read from and write to the spreadsheet you already use, so nobody retypes anything.' },
       { q: 'How fast is the reply?', a: 'Usually within seconds of the enquiry arriving. Missed-call text-backs go out within about a minute of the missed call.' },
       { q: 'Will it sound like a robot?', a: 'No. We write the messages with you, in your words, and they can include the customer\'s name and what they asked about. Most customers simply see a prompt, friendly reply.' },
       { q: 'Do I need a CRM?', a: 'No. Many small businesses start with a Google Sheet. If you already use a CRM, we connect to it instead.' },
@@ -85,7 +86,7 @@ export const AUTOMATION_PAGES = [
   {
     slug: 'automated-business-reports',
     offerId: 'report',
-    metaTitle: 'Automated Business Reports | Daily Numbers in Your Inbox',
+    metaTitle: 'Automated Business & Website Reports by Email | Australia',
     metaDescription:
       'Automated reports for Australian small businesses: yesterday\'s sales, leads and ad spend sent to your inbox each morning. Free audit.',
     keywords: ['automated reporting', 'automated sales report', 'google sheets automation', 'daily sales report', 'automated business reports'],
@@ -129,6 +130,9 @@ export const AUTOMATION_PAGES = [
     },
     tools: ['Google Sheets', 'Your online store or POS export', 'Your enquiry form', 'Gmail or Outlook', 'WhatsApp', 'Your ad accounts'],
     faqs: [
+      { q: 'Can I get automated website reports by email?', a: 'Yes. A website report can pull visits, enquiries and top pages from your website analytics, compare them with the previous period, and email you a short summary every day, week or month. You do not need to log in to anything.' },
+      { q: 'Is there a tool that emails me yesterday\'s revenue, ad spend and profit each morning?', a: 'Some online store and accounting tools can email their own figures. The gap is combining them. We connect your store, ad accounts and spreadsheet so one morning email shows revenue, spend and an estimated profit based on the costs you give us.' },
+      { q: 'How do I set up automated reporting for my business?', a: 'Pick the five or so numbers you act on, list where each one lives, choose a time and a channel, then connect those sources to a scheduled summary. Start with one report. We can map this for you in the free automation audit.' },
       { q: 'Which numbers can be included?', a: 'Anything we can read from a tool you use or a file it exports: sales, orders, bookings, enquiries, ad spend and similar. During the free audit we check what your systems allow.' },
       { q: 'Can it come to my phone?', a: 'Yes. Email is the simplest, and a phone message works too if that is where you read things first.' },
       { q: 'Do I need special software?', a: 'No. Most reports are built on what you already have. A Google Sheet is often enough to store the history.' },

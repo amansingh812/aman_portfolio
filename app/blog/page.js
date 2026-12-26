@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 /* eslint-disable @next/next/no-img-element */
 import Layout from "@/components/layout/Layout"
+import HubSchema from "@/components/elements/HubSchema"
 import Image from "next/image"
 import Link from "next/link"
 import { SITE } from "@/content/site"
@@ -89,6 +90,7 @@ export default function BlogPage() {
 
     return (
         <Layout>
+            <HubSchema name="Blog" path="/blog/" items={BLOG_POSTS.filter((p) => !p.canonicalTo).map((p) => ({ name: p.title, href: p.href }))} />
 
             {/* ── HERO ── */}
             <section className="section-box">

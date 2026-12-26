@@ -335,7 +335,7 @@ export default function AboutPage() {
                         <div className="col-lg-8">
                             <span className="tag-1 bg-6 color-green-900">Selected Work</span>
                             <h2 className="text-heading-1 color-gray-900 mt-20 mb-10">
-                                Projects our team has built &amp; shipped
+                                Projects we have built &amp; shipped
                             </h2>
                             <p className="text-body-lead-large color-gray-600 mb-0">
                                 Real websites, e-commerce stores, and AI products live on their own domains—open
@@ -486,7 +486,7 @@ export default function AboutPage() {
                                 <span className="text-body-capitalized text-uppercase">Start a conversation</span>
                                 <h2 className="text-heading-3 color-gray-900 mt-10">Have a project in mind?</h2>
                                 <p className="text-body-text color-gray-600 mt-15">
-                                    Tell us what you need built—our team will reply within one business day and can
+                                    Tell us what you need built. We reply within one business day and can
                                     prepare a free homepage design before you commit.
                                 </p>
                             </div>

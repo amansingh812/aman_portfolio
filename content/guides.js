@@ -1,6 +1,8 @@
 export const GUIDES = [
   {
     "slug": "get-your-business-on-google",
+    "answer": "To get your business on Google, do two things. Create a free Google Business Profile so you can appear on the map, then add your website to Google Search Console so its pages can appear in the normal results. The profile takes about twenty minutes to set up, plus verification. Complete details, matching contact information and real reviews help you show up higher.",
+    "faqs": [{"q": "Is it free to put my business on Google?", "a": "Yes. A Google Business Profile and Google Search Console are both free. You only pay if you choose to run ads or hire someone to help."}, {"q": "Can I be on Google without a website?", "a": "Yes, on the map through a Google Business Profile. You will not appear in the ordinary results underneath, because those come from websites."}, {"q": "Why is my business not showing up on Google?", "a": "The usual reasons are an unverified or incomplete Business Profile, contact details that differ between listings, few or no reviews, or a website that has not been added to Search Console."}],
     "title": "How to Get Your Business on Google (2026 Australian Guide)",
     "metaTitle": "How to Get Your Business on Google | AU Guide",
     "metaDescription": "How to get your business on Google in Australia — Business Profile setup, the map pack, and why a website still matters alongside it. Free, step by step.",
@@ -14,6 +16,7 @@ export const GUIDES = [
     "excerpt": "Getting on Google means two separate things, and most guides only explain one of them. Here is how the Business Profile and your website actually work together — and how to set both up properly.",
     "readingTime": "10 min read",
     "datePublished": "2026-09-02",
+    "dateModified": "2026-12-26",
     "intro": [
       "When someone says they want their business on Google, they usually mean one of two things without realising they are different: appearing in the map results with the pin and the star rating, or appearing in the ordinary blue-link results underneath.",
       "They are controlled by different systems. The map results come from your Google Business Profile, which is free. The blue links come from your website. Setting up one does very little for the other, which is why so many businesses do half the job and wonder why nothing happens.",
@@ -109,6 +112,8 @@ export const GUIDES = [
   },
   {
     "slug": "how-to-choose-a-web-developer",
+    "answer": "Choose a web developer by checking five things: they ask about your business goal first, they can show live sites you can test on your phone, you will own the code and accounts, you get a written estimate and timeline, and support after launch is clearly priced. Walk away if ownership or scope answers are vague.",
+    "faqs": [{"q": "What should I ask a web developer before hiring them?", "a": "Ask who writes the code, who owns the code and hosting at the end, what the written estimate includes and excludes, how you will see progress, and what support costs after launch."}, {"q": "How do I check a web developer's past work?", "a": "Open their live sites on your own phone rather than looking at screenshots. Check how fast each one loads, try the contact form, and see if the site is still online on the client's own domain."}, {"q": "What are the red flags when hiring a web developer?", "a": "No written scope or timeline, no live examples, unclear answers about who owns the site, slow replies before you have paid, and a price that seems too good to be true."}],
     "title": "How to Choose a Web Developer for Your Small Business",
     "metaTitle": "How to Choose a Web Developer (2026 AU Guide)",
     "metaDescription": "How to hire the right web developer for your small business: what to look for, questions to ask, red flags, and how to compare quotes.",
@@ -121,6 +126,7 @@ export const GUIDES = [
     "excerpt": "Hiring the right developer is the difference between a website that quietly earns you customers and one that becomes an expensive headache. Here is how to choose well.",
     "readingTime": "6 min read",
     "datePublished": "2026-07-31",
+    "dateModified": "2026-12-26",
     "intro": [
       "Your website is often the first real impression a customer gets of your business — and the developer you hire decides whether that impression works for you or against you. Yet most small business owners hire based on price alone, then discover too late that the cheapest quote cost them the most.",
       "This guide walks through how to choose a web developer the right way: what actually matters, the questions that separate professionals from amateurs, and the red flags worth walking away from."
@@ -178,6 +184,8 @@ export const GUIDES = [
   },
   {
     "slug": "website-builder-vs-web-developer",
+    "answer": "Use a website builder if your needs are simple, the budget is tight and you want to be online quickly. Hire a web developer if the website is central to winning customers, needs custom features or serious SEO, or you want to own it outright. Many businesses sensibly start on a builder and move once the site is earning money.",
+    "faqs": [{"q": "Is it better to hire a web developer or use a website builder?", "a": "It depends on how much the site matters to your income. For testing an idea, a builder is the sensible first step. For a site that brings in customers, a developer gives you more speed, control and ownership."}, {"q": "Can I start with a website builder and switch later?", "a": "Yes. Plan for a rebuild, because the design usually cannot be exported. Keep your domain name in your own account, and redirect old page addresses when you move."}],
     "title": "Website Builder vs Web Developer: Which Do You Actually Need?",
     "metaTitle": "DIY Website Builder vs Web Developer: Which to Pick",
     "metaDescription": "DIY website builder or a web developer? An honest look at cost, time, speed, SEO and ownership, so you make the right call.",
@@ -190,6 +198,7 @@ export const GUIDES = [
     "excerpt": "A DIY builder can get you online this weekend. A developer builds you an asset. Here is how to know which one your business actually needs right now.",
     "readingTime": "7 min read",
     "datePublished": "2026-07-31",
+    "dateModified": "2026-12-26",
     "intro": [
       "Every business owner eventually hits this fork: drag-and-drop your own site on a builder like Wix or Squarespace, or hire a developer to build it properly. Both are valid — the wrong choice just costs you either money or momentum.",
       "This guide lays out the real trade-offs so you can decide based on where your business is today, not on marketing from either side."
@@ -241,6 +250,8 @@ export const GUIDES = [
   },
   {
     "slug": "freelance-web-developer-rates-australia",
+    "answer": "Freelance web developers in Australia typically charge $40 to $70 an hour at junior level, $70 to $120 at mid level, and $120 to $300 for senior specialists. A five to ten page small business website usually costs $2,000 to $8,000. A quote for the whole project is easier to budget for than an hourly rate.",
+    "faqs": [{"q": "How much does a freelance web developer charge per hour in Australia?", "a": "Roughly $40 to $70 for juniors, $70 to $120 for mid-level developers and $120 to $300 for senior specialists and consultancies. These are typical market ranges, not fixed rates."}, {"q": "How much does it cost to hire someone to build a website?", "a": "A single landing page usually costs about $600 to $2,500, a five to ten page business site $2,000 to $8,000, and an online store from around $4,000. Features and copywriting move the price most."}, {"q": "Is it better to pay a web developer hourly or per project?", "a": "Per project, for most small business websites. You know the cost before you start, and the developer carries the risk of the work running long. Hourly suits small ongoing changes."}],
     "title": "Freelance Web Developer Rates in Australia: What You Should Expect to Pay",
     "metaTitle": "Freelance Web Developer Rates Australia 2026",
     "metaDescription": "What freelance web developers charge in Australia: hourly rates by experience, project price ranges, and how to spot a fair quote.",
@@ -254,7 +265,7 @@ export const GUIDES = [
     "excerpt": "Hourly rates, fixed-price ranges, and the questions that tell you whether a quote is fair — written by someone who publishes their prices.",
     "readingTime": "8 min read",
     "datePublished": "2026-08-01",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-26",
     "intro": [
       "Almost nobody in Australian web development publishes their rates. You get \"contact us for a quote\", then three wildly different numbers with no way to tell which one is reasonable. That opacity is not an accident — it makes comparison hard, and hard comparison protects margins.",
       "This guide lays out what freelance and small-studio web developers actually charge in Australia, why the ranges are so wide, and how to work out whether a quote in front of you is fair. We publish our own prices, so we have no particular reason to keep this vague."
@@ -318,6 +329,8 @@ export const GUIDES = [
   },
   {
     "slug": "seo-for-small-business-australia",
+    "answer": "For most Australian small businesses, SEO starts with a complete Google Business Profile, then one page per service, then genuine links and reviews. Give each page one main search term, a unique title and an honest answer to what customers ask. Expect movement in months, not weeks. Skip weekly thin blog posts and broad national keywords.",
+    "faqs": [{"q": "How do I do SEO for my small business myself?", "a": "Complete your Google Business Profile, set up Search Console, create one page per service with a unique title, test your speed on a phone, and ask every customer for a review. Then work on links from local directories, suppliers and associations."}, {"q": "Is SEO worth it for a small business?", "a": "Usually, if people already search for what you sell and you can wait several months for results. If you need enquiries this week, referrals or ads are faster while SEO builds."}, {"q": "What is the most important part of SEO for a local business?", "a": "Your Google Business Profile, because it feeds the map results. Links from other websites matter most for the ordinary results below the map."}],
     "title": "SEO for Small Businesses in Australia: A Practical Starting Guide",
     "metaTitle": "SEO for Small Businesses Australia | Practical 2026 Guide",
     "metaDescription": "A no-jargon SEO guide for Australian small businesses: local search, Google Business Profile, and the pages worth building in 2026.",
@@ -331,6 +344,7 @@ export const GUIDES = [
     "excerpt": "What actually moves the needle for a small Australian business in search — and what is a waste of your money.",
     "readingTime": "9 min read",
     "datePublished": "2026-08-01",
+    "dateModified": "2026-12-26",
     "intro": [
       "Most SEO advice aimed at small businesses is either too abstract to act on or a thinly disguised pitch for a monthly retainer. This guide is the version we would give a client over a coffee: what matters for an Australian small business, roughly in the order it matters, and what you can safely ignore for now.",
       "One thing to set expectations on first. SEO is slow. Meaningful movement takes months, not weeks, and anyone promising page one by next quarter is either lucky, targeting a term nobody searches, or not being straight with you."

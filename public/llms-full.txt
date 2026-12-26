@@ -58,23 +58,23 @@ estimate before work begins. A free homepage design is offered before any commit
 ## Key pages
 
 - [AI Web Development Australia](https://buildfirstsite.com/ai-web-development/)
-- [Ecommerce Development Australia](https://buildfirstsite.com/ecommerce-development/)
+- [Ecommerce Website Development Australia | Online Stores](https://buildfirstsite.com/ecommerce-development/)
 - [Next.js Development Australia](https://buildfirstsite.com/nextjs-development/)
-- [Tradie Websites Australia 2026](https://buildfirstsite.com/tradie-website-design/)
+- [Tradie Website Design Australia | Sites That Win Jobs](https://buildfirstsite.com/tradie-website-design/)
 - [Restaurant Website Design Australia](https://buildfirstsite.com/restaurant-website-design/)
 - [Real Estate Website Design Australia](https://buildfirstsite.com/real-estate-website-design/)
 - [Web Design & Web Developer Melbourne](https://buildfirstsite.com/web-design-melbourne/)
-- [Web Design Sydney 2026](https://buildfirstsite.com/web-design-sydney/)
-- [Web Design Brisbane 2026](https://buildfirstsite.com/web-design-brisbane/)
-- [Web Design Perth WA 2026](https://buildfirstsite.com/web-design-perth/)
-- [Web Design Adelaide 2026](https://buildfirstsite.com/web-design-adelaide/)
+- [Web Design Sydney | Web Developer for Small Business](https://buildfirstsite.com/web-design-sydney/)
+- [Web Design Brisbane | Web Developer for Small Business](https://buildfirstsite.com/web-design-brisbane/)
+- [Web Design Perth | Web Development for WA Business](https://buildfirstsite.com/web-design-perth/)
+- [Web Design Adelaide | Web Developer for SA Business](https://buildfirstsite.com/web-design-adelaide/)
 - [How Much Does a Website Cost in Australia? (2026 Guide)](https://buildfirstsite.com/how-much-does-a-website-cost-australia/)
 - [Wix vs Custom Website Australia | 5-Year Cost](https://buildfirstsite.com/wix-vs-custom-website/)
 - [Small Business Website Checklist (Australia 2026)](https://buildfirstsite.com/small-business-website-checklist/)
 - [Hire a Website Developer in Australia | Small Business](https://buildfirstsite.com/hire-website-builder/)
 - [How Long Does It Take to Build a Website? (2026)](https://buildfirstsite.com/how-long-does-it-take-to-build-a-website/)
 - [Squarespace vs Custom Website Australia (2026)](https://buildfirstsite.com/squarespace-vs-custom-website/)
-- [NDIS Website Design Australia | WCAG 2.1 AA](https://buildfirstsite.com/ndis-website-design/)
+- [NDIS Website Design Australia | Accessible Provider Sites](https://buildfirstsite.com/ndis-website-design/)
 - [Dental Website Design Australia 2026](https://buildfirstsite.com/dental-website-design/)
 - [WordPress vs Custom Website Australia | 5-Year Cost](https://buildfirstsite.com/wordpress-vs-custom-website/)
 - [Webflow vs Custom Website Australia | 5-Year Cost](https://buildfirstsite.com/webflow-vs-custom-website/)
@@ -82,7 +82,7 @@ estimate before work begins. A free homepage design is offered before any commit
 - [Affordable Website Design for Small Business | From $499](https://buildfirstsite.com/affordable-website-design-small-business/)
 - [Small Business Website Redesign Australia](https://buildfirstsite.com/small-business-website-redesign/)
 - [Website Design Quote Australia | Written Estimate](https://buildfirstsite.com/website-design-quote/)
-- [Web Design Canberra 2026](https://buildfirstsite.com/web-design-canberra/)
+- [Web Design Canberra | Web Developer for ACT Business](https://buildfirstsite.com/web-design-canberra/)
 - [How Much Does Website Hosting Cost? (Australia, 2026)](https://buildfirstsite.com/website-hosting-cost-australia/)
 - [Lovable Prototype to Production App | Australia](https://buildfirstsite.com/lovable-prototype-to-production/)
 
@@ -130,7 +130,7 @@ A: Completely — source code, repository and hosting in your name, with the mod
 
 ---
 
-### Ecommerce Development Australia
+### Ecommerce Website Development Australia | Online Stores
 https://buildfirstsite.com/ecommerce-development/
 
 **Q: How much does custom ecommerce development cost in Australia?**
@@ -170,7 +170,7 @@ A: Completely — full source code and repository access in your name, deployed 
 
 ---
 
-### Tradie Websites Australia 2026
+### Tradie Website Design Australia | Sites That Win Jobs
 https://buildfirstsite.com/tradie-website-design/
 
 **Q: How much does a tradie website cost?**
@@ -262,7 +262,7 @@ A: Completely. You get the source code, the repository and the hosting account i
 
 ---
 
-### Web Design Sydney 2026
+### Web Design Sydney | Web Developer for Small Business
 https://buildfirstsite.com/web-design-sydney/
 
 **Q: How do I hire a web developer in Sydney?**
@@ -291,7 +291,7 @@ A: Completely. You get the source code, the repository and the hosting account i
 
 ---
 
-### Web Design Brisbane 2026
+### Web Design Brisbane | Web Developer for Small Business
 https://buildfirstsite.com/web-design-brisbane/
 
 **Q: How do I hire a web developer in Brisbane?**
@@ -320,7 +320,7 @@ A: Completely. You get the source code, the repository and the hosting account i
 
 ---
 
-### Web Design Perth WA 2026
+### Web Design Perth | Web Development for WA Business
 https://buildfirstsite.com/web-design-perth/
 
 **Q: How do I hire a web developer in Perth?**
@@ -349,7 +349,7 @@ A: Completely. You get the source code, the repository and the hosting account i
 
 ---
 
-### Web Design Adelaide 2026
+### Web Design Adelaide | Web Developer for SA Business
 https://buildfirstsite.com/web-design-adelaide/
 
 **Q: How much does a website cost in Adelaide?**
@@ -496,6 +496,12 @@ A: The fastest we can deliver is around 1 week for a simple landing page, assumi
 ### Squarespace vs Custom Website Australia (2026)
 https://buildfirstsite.com/squarespace-vs-custom-website/
 
+**Q: Is Squarespace good for small business in Australia?**
+A: Yes, for a simple brochure site or portfolio that you want to run yourself. It is quick to launch and the templates look good. It suits you less when you need custom booking, quoting or CRM features, or when you want to own the site and move it to another host.
+
+**Q: Can I move my Squarespace site to a custom website later?**
+A: Yes, but it is a rebuild. Text and images can be carried across. The design and layout cannot be exported in a form another platform can use. Keep the same page URLs, or redirect the old ones, so your Google rankings move with you.
+
 **Q: Is Squarespace cheaper than a custom website?**
 A: For roughly the first three years, yes. Squarespace Business is around AU$49 a month with no upfront cost, so year one is about $588 against $1,500 for a custom Business site. By year three the subscription has cost about $1,764, so the custom site is already cheaper, and the gap keeps growing because a subscription never stops. If the website matters to your business beyond three years, building is the cheaper option.
 
@@ -513,8 +519,17 @@ A: WordPress sits between Squarespace and a fully custom build. It is free and f
 
 ---
 
-### NDIS Website Design Australia | WCAG 2.1 AA
+### NDIS Website Design Australia | Accessible Provider Sites
 https://buildfirstsite.com/ndis-website-design/
+
+**Q: What should an NDIS provider website include?**
+A: At minimum: a page for each support you deliver, the areas you service, your registration status, a referral form for support coordinators, a plain-English explanation of what happens after someone contacts you, and a phone number that is easy to find. It should also meet WCAG 2.1 AA so people using assistive technology can use all of it.
+
+**Q: Do you design NDIS websites in Brisbane, Queensland and other states?**
+A: Yes. We work remotely with providers anywhere in Australia, including Brisbane, Ipswich, the Gold Coast, Townsville, Sydney, Melbourne, Adelaide and Perth. We do not have an office in each city and we say so. Your day-to-day contact is in Australia.
+
+**Q: Have you built NDIS websites before?**
+A: Not yet for an NDIS provider, and we would rather tell you now. What we can show is accessible, fast client work in other sectors. Before you hire anyone, us included, ask for a WCAG 2.1 AA audit of a site they built.
 
 **Q: Does my NDIS website legally have to be accessible?**
 A: WCAG 2.1 AA is not a legal mandate written explicitly into Australian law, but the Disability Discrimination Act 1992 prohibits discriminating against people with disabilities in the provision of services — and a non-accessible website does exactly that. The Australian Human Rights Commission has investigated digital accessibility complaints. NDIS providers who receive Commonwealth funding have additional obligations. The safe answer: build to WCAG 2.1 AA from the start.
@@ -578,6 +593,12 @@ A: Cheaper up front sometimes, more expensive over five years almost always. Hos
 
 ### Webflow vs Custom Website Australia | 5-Year Cost
 https://buildfirstsite.com/webflow-vs-custom-website/
+
+**Q: How much does it cost to have a Webflow website built?**
+A: For a typical small business site in Australia, allow roughly $2,000 to $5,000 for the build, then about $23 to $49 a month for the site plan. Over five years that comes to about $3,380 to $7,940. These are our estimates, so check Webflow's current pricing before you decide.
+
+**Q: Is Webflow customisable?**
+A: Yes, for design. You can control layout and styling closely and add custom code. The limits show up with server-side logic, large databases, user accounts and integrations outside Webflow's ecosystem, where a custom build is a better fit.
 
 **Q: Is Webflow good for SEO?**
 A: Yes — genuinely. Webflow outputs clean semantic HTML, lets you control meta tags and canonical URLs, and generates a sitemap. It is one of the better builders for SEO. A custom build gives you more control over structured data and page-level performance, but Webflow is not an SEO problem the way some builders are.
@@ -673,8 +694,11 @@ A: Usually within a week of approving the scope. A three to five page site takes
 
 ---
 
-### Web Design Canberra 2026
+### Web Design Canberra | Web Developer for ACT Business
 https://buildfirstsite.com/web-design-canberra/
+
+**Q: Do you do web development in Canberra as well as web design?**
+A: Yes. The same engineer designs and builds the site, so web design and web development are one job. That covers business websites, booking and payment features, customer portals and internal tools for ACT businesses.
 
 **Q: How do I hire a web developer in Canberra?**
 A: Send a short description of your business and what the site needs to do through the form on this page, or book a free call. Within one business day you get a written scope and estimate, and we design your homepage free before you commit — so you are judging real work rather than a proposal.
@@ -769,4 +793,4 @@ A: Yes. Many Lovable projects already use Supabase for the database and sign-in.
 - Real client projects: hsracegear.com, mobilearmour.com.au, autozenlyai.com,
   planet.ltfinance.com
 
-_Generated from the site's own content files on 2026-12-20._
+_Generated from the site's own content files on 2026-12-26._

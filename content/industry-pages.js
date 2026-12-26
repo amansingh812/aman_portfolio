@@ -126,10 +126,10 @@ export const INDUSTRY_PAGES = [
   {
     slug: 'construction-trades',
     title: 'Construction & Trades',
-    metaTitle: 'Tradie Website Design Australia | Plumbers & Builders',
+    metaTitle: 'Construction & Builder Websites Australia',
     metaDescription: 'Websites for Australian tradies: plumbers, electricians, builders, landscapers. Click-to-call, quote forms, local SEO.',
     eyebrow: 'Trades · Australia',
-    h1: 'Tradie website design',
+    h1: 'Websites for builders and construction companies',
     h1Accent: 'built to win jobs, not awards',
     hero: 'Trust up front, click-to-call everywhere, quote forms that work on a phone, and local SEO so you show up when someone searches “near me”.',
     chips: [
@@ -177,10 +177,10 @@ export const INDUSTRY_PAGES = [
   {
     slug: 'hospitality',
     title: 'Hospitality',
-    metaTitle: 'Restaurant & Hospitality Websites Australia | Bookings',
+    metaTitle: 'Hospitality Websites Australia | Venues, Hotels & Events',
     metaDescription: 'Websites for Australian restaurants, cafés, bars and hotels. Direct bookings, readable menus, event pages. No PDF menus.',
     eyebrow: 'Hospitality · Australia',
-    h1: 'Restaurant and hospitality websites',
+    h1: 'Hospitality websites',
     h1Accent: 'with direct bookings and a menu people can read',
     hero: 'Keep bookings direct, put the menu on a real page instead of a PDF, and give events their own pages that bring people in.',
     chips: [
@@ -279,10 +279,10 @@ export const INDUSTRY_PAGES = [
   {
     slug: 'retail-ecommerce',
     title: 'Retail & E-Commerce',
-    metaTitle: 'E-Commerce Development Australia | Custom Online Stores',
+    metaTitle: 'Retail Website Design Australia | Shops Going Online',
     metaDescription: 'Custom online stores for Australian retailers: Stripe checkout, inventory, product search, no per-sale platform fees.',
     eyebrow: 'Retail and e-commerce · Australia',
-    h1: 'E-commerce development',
+    h1: 'Retail website design',
     h1Accent: 'stores you own, with no per-sale platform fees',
     hero: 'Custom product pages, Stripe checkout, inventory and search, on a store you own outright. You keep control of your margins and your customer data.',
     chips: [

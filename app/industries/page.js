@@ -2,6 +2,7 @@
 /* eslint-disable @next/next/no-img-element */
 import Accordion from "@/components/elements/Accordion"
 import Layout from "@/components/layout/Layout"
+import HubSchema from "@/components/elements/HubSchema"
 import Image from "next/image"
 import Link from "next/link"
 import { SITE } from "@/content/site"
@@ -38,7 +39,7 @@ const INDUSTRIES = [
     {
         title: "Real Estate",
         blurb: "Property listings, agent sites, buyer portals. IDX-friendly, fast image loading, lead capture.",
-        href: "/industries/real-estate/",
+        href: "/real-estate-website-design/",
         image: "/assets/imgs/page/industries/industry-real-estate.png",
         bg: "bg-6",
         bgInner: "bg-color-2",
@@ -104,6 +105,7 @@ const OFFERS = [
 export default function IndustriesPage() {
     return (
         <Layout>
+            <HubSchema name="Industries" path="/industries/" items={INDUSTRIES.map((x) => ({ name: x.title, href: x.href }))} />
 
             {/* ── HERO — the layout the homepage used until 25 Sep 2026
                 (banner-1: copy left, cut-out image right). Copy unchanged.

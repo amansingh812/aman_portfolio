@@ -39,6 +39,8 @@ const TIER = Object.fromEntries(BUILD_TIERS.map((t) => [t.id, t]))
 export const LANDING_PAGES = [
   {
     slug: 'ai-web-development',
+    lastUpdated: "2026-12-26",
+    answer: "AI web development means building AI into a website or app so it does a specific job, such as qualifying enquiries, answering common customer questions or automating a repeated task. It works best on narrow tasks grounded in your own content. If a simple form or rule would do the job, that is the cheaper and more reliable choice.",
     image: '/assets/imgs/page/landing/ai-web-development.webp',
     imageAlt: 'AI chatbot connected to a website automating customer enquiries',
     metaTitle: 'AI Web Development Australia',
@@ -133,13 +135,14 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'ecommerce-development',
+    lastUpdated: "2026-12-26",
     format: 'v2',
     heroImage: '/assets/imgs/page/services/x/store-hero.png',
     answer: "Build First Site builds custom online stores for small and growing businesses in Australia and worldwide: fast product pages, secure Stripe checkout and your own admin for products, stock and orders. You pay only standard payment processing fees, with no monthly platform fee on top, and you own the store and its customer data.",
     takeaways: ["A custom store means <b>no monthly platform fee</b> and no per-sale cut beyond payment processing.", "You own the <b>code, catalogue and customer data</b>, so you can move or grow without rebuilding.", "Shopify is still the right answer for some stores, and we say so when it is.", "See your store homepage designed free before you commit."],
     image: '/assets/imgs/page/landing/ecommerce-development.webp',
     imageAlt: "A small product studio with an online store on a laptop and orders packed in shipping boxes",
-    metaTitle: 'Ecommerce Development Australia',
+    metaTitle: "Ecommerce Website Development Australia | Online Stores",
     metaDescription: 'Custom ecommerce development in Australia — Stripe checkout, your own inventory, zero platform commission.',
     eyebrow: 'Ecommerce',
     h1: 'Ecommerce development for Australian businesses',
@@ -238,6 +241,8 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'nextjs-development',
+    lastUpdated: "2026-12-26",
+    answer: "Next.js is a React framework for building fast websites and web apps. For a business it means pages that load quickly, content Google can read straight away and no plugins to keep updating. It suits sites that need speed, custom features or room to grow. If several people publish content every day, WordPress can be more practical.",
     image: '/assets/imgs/page/landing/nextjs-development.webp',
     imageAlt: 'Modular Next.js page architecture delivering fast load performance',
     metaTitle: 'Next.js Development Australia',
@@ -339,12 +344,14 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'tradie-website-design',
+    lastUpdated: "2026-12-26",
+    answer: "A good tradie website gets a phone visitor to call. It needs a tap-to-call number, the suburbs you cover, photos of your own jobs, licence details and a short quote form. A three to five page site takes five to seven business days. If you have no Google Business Profile yet, set that up first, because it is free.",
     image: '/assets/imgs/page/landing/tradie-website-design.webp',
     imageAlt: 'Mobile-first tradie website with click-to-call beside a suburb service map',
-    metaTitle: 'Tradie Websites Australia 2026',
+    metaTitle: "Tradie Website Design Australia | Sites That Win Jobs",
     metaDescription: 'Tradie websites for plumbers, electricians and builders: tap-to-call, quote forms and suburb service pages. You own the code.',
     eyebrow: 'Tradie',
-    h1: 'Tradie Websites Australia — Built to Win You Jobs',
+    h1: "Tradie Website Design Australia: Built to Win You Jobs",
     lead: 'Most tradie websites are built to look nice. Yours needs to turn someone standing in a flooded laundry into a phone call. This page explains what actually works — and what a tradie website costs in Australia in 2026.',
     priceTiers: [
       'starter',
@@ -354,6 +361,7 @@ export const LANDING_PAGES = [
     schemaType: 'Service',
     breadcrumb: 'Tradie Website Design',
     related: [
+      { href: '/guides/seo-for-small-business-australia/', label: 'SEO for small business guide' },
       { href: '/blog/tradie-website-cost/', label: 'Tradie website cost guide' },
       { href: '/web-design-melbourne/', label: 'Web design Melbourne' },
       { href: '/real-estate-website-design/', label: 'Real estate website design' },
@@ -461,12 +469,14 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'restaurant-website-design',
+    lastUpdated: "2026-12-26",
+    answer: "A restaurant or café website should show the menu as a normal web page rather than a PDF, take bookings directly, and make the hours, address and phone number easy to find on a phone. Direct bookings carry no per-cover fee. Most venues do best keeping the booking platforms for discovery and moving regulars to direct booking.",
     image: '/assets/imgs/page/landing/restaurant-website-design.webp',
     imageAlt: 'Restaurant website showing a digital menu and table booking on mobile',
     metaTitle: 'Restaurant Website Design Australia',
     metaDescription: 'Readable mobile menus, direct bookings that skip the commission, and you own the code.',
     eyebrow: 'Restaurant',
-    h1: 'Websites for cafés and restaurants',
+    h1: "Restaurant and Café Website Design Australia",
     lead: 'Every booking taken through your own website is a booking you did not pay commission on. That is the whole business case, and most venue websites are not set up to capture it.',
     priceTiers: [
       'starter',
@@ -551,12 +561,14 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'real-estate-website-design',
+    lastUpdated: "2026-12-26",
+    answer: "A real estate agent's website should win vendors, not buyers. The portals already bring the buyers. Your site needs recent sales, genuine suburb pages for the areas you work in, an appraisal form and clear agent profiles. A simple site takes five to seven business days, or two to three weeks with suburb pages and forms.",
     image: '/assets/imgs/page/landing/real-estate-website-design.webp',
     imageAlt: 'Real estate website showing property listings and a location map',
     metaTitle: 'Real Estate Website Design Australia',
     metaDescription: 'Property listings, agent profiles and appraisal forms that generate leads.',
     eyebrow: 'Real Estate',
-    h1: 'Websites for agents and agencies',
+    h1: "Real Estate Website Design for Agents and Agencies",
     lead: 'Your listings already appear on the major portals. Your website has a different job: convincing a vendor that you are the agent to hand the listing to in the first place.',
     priceTiers: [
       'starter',
@@ -866,12 +878,14 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'web-design-sydney',
+    lastUpdated: "2026-12-26",
+    answer: "Build First Site designs and builds websites for Sydney businesses remotely, with a day-to-day contact in Australia. You work directly with the engineer who writes the code, see your homepage designed free before you pay, and own the source code. A three to five page site takes five to seven business days.",
     image: '/assets/imgs/page/landing/web-design-sydney.webp',
     imageAlt: 'Sydney skyline behind a local business website built for the Sydney market',
-    metaTitle: 'Web Design Sydney 2026',
+    metaTitle: "Web Design Sydney | Web Developer for Small Business",
     metaDescription: 'Web design Sydney: modern Next.js websites, local SEO included, and you own the code. Written estimate after a short call.',
     eyebrow: 'SYDNEY, NSW',
-    h1: 'Web Design Sydney — Modern Websites',
+    h1: "Web Design Sydney: Work Directly With Your Web Developer",
     lead: 'Web design for Sydney businesses, built by the engineer who writes the code. Modern Next.js builds, SEO included, and the code is yours.',
     priceTiers: [
       'starter',
@@ -890,6 +904,7 @@ export const LANDING_PAGES = [
     },
     geo: { region: 'AU-NSW', placename: 'Sydney', latitude: -33.8688, longitude: 151.2093 },
     related: [
+      { href: '/guides/freelance-web-developer-rates-australia/', label: 'Freelance web developer rates' },
       { href: '/web-design-melbourne/', label: 'Web design Melbourne' },
       { href: '/tradie-website-design/', label: 'Tradie websites' },
       { href: '/pricing/', label: 'All pricing' },
@@ -977,12 +992,14 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'web-design-brisbane',
+    lastUpdated: "2026-12-26",
+    answer: "Build First Site designs and builds websites for Brisbane and South East Queensland businesses remotely, with a day-to-day contact in Australia. You work directly with the engineer who writes the code, see your homepage designed free before you pay, and own the source code. A three to five page site takes five to seven business days.",
     image: '/assets/imgs/page/landing/web-design-brisbane.webp',
     imageAlt: 'Brisbane skyline behind a local business website built for the Brisbane market',
-    metaTitle: 'Web Design Brisbane 2026',
+    metaTitle: "Web Design Brisbane | Web Developer for Small Business",
     metaDescription: 'Web design Brisbane: modern Next.js websites, local SEO included, and you own the code. Written estimate after a short call.',
     eyebrow: 'BRISBANE, QLD',
-    h1: 'Web Design Brisbane — Fast, Modern Websites',
+    h1: "Web Design Brisbane: Work Directly With Your Web Developer",
     lead: 'Web design for Brisbane businesses, built by the engineer who writes the code. Modern Next.js builds, local SEO included, and the source code is yours the day you launch.',
     priceTiers: [
       'starter',
@@ -1088,12 +1105,14 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'web-design-perth',
+    lastUpdated: "2026-12-26",
+    answer: "Build First Site designs and builds websites for Perth and WA businesses remotely, with a day-to-day contact in Australia. You work directly with the engineer who writes the code, see your homepage designed free before you pay, and own the source code. A three to five page site takes five to seven business days.",
     image: '/assets/imgs/page/landing/web-design-perth.webp',
     imageAlt: 'Perth skyline behind a local business website built for the Perth market',
-    metaTitle: 'Web Design Perth WA 2026',
+    metaTitle: "Web Design Perth | Web Development for WA Business",
     metaDescription: 'Web design Perth WA: modern Next.js websites, local SEO included, and you own the code. Written estimate after a short call.',
     eyebrow: 'PERTH, WA',
-    h1: 'Web Design Perth WA — Modern Websites',
+    h1: "Web Design & Web Development Perth, WA",
     lead: 'Web design for Perth and WA businesses, built by the engineer who writes the code. Modern Next.js builds, local SEO included, and the source code is yours on the day you launch.',
     priceTiers: [
       'starter',
@@ -1215,12 +1234,13 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'web-design-adelaide',
+    answer: "Build First Site designs and builds websites for Adelaide and South Australian businesses remotely, with a day-to-day contact in Australia. You work directly with the engineer who writes the code, see your homepage designed free before you pay, and own the source code. A three to five page site takes five to seven business days.",
     image: '/assets/imgs/page/landing/web-design-adelaide.webp',
     imageAlt: 'Adelaide skyline behind a local business website built for the Adelaide market',
-    metaTitle: 'Web Design Adelaide 2026',
+    metaTitle: "Web Design Adelaide | Web Developer for SA Business",
     metaDescription: 'Web design Adelaide: modern Next.js websites, local SEO included, and you own the code. Written estimate after a short call.',
     eyebrow: 'ADELAIDE, SA',
-    h1: 'Web Design Adelaide — Fast, Modern Websites',
+    h1: "Web Design & Web Development Adelaide",
     lead: 'Web design for Adelaide businesses, built by the engineer who writes the code. Modern Next.js builds, local SEO included, and you own the source code outright.',
     priceTiers: [
       'starter',
@@ -1345,7 +1365,7 @@ export const LANDING_PAGES = [
     lead: 'Short answer: most Australian cost guides put a professional small business website at $3,000 to $10,000 AUD, but real quotes for the same brief run from about $500 to $50,000. Who builds it moves the price more than the website itself does. Below are the ranges by provider and business type, what it costs over five years, and how to compare quotes fairly.',
     priceTiers: [],
     datePublished: '2026-08-08',
-    lastUpdated: '2026-11-04',
+    lastUpdated: "2026-12-26",
     schemaType: 'Article',
     breadcrumb: 'How Much Does a Website Cost in Australia?',
     related: [
@@ -1866,6 +1886,7 @@ export const LANDING_PAGES = [
     schemaType: 'Article',
     breadcrumb: 'Small Business Website Checklist',
     related: [
+      { href: '/guides/seo-for-small-business-australia/', label: 'SEO for small business guide' },
       { href: '/how-much-does-a-website-cost-australia/', label: 'Website cost guide' },
       { href: '/hire-website-builder/', label: 'Hire a website builder' },
       { href: '/pricing/', label: 'All pricing' },
@@ -2083,6 +2104,7 @@ export const LANDING_PAGES = [
     schemaType: 'Service',
     breadcrumb: 'Hire a Website Builder',
     related: [
+      { href: '/guides/freelance-web-developer-rates-australia/', label: 'Freelance web developer rates' },
       { href: '/how-much-does-a-website-cost-australia/', label: 'Website cost guide' },
       { href: '/freelancer-vs-web-design-agency/', label: 'Freelancer vs agency' },
       { href: '/work/', label: 'Live sites we have built' },
@@ -2177,6 +2199,7 @@ export const LANDING_PAGES = [
     schemaType: 'Article',
     breadcrumb: 'How Long Does It Take to Build a Website?',
     related: [
+      { href: '/guides/freelance-web-developer-rates-australia/', label: 'Freelance web developer rates' },
       { href: '/how-much-does-a-website-cost-australia/', label: 'Website cost guide' },
       { href: '/wix-vs-custom-website/', label: 'Wix vs custom website' },
       { href: '/hire-website-builder/', label: 'Hire a website builder' },
@@ -2316,7 +2339,8 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'squarespace-vs-custom-website',
-    lastUpdated: '2026-12-08',
+    answer: "Choose Squarespace if you need a simple site this week, want to edit it yourself and are happy with a monthly fee. Choose a custom website if the site will still matter in three years, has to do something such as bookings or quoting, or you want to own it. The costs cross over at around year three: about $2,940 over five years for Squarespace against $1,500 once for our ten-page package.",
+    lastUpdated: "2026-12-26",
     image: '/assets/imgs/page/landing/squarespace-vs-custom-website.webp',
     imageAlt: 'Squarespace fixed template compared with a flexible custom build',
     metaTitle: 'Squarespace vs Custom Website Australia (2026)',
@@ -2521,6 +2545,8 @@ export const LANDING_PAGES = [
         ],
       },
       { type: 'h2', text: 'Common questions' },
+      { type: 'faq', q: "Is Squarespace good for small business in Australia?", a: "Yes, for a simple brochure site or portfolio that you want to run yourself. It is quick to launch and the templates look good. It suits you less when you need custom booking, quoting or CRM features, or when you want to own the site and move it to another host." },
+      { type: 'faq', q: "Can I move my Squarespace site to a custom website later?", a: "Yes, but it is a rebuild. Text and images can be carried across. The design and layout cannot be exported in a form another platform can use. Keep the same page URLs, or redirect the old ones, so your Google rankings move with you." },
       {
         type: 'faq',
         q: 'Is Squarespace cheaper than a custom website?',
@@ -2551,17 +2577,18 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'ndis-website-design',
+    lastUpdated: "2026-12-26",
     format: 'v2',
     heroImage: '/assets/imgs/page/landing/ndis-website-design-hero.png',
     answer: "An NDIS provider website should meet WCAG 2.1 AA accessibility, explain each support in plain English, show service areas and make referrals easy for participants, families and support coordinators. We build accessible, fast NDIS websites with local SEO included, and you own the code.",
     takeaways: ["<b>WCAG 2.1 AA</b> is the accessibility standard NDIS provider sites should meet.", "Write for <b>two audiences</b>: coordinators checking credibility, families checking fit.", "A <b>page per service</b> and a simple referral form drive enquiries.", "We have no NDIS clients yet; accessibility is a capability we can show and test."],
     image: '/assets/imgs/page/landing/ndis-website-design.webp',
     imageAlt: "Illustration of an accessible website with large text, an accessibility icon, keyboard navigation and a referral form",
-    metaTitle: 'NDIS Website Design Australia | WCAG 2.1 AA',
-    metaDescription: 'NDIS provider website design Australia — WCAG 2.1 AA compliant, fast, participant-friendly. Build First Site.',
+    metaTitle: "NDIS Website Design Australia | Accessible Provider Sites",
+    metaDescription: "NDIS website design for Australian providers: built to WCAG 2.1 AA, plain English, a page per support and an easy referral form. You own the code.",
     eyebrow: 'NDIS & Disability Services',
-    h1: 'NDIS Website Design — Accessible, Fast, Compliant',
-    lead: 'NDIS provider websites have a higher standard than a typical business site. Accessibility compliance is a legal requirement under the Disability Discrimination Act. We build NDIS websites that meet WCAG 2.1 AA, load fast on mobile, and convert participants and support coordinators into enquiries.',
+    h1: "NDIS Website Design for Australian Providers",
+    lead: "Your website has to work for participants, families and support coordinators, including people who use a screen reader or a keyboard. We build NDIS provider websites to WCAG 2.1 AA that load fast on a phone and make it easy to refer or enquire.",
     priceTiers: [
       'business',
       'unlimited',
@@ -2569,7 +2596,8 @@ export const LANDING_PAGES = [
     schemaType: 'Service',
     breadcrumb: 'NDIS Website Design',
     related: [
-      { href: '/web-design-melbourne/', label: 'Web design Melbourne' },
+      { href: '/blog/best-ndis-website-designers/', label: 'NDIS website designers compared' },
+      { href: '/web-design-brisbane/', label: 'Web design Brisbane' },
       { href: '/web-design-sydney/', label: 'Web design Sydney' },
       { href: '/dental-website-design/', label: 'Dental website design' },
       { href: '/blog/ndis-website-cost/', label: 'NDIS website cost guide' },
@@ -2633,6 +2661,9 @@ export const LANDING_PAGES = [
         html: 'Related reading for NDIS providers: <a href="/blog/ndis-website-cost/" class="color-green-900">NDIS website cost guide</a>, <a href="/dental-website-design/" class="color-green-900">dental website design</a>.',
       },
       { type: 'h2', text: 'NDIS website design questions' },
+      { type: 'faq', q: "What should an NDIS provider website include?", a: "At minimum: a page for each support you deliver, the areas you service, your registration status, a referral form for support coordinators, a plain-English explanation of what happens after someone contacts you, and a phone number that is easy to find. It should also meet WCAG 2.1 AA so people using assistive technology can use all of it." },
+      { type: 'faq', q: "Do you design NDIS websites in Brisbane, Queensland and other states?", a: "Yes. We work remotely with providers anywhere in Australia, including Brisbane, Ipswich, the Gold Coast, Townsville, Sydney, Melbourne, Adelaide and Perth. We do not have an office in each city and we say so. Your day-to-day contact is in Australia." },
+      { type: 'faq', q: "Have you built NDIS websites before?", a: "Not yet for an NDIS provider, and we would rather tell you now. What we can show is accessible, fast client work in other sectors. Before you hire anyone, us included, ask for a WCAG 2.1 AA audit of a site they built." },
       {
         type: 'faq',
         q: 'Does my NDIS website legally have to be accessible?',
@@ -2767,7 +2798,8 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'wordpress-vs-custom-website',
-    lastUpdated: '2026-12-08',
+    answer: "WordPress is the better choice when several non-technical people publish content often or you depend on a specific plugin. A custom website is the better choice when speed, low maintenance and code ownership matter more. The build price is often similar. The difference over five years is mostly plugin, hosting and maintenance cost.",
+    lastUpdated: "2026-12-26",
     image: '/assets/imgs/page/landing/wordpress-vs-custom-website.webp',
     imageAlt: 'WordPress plugin overhead compared with a fast custom Next.js build',
     metaTitle: 'WordPress vs Custom Website Australia | 5-Year Cost',
@@ -2965,7 +2997,8 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'webflow-vs-custom-website',
-    lastUpdated: '2026-12-08',
+    answer: "Webflow is the better choice if you want to edit the design visually and accept a monthly fee. A custom website is better if you want no platform fee, full code ownership or features such as logins and custom integrations. Over five years we estimate $3,380 to $7,940 for Webflow, including the build, against $1,500 for our ten-page custom package.",
+    lastUpdated: "2026-12-26",
     image: '/assets/imgs/page/landing/webflow-vs-custom-website.webp',
     imageAlt: 'Webflow visual builder compared with a hand-built custom codebase',
     metaTitle: 'Webflow vs Custom Website Australia | 5-Year Cost',
@@ -3114,6 +3147,8 @@ export const LANDING_PAGES = [
         html: 'If you want the fees to stop, you want the actual code, or you can see functionality on the horizon that a visual builder will not reach — build custom. Typical starting prices are on the <a href="/pricing/" class="color-green-900">pricing page</a>.',
       },
       { type: 'h2', text: 'Common questions' },
+      { type: 'faq', q: "How much does it cost to have a Webflow website built?", a: "For a typical small business site in Australia, allow roughly $2,000 to $5,000 for the build, then about $23 to $49 a month for the site plan. Over five years that comes to about $3,380 to $7,940. These are our estimates, so check Webflow's current pricing before you decide." },
+      { type: 'faq', q: "Is Webflow customisable?", a: "Yes, for design. You can control layout and styling closely and add custom code. The limits show up with server-side logic, large databases, user accounts and integrations outside Webflow's ecosystem, where a custom build is a better fit." },
       {
         type: 'faq',
         q: 'Is Webflow good for SEO?',
@@ -3139,6 +3174,8 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'freelancer-vs-web-design-agency',
+    lastUpdated: "2026-12-26",
+    answer: "Hire a freelancer for a small, simple site you can manage yourself: roughly $1,500 to $4,000 for ten pages in Australia. Hire an agency when you have many stakeholders and need formal project management: roughly $5,000 to $15,000. A small studio sits between the two, with direct access to the builder. Whichever you choose, keep the code and hosting in your own name.",
     image: '/assets/imgs/page/landing/freelancer-vs-web-design-agency.webp',
     imageAlt: 'Solo freelancer compared with a small web design studio team',
     metaTitle: 'Freelancer vs Web Design Agency Australia 2026',
@@ -3154,6 +3191,7 @@ export const LANDING_PAGES = [
     schemaType: 'Service',
     breadcrumb: 'Freelancer vs Agency',
     related: [
+      { href: '/guides/freelance-web-developer-rates-australia/', label: 'Freelance web developer rates' },
       { href: '/hire-website-builder/', label: 'Hire a website builder' },
       { href: '/how-much-does-a-website-cost-australia/', label: 'What a website costs in Australia' },
       { href: '/wordpress-vs-custom-website/', label: 'WordPress vs custom' },
@@ -3491,6 +3529,8 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'small-business-website-redesign',
+    lastUpdated: "2026-12-26",
+    answer: "Redesign when the site looks dated but the platform underneath is sound. Rebuild when it is slow, hard to edit or limited by its platform, because a new look will not fix those. To protect your Google rankings, keep your URLs or redirect every one that changes, and carry your page content across.",
     metaTitle: 'Small Business Website Redesign Australia',
     metaDescription: 'Keep your rankings, fix what is losing enquiries, own the code. Free homepage design before you commit.',
     eyebrow: 'Redesign',
@@ -3672,6 +3712,8 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'website-design-quote',
+    lastUpdated: "2026-12-26",
+    answer: "To get an accurate website quote, send the number of pages, the features you need (bookings, payments, logins), examples of sites you like, and your deadline. We reply with a written estimate within one business day, with no meeting required. A good quote lists what is included, what is excluded, the timeline and who owns the code.",
     inlineForm: true,
     metaTitle: 'Website Design Quote Australia | Written Estimate',
     metaDescription: 'Get a website design quote: a written estimate after a short call, starting prices published from $499, and a free homepage design before you commit.',
@@ -3686,6 +3728,7 @@ export const LANDING_PAGES = [
     schemaType: 'Service',
     breadcrumb: 'Website Design Quote',
     related: [
+      { href: '/guides/freelance-web-developer-rates-australia/', label: 'Freelance web developer rates' },
       { href: '/pricing/', label: 'All packages and prices' },
       { href: '/affordable-website-design-small-business/', label: 'Affordable website design' },
       { href: '/hire-website-builder/', label: 'Website developers for small business' },
@@ -3793,10 +3836,12 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'web-design-canberra',
-    metaTitle: 'Web Design Canberra 2026',
+    lastUpdated: "2026-12-26",
+    answer: "Local Canberra agencies commonly quote $4,000 to $10,000 for a business website. Build First Site works with ACT businesses remotely, with a day-to-day contact in Australia, and designs your homepage free before you pay. A three to five page site takes five to seven business days, and you own the source code.",
+    metaTitle: "Web Design Canberra | Web Developer for ACT Business",
     metaDescription: 'Web design Canberra: modern websites, local SEO included, a free homepage design before you commit, and you own the code.',
     eyebrow: 'Canberra, ACT',
-    h1: 'Web Design Canberra — Modern Websites',
+    h1: "Web Design & Web Development Canberra",
     lead: 'Canberra businesses pay Sydney-adjacent rates for web design without the Sydney market choice. We will design your homepage free before you spend anything.',
     priceTiers: [
       'starter',
@@ -3883,6 +3928,7 @@ export const LANDING_PAGES = [
         html: 'Nothing is held back to make a cheaper option look worse. Typical starting points are on the <a href="/pricing/" class="color-green-900">pricing page</a>.',
       },
       { type: 'h2', text: 'Canberra web design questions' },
+      { type: 'faq', q: "Do you do web development in Canberra as well as web design?", a: "Yes. The same engineer designs and builds the site, so web design and web development are one job. That covers business websites, booking and payment features, customer portals and internal tools for ACT businesses." },
       {
         type: 'faq',
         q: 'How do I hire a web developer in Canberra?',
@@ -4366,12 +4412,13 @@ export const LANDING_PAGES = [
   },
   {
     slug: 'lovable-prototype-to-production',
+    answer: "To turn a Lovable prototype into a production app you usually need proper user accounts, database access rules, payments, transactional email, backups, error monitoring and hosting in your own name. Your screens and design can stay. A focused first version usually takes 4 to 8 weeks, depending on how much of the prototype can be kept.",
     metaTitle: 'Lovable Prototype to Production App | Australia',
     metaDescription: 'Built a prototype in Lovable, Bolt or Replit? We keep your screens and add logins, database, security and admin. Free review, then an estimate.',
     eyebrow: 'Web Applications',
     h1: 'Turn your Lovable prototype into a real product',
     lead: 'Lovable, Bolt and Replit are a fast way to get an idea onto screens. Turning that prototype into something real customers can sign up to and pay for needs accounts, a proper database, security, emails and a way to run it. We keep the screens you have designed, build what the prototype is missing, and hand you code you own.',
-    lastUpdated: '2026-10-14',
+    lastUpdated: "2026-12-26",
     inlineForm: true,
     priceTiers: [
       'application',

@@ -128,7 +128,7 @@ export default function LandingPage({ page }) {
             description: page.metaDescription,
             url,
             // One business entity, declared only on /web-design-melbourne/.
-            provider: { "@id": "https://buildfirstsite.com/#localbusiness" },
+            provider: { "@type": "Organization", "@id": "https://buildfirstsite.com/#organization", name: SITE.name, url: SITE.url },
             areaServed: page.areaServed || { "@type": "Country", name: "Australia" },
             inLanguage: "en-AU",
             ...(page.image && { image: `https://buildfirstsite.com${page.image}` }),
@@ -287,7 +287,7 @@ export default function LandingPage({ page }) {
                                     <p className="bp-lead">{page.lead}</p>
                                     <div className="bp-byline">
                                         <span className="bp-avatar" aria-hidden="true">BFS</span>
-                                        <span>By the <Link href="/about/">Build First Site</Link> engineering team</span>
+                                        <span>By <Link href="/about/">Build First Site</Link></span>
                                         <span>·</span>
                                         <span>Updated <time dateTime={modified}>{new Date(modified).toLocaleDateString("en-AU", { day: "numeric", month: "long", year: "numeric" })}</time></span>
                                     </div>

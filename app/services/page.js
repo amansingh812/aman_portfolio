@@ -1,6 +1,7 @@
 /* eslint-disable react/no-unescaped-entities */
 /* eslint-disable @next/next/no-img-element */
 import Layout from "@/components/layout/Layout"
+import HubSchema from "@/components/elements/HubSchema"
 import Image from "next/image"
 import Link from "next/link"
 import { SITE } from "@/content/site"
@@ -63,6 +64,7 @@ const SERVICES = [
 export default function ServicesPage() {
     return (
         <Layout>
+            <HubSchema name="Services" path="/services/" items={SERVICES.map((s) => ({ name: s.title, href: s.href }))} />
 
             {/* ── HERO ── */}
             <section className="section-box">

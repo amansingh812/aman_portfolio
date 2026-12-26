@@ -126,7 +126,7 @@ export const SERVICE_ITEMS = [
 /* ─── industry items used in navbar dropdown + industry pages ─── */
 export const INDUSTRY_ITEMS = [
   { label: 'Healthcare',         href: '/industries/healthcare/',         icon: '🏥', desc: 'Clinics, telehealth portals, patient booking' },
-  { label: 'Real Estate',        href: '/industries/real-estate/',        icon: '🏠', desc: 'Property listings, agent sites, buyer portals' },
+  { label: 'Real Estate',        href: '/real-estate-website-design/',        icon: '🏠', desc: 'Property listings, agent sites, buyer portals' },
   { label: 'Construction & Trades', href: '/industries/construction-trades/', icon: '🔧', desc: 'Tradie sites, quote forms, job management' },
   { label: 'Hospitality',        href: '/industries/hospitality/',        icon: '🍽️', desc: 'Restaurants, cafés, hotels, direct bookings' },
   { label: 'Education',          href: '/industries/education/',          icon: '🎓', desc: 'Schools, courses, LMS and student portals' },
@@ -200,6 +200,8 @@ export const FOOTER_COLUMNS = [
     // link) keeps every industry page linked from every page.
     links: [
       ...INDUSTRY_ITEMS.map(i => ({ label: i.label, href: i.href })),
+      // Added 26 Dec 2026: NDIS is our highest-impression topic in Search Console.
+      { label: 'NDIS Website Design', href: '/ndis-website-design/' },
       { label: 'All industries', href: '/industries/' },
     ],
   },

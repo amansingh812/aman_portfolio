@@ -79,7 +79,19 @@ export default async function GuidePage({ params }) {
         },
     ]
 
-    const others = GUIDES.filter((x) => x.slug !== g.slug).slice(0, 3)
+    if (g.faqs?.length) {
+        jsonLd.push({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: g.faqs.map((x) => ({
+                "@type": "Question",
+                name: x.q,
+                acceptedAnswer: { "@type": "Answer", text: x.a },
+            })),
+        })
+    }
+
+    const others = GUIDES.filter((x) => x.slug !== g.slug)
 
     return (
         <Layout>
@@ -104,6 +116,12 @@ export default async function GuidePage({ params }) {
                                 content/guides.js — never user input — so this is
                                 not an injection surface. Verified no existing
                                 guide contains stray angle brackets. */}
+                            {g.answer && (
+                                <div className="mb-30" style={{ background: "#E6F3F5", borderLeft: "4px solid #006D77", borderRadius: 12, padding: "20px 24px" }}>
+                                    <h2 className="text-body-lead color-gray-900 mb-5" style={{ fontSize: 15, textTransform: "uppercase", letterSpacing: ".06em" }}>Short answer</h2>
+                                    <p className="text-body-text color-gray-900 mb-0">{g.answer}</p>
+                                </div>
+                            )}
                             {(g.intro || []).map((p, i) => (
                                 <p key={i} className="text-body-lead-large color-gray-600 mb-20"
                                     dangerouslySetInnerHTML={{ __html: p }} />
@@ -136,6 +154,18 @@ export default async function GuidePage({ params }) {
                                                 dangerouslySetInnerHTML={{ __html: t }} />
                                         ))}
                                     </ul>
+                                </>
+                            )}
+
+                            {g.faqs?.length > 0 && (
+                                <>
+                                    <h2 className="text-heading-3 color-gray-900 mt-40 mb-15">Common questions</h2>
+                                    {g.faqs.map((x) => (
+                                        <div key={x.q}>
+                                            <h3 className="text-heading-6 color-gray-900 mt-25 mb-10">{x.q}</h3>
+                                            <p className="text-body-lead color-gray-600 mb-15">{x.a}</p>
+                                        </div>
+                                    ))}
                                 </>
                             )}
 

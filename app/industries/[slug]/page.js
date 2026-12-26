@@ -51,7 +51,7 @@ export async function generateMetadata({ params }) {
 }
 
 const IND_ICON = {
-    "/industries/healthcare/": "shield", "/industries/real-estate/": "home",
+    "/industries/healthcare/": "shield", "/real-estate-website-design/": "home",
     "/industries/construction-trades/": "phone", "/industries/hospitality/": "calendar",
     "/industries/education/": "user", "/industries/retail-ecommerce/": "cart",
     "/industries/finance-legal/": "list", "/industries/startups-saas/": "bolt",

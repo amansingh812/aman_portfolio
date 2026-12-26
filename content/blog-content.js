@@ -412,6 +412,7 @@ export const BLOG_CONTENT = {
     ]
   },
   "7-website-mistakes-australia": {
+    answer: "The most damaging mistake is a slow mobile site, because visitors leave before they see your offer. The others that cost enquiries are a phone number that cannot be tapped, a headline that does not say what you do and where, no clear next step, and no proof the business is real. Most can be fixed without a full rebuild.",
     "lead": "Most Australian small business websites have at least three of these problems. Some have all seven. The good news: none of them require a full rebuild to fix — just knowing where to look.",
     "content": [
       {
@@ -971,6 +972,7 @@ export const BLOG_CONTENT = {
     ]
   },
   "signs-website-losing-customers": {
+    answer: "If your website gets visitors but few enquiries, look for five leaks: slow loading on mobile, awkward mobile navigation, an unclear headline, no obvious call to action, and missing trust signals such as reviews or licence details. Tap-to-call buttons and headlines can be fixed in an afternoon. A slow platform usually needs a rebuild.",
     "lead": "Plenty of Australian businesses get steady website traffic but struggle with low lead volume — and blame \"not enough traffic.\" Usually, traffic is not the problem; the website is leaking potential customers. Here is an in-depth 2026 breakdown of the 5 most common conversion leaks, why they cost you thousands in lost revenue, and how to fix each one.",
     "content": [
       {
@@ -1161,6 +1163,7 @@ export const BLOG_CONTENT = {
     ]
   },
   "what-small-business-website-actually-needs": {
+    answer: "A small business website needs five things: it loads fast on mobile, it says what you do and where straight away, contacting you takes one action, it shows proof the business is real, and Google can read its structure. Most sole traders need three to five pages. Sliders, video backgrounds and heavy animation can wait.",
     lead:
       "Most small business websites fail for the same handful of reasons, and almost none of them are the things people spend money worrying about. Five things decide whether a site produces enquiries. Nearly everything else on a typical proposal is decoration you are paying for.",
     content: [
@@ -1331,6 +1334,7 @@ export const BLOG_CONTENT = {
     ],
   },
   "ndis-website-accessibility-checklist": {
+    answer: "To check an NDIS website against WCAG 2.1 AA, start with these: text contrast of at least 4.5:1, every function usable with a keyboard, visible focus outlines, alt text on images, labelled form fields, captions on video, and a layout that works at 200% zoom. You can test all of these yourself for free.",
     lead:
       "WCAG 2.1 Level AA is the benchmark Australian courts and government bodies point to when judging whether a website meets Disability Discrimination Act obligations. This checklist covers the 24 checks that matter most for NDIS provider websites, what each one means in plain English, and how to test it yourself for free.",
     content: [
@@ -1511,7 +1515,7 @@ export const BLOG_CONTENT = {
       "Several Australian agencies specialise exclusively in NDIS website design, and several generalists do the work well too. This compares who is operating in the space, the five questions that separate them, and where we sit — including what we cannot claim.",
     content: [
       {"type": "h2", "text": "How this list works", "oneline": "verifiable facts only, alphabetical, and our own weaknesses disclosed."},
-      {"type": "p", "html": "Build First Site is on this list. We are not going to rank ourselves first or pretend to be neutral — instead, everything below is stated as fact you can verify yourself, and we have flagged plainly where competitors are stronger than us."},
+      {"type": "p", "html": "Build First Site is on this list (here is our <a href=\"/ndis-website-design/\" class=\"color-green-900\">NDIS website design</a> page). We are not going to rank ourselves first or pretend to be neutral — instead, everything below is stated as fact you can verify yourself, and we have flagged plainly where competitors are stronger than us."},
       {"type": "p", "html": "<strong>What we did not do:</strong> invent review counts, rank companies we have not researched, or copy claims off their own homepages and present them as findings. Where we could not verify something, we say so."},
       {"type": "h2", "text": "The two kinds of NDIS web designer", "oneline": "specialists know the sector; generalists often build better and cost less."},
       {"type": "p", "html": "Before any list is useful, understand the split. It explains most of the price difference."},
@@ -1581,6 +1585,7 @@ export const BLOG_CONTENT = {
   },
 
   "tradie-suburb-pages-seo": {
+    answer: "Suburb pages help tradies because a search such as \"plumber Moonee Ponds\" has far less competition than \"plumber Melbourne\". Start with five to ten suburbs where you already do most of your work, and give each page its own jobs, photos and details. Copying one template and swapping the suburb name can hurt your rankings.",
     lead:
       "The keyword \"plumber Melbourne\" gets 5,000 searches per month and is owned by Hipages, ServiceSeeking, and Yellow Pages. The keyword \"plumber Moonee Ponds\" gets 200 searches per month and is owned by no one. That asymmetry is the entire suburb page strategy for tradie SEO.",
     content: [
@@ -1630,8 +1635,9 @@ export const BLOG_CONTENT = {
   },
 
   "wcag-audit-process-ndis-websites": {
+    answer: "A WCAG 2.1 AA audit combines an automated scan with manual checks: keyboard-only use, screen reader testing, colour contrast, zoom to 200%, form labels and captions. Automated tools find only some of the problems. For a ten-page NDIS website, allow four to six hours for the first pass and one to two hours to re-test after fixes.",
     lead:
-      "Every NDIS provider website we build goes through an 8-step accessibility audit before it goes live. We run this process because WCAG 2.1 AA is a legal obligation for NDIS providers under the Disability Discrimination Act — and because an inaccessible website actively excludes the people it is meant to serve.",
+      "This is our 8-step process for checking a website against WCAG 2.1 AA, applied to what an NDIS provider site needs. Australian law does not name WCAG, but the Disability Discrimination Act covers online services and WCAG 2.1 AA is the usual benchmark. More to the point, an inaccessible website shuts out the people it is meant to serve.",
     content: [
       {"type": "h2", "text": "Why we audit before launch, not after"},
       {"type": "p", "html": "Accessibility is significantly cheaper to build in than to retrofit. Adding correct alt text to 200 images after the site is live takes hours. Specifying alt text requirements before the designer touches the first image takes five minutes. We build WCAG 2.1 AA compliance into every NDIS website from day one — and verify it with an 8-step audit before launch."},
@@ -1660,7 +1666,7 @@ export const BLOG_CONTENT = {
       {"type": "p", "html": "WCAG 2.1 AA requires pages to work at 200% text zoom without loss of content or functionality. We check that no text is cut off, no buttons overlap, and all content remains readable."},
 
       {"type": "h2", "text": "Step 8 — Document and fix"},
-      {"type": "p", "html": "Every issue found is documented with a screenshot, the WCAG criterion it violates, and the specific fix. We re-audit affected components before launch. No NDIS website we build goes live with known WCAG 2.1 AA failures."},
+      {"type": "p", "html": "Every issue found is documented with a screenshot, the WCAG criterion it violates, and the specific fix. We re-audit affected components before launch. No website should go live with known WCAG 2.1 AA failures."},
 
       {"type": "h2", "text": "What fails most often"},
       {"type": "ul", "items": [
@@ -1690,6 +1696,7 @@ export const BLOG_CONTENT = {
   },
 
   "ai-receptionist-australia-cost": {
+    answer: "An AI receptionist in Australia costs about $95 to $600 a month on published plans checked in October 2026, and some add a setup fee of $1,000 to $3,500. A full-time receptionist costs over $5,000 a month in salary. If your real problem is missed calls, a missed-call text-back can cost around $20 a month to run.",
     lead:
       "An AI receptionist in Australia costs about $95 to $600 a month on published plans, plus setup fees of up to $3,500 on some. A full-time human receptionist costs over $5,000 a month in salary alone. But if your real problem is missed calls rather than call volume, a missed-call text-back can cover it for around $20 a month in running costs.",
     content: [
