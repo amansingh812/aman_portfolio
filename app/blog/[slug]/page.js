@@ -129,7 +129,7 @@ export default async function BlogPost({ params }) {
                                     <p className="bp-lead">{article.lead || post.excerpt}</p>
                                     <div className="bp-byline">
                                         <span className="bp-avatar" aria-hidden="true">BFS</span>
-                                        <span>By the <Link href="/about/">Build First Site</Link> team</span>
+                                        <span>By <Link href="/about/">Build First Site</Link></span>
                                         <span>·</span>
                                         {post.updated
                                             ? <span>Updated <time dateTime={post.updated}>{fmtDate(post.updated)}</time></span>

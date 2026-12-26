@@ -310,7 +310,7 @@ export const BLOG_CONTENT = {
       },
       {
         "type": "p",
-        "html": "We're also a small studio — you work directly with our engineering team, not an account manager relaying messages, with a local Australian contact for calls and quotes. See how to <a href=\"/hire-website-builder/\">hire a website developer in Australia</a> directly without agency overhead. That is a genuine advantage on responsiveness and a genuine limitation on capacity; both are true."
+        "html": "We're also a small studio — you work directly with the engineer who writes your code, not an account manager relaying messages, with a local Australian contact for calls and quotes. See how to <a href=\"/hire-website-builder/\">hire a website developer in Australia</a> directly without agency overhead. That is a genuine advantage on responsiveness and a genuine limitation on capacity; both are true."
       },
       {
         "type": "h2",

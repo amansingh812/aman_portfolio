@@ -173,7 +173,7 @@ export const PROCESS = {
 export const TEAM = {
   "eyebrow": "Who you are working with",
   "heading": "You will know who is building your site.",
-  "intro": "Build First Site is not an agency with account managers. You talk directly to the engineering team building your site, and your point of contact is in Australia. That is why the pricing works.",
+  "intro": "Build First Site is not an agency with account managers. You talk directly to the engineer building your site, and your point of contact is in Australia. That is why the pricing works.",
   "members": [
     {
       "name": "Engineering Team",
